@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data yang perlu disiapkan: website MGMP Bahasa Inggris SMP Kabupaten Sampang</title>
+<link rel="icon" type="image/png" href="aset/simbol-64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..700,0..100&amp;family=Plus+Jakarta+Sans:wght@400..800&amp;display=swap">
+<style>
+  :root {
+    --ink: #16213E; --slate: #475569; --line: #DCE7E7; --red: #E62129; --red-dark: #B91C22;
+    --teal: #0E7C86; --ok: #15803D; --ok-soft: #E8F6EE; --warn-soft: #FFF1C2; --warn-ink: #7A4D00;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0; background: #E4EDED; color: var(--ink);
+    font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif; font-size: 15.5px; line-height: 1.6;
+  }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 32px clamp(16px, 4vw, 40px) 72px; }
+  a { color: var(--red-dark); text-underline-offset: 3px; }
+  code { padding: 1px 6px; border-radius: 6px; background: #EEF3F3; font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: .86em; white-space: nowrap; }
+
+  .kepala { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; }
+  .kepala img { width: 56px; height: 56px; }
+  .kepala__teks { flex: 1 1 320px; }
+  h1, h2 { font-family: Fraunces, Georgia, serif; font-weight: 620; font-variation-settings: "SOFT" 50; letter-spacing: -.01em; }
+  h1 { margin: 0; font-size: clamp(28px, 4vw, 40px); line-height: 1.1; }
+  .kepala p { margin: 4px 0 0; color: var(--slate); }
+  .lead { max-width: 68ch; margin: 22px 0 0; font-size: 17px; }
+
+  .ringkas { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin: 22px 0 0; }
+  .meter { flex: 1 1 260px; height: 10px; border-radius: 99px; background: #C9D8D8; overflow: hidden; }
+  .meter span { display: block; height: 100%; width: var(--p, 0%); border-radius: inherit; background: var(--ok); transition: width .3s ease; }
+  .ringkas b { font-variant-numeric: tabular-nums; }
+  .ringkas__teks { margin: 0; }
+
+  .jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 26px 0 0; padding: 0; list-style: none; }
+  .jump a { display: inline-block; padding: 7px 14px; border-radius: 999px; background: #fff; box-shadow: inset 0 0 0 1px #C9D8D8; color: var(--ink); font-weight: 700; font-size: 14px; text-decoration: none; }
+  .jump a:hover { box-shadow: inset 0 0 0 1.5px var(--ink); }
+
+  .bag { margin-top: 36px; padding: 24px clamp(18px, 3vw, 28px) 26px; border: 1px solid var(--line); border-radius: 16px; background: #fff; scroll-margin-top: 16px; }
+  .bag > h2 { margin: 0; font-size: clamp(22px, 2.6vw, 27px); line-height: 1.2; }
+  .bag > p { max-width: 68ch; margin: 6px 0 0; color: var(--slate); }
+  .bag--terima { background: #F6FAF8; }
+
+  .orang { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line); }
+  .orang:first-of-type { margin-top: 18px; padding-top: 0; border-top: 0; }
+  .orang__atas { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 16px; }
+  .orang h3 { margin: 0; font-size: 17px; font-weight: 800; }
+  .orang h3 small { display: block; color: var(--slate); font-size: 14px; font-weight: 600; }
+
+  .daftar { display: grid; gap: 2px; margin: 12px 0 0; padding: 0; list-style: none; counter-reset: no; }
+  .cek label { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 12px; padding: 10px 10px 10px 8px; margin: 0 -8px; border-radius: 10px; cursor: pointer; }
+  .cek label:hover { background: #F3F7F7; }
+  .cek input { width: 20px; height: 20px; margin: 3px 0 0; accent-color: var(--ok); cursor: pointer; }
+  .cek input:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+  .cek__isi b { font-weight: 750; }
+  .cek__isi small { display: block; margin-top: 3px; color: var(--slate); font-size: 13.5px; line-height: 1.5; }
+  .cek.is-ada .cek__isi { color: var(--slate); }
+  .cek.is-ada .cek__isi b { color: var(--slate); }
+  .daftar--no { counter-reset: no; }
+  .daftar--no .cek__isi::before { counter-increment: no; content: counter(no) ". "; font-weight: 800; }
+
+  .terima { display: grid; gap: 10px; margin: 14px 0 0; padding: 0; list-style: none; }
+  .terima li { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 12px; }
+  .terima svg { width: 20px; height: 20px; margin-top: 3px; fill: none; stroke: var(--ok); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  .terima small { display: block; color: var(--slate); font-size: 13.5px; }
+
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px; border: 1.5px solid var(--ink); border-radius: 10px;
+    background: #fff; color: var(--ink); font: inherit; font-size: 14px; font-weight: 750; cursor: pointer;
+  }
+  .btn:hover { background: #F3F7F7; }
+  .btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+  .btn svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .btn.is-ok { border-color: var(--ok); color: var(--ok); }
+  .jawab { display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 8px; margin: -4px 0 6px 26px; padding: 8px 12px; border-radius: 10px; font-size: 14px; line-height: 1.5; }
+  .jawab svg { width: 16px; height: 16px; margin-top: 3px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  .jawab b { font-weight: 800; }
+  .jawab.is-ok { background: var(--ok-soft); color: #14532D; }
+  .jawab.is-draf { background: #E6F2F3; color: #0A4A50; }
+  .jawab.is-tunggu { background: var(--warn-soft); color: var(--warn-ink); }
+  .jawab.is-nanti { background: #F1F5F5; color: var(--slate); }
+  .sisa { display: grid; gap: 8px; margin: 14px 0 0; padding: 0; list-style: none; }
+  .sisa li { display: grid; grid-template-columns: minmax(0, 1fr); padding: 10px 12px; border-radius: 10px; background: #F6FAFA; }
+  .sisa li b { font-weight: 750; }
+  .sisa li small { color: var(--slate); font-size: 13.5px; }
+  .catatan { margin-top: 16px; padding: 12px 14px; border-radius: 10px; background: var(--warn-soft); color: var(--warn-ink); font-size: 14px; }
+
+  .toast {
+    position: fixed; left: 50%; bottom: 24px; z-index: 5; max-width: min(92vw, 480px); padding: 12px 18px; border-radius: 12px;
+    background: var(--ink); color: #fff; font-weight: 650; font-size: 14.5px; transform: translate(-50%, 140%); transition: transform .25s ease;
+  }
+  .toast.is-on { transform: translate(-50%, 0); }
+  @media (prefers-reduced-motion: reduce) { .toast, .meter span { transition: none; } }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+  @media print {
+    body { background: #fff; font-size: 12pt; }
+    .wrap { max-width: none; padding: 0; }
+    .jump, .btn, .toast, .meter { display: none !important; }
+    .bag { border: 0; padding: 0; margin-top: 22pt; }
+    .cek label, .terima li { break-inside: avoid; }
+    a { color: inherit; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="kepala">
+    <img src="aset/logo-168.webp" alt="" width="168" height="168">
+    <div class="kepala__teks">
+      <h1>Data yang perlu disiapkan</h1>
+      <p>Website MGMP Bahasa Inggris SMP Kabupaten Sampang. Diperbarui 11 Desember 2026, setelah jawaban pengurus.</p>
+    </div>
+    <button class="btn" type="button" data-cetak><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a1 1 0 0 1-1-1v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1h-2M6 14h12v7H6z"/></svg>Cetak atau simpan PDF</button>
+  </header>
+
+  <p class="lead">Terima kasih, sebagian besar sudah dijawab. Setiap butir kini diberi keterangan: <b>sudah</b>, <b>draf</b> yang menunggu persetujuan, <b>masih ditunggu</b>, atau <b>nanti</b>. Coding tetap bisa dimulai; selama data belum ada, website memakai data contoh.</p>
+
+  <div class="ringkas">
+    <div class="meter" aria-hidden="true"><span data-meter></span></div>
+    <p class="ringkas__teks"><b data-hitung>0 dari 0</b> sudah ada atau sudah dijawab</p>
+  </div>
+
+  <nav aria-label="Bagian daftar">
+    <ul class="jump">
+      <li><a href="#sisa">Masih ditunggu</a></li>
+      <li><a href="#tanya">Perlu dijawab dulu</a></li>
+      <li><a href="#admin">Pengelola website</a></li>
+      <li><a href="#pengurus">Per pengurus</a></li>
+      <li><a href="#nanti">Boleh menyusul</a></li>
+      <li><a href="#diterima">Sudah diterima</a></li>
+    </ul>
+  </nav>
+
+  <section class="bag" id="sisa" aria-labelledby="sisa-h">
+    <h2 id="sisa-h">Masih ditunggu</h2>
+    <p>Ringkasan butir yang belum lengkap, dari semua bagian di bawah.</p>
+    <ul class="sisa" data-sisa></ul>
+  </section>
+
+  <section class="bag" id="tanya" aria-labelledby="tanya-h">
+    <h2 id="tanya-h">Perlu dijawab dulu</h2>
+    <p>Muncul setelah membaca file SK dan usulan penomoran surat di folder proyek.</p>
+    <ol class="daftar daftar--no" data-grup="Pertanyaan">
+      <li class="cek"><label><input type="checkbox" data-id="t1"><span class="cek__isi"><b>Nomor SK yang benar.</b> Halaman 1 tertulis <code>005/D.032/MGMP-BIG/VIII/2026</code>, sedangkan Lampiran I dan II tertulis <code>006/D.001/MGMP-BIG/VIII/2026</code>.<small>Ditanyakan ke Sekretaris. Dipakai di halaman Tentang dan data periode kepengurusan.</small></span></label></li>
+      <li class="cek"><label><input type="checkbox" data-id="t2"><span class="cek__isi"><b>Status usulan penomoran surat.</b> Kolom keputusan di halaman 9 masih kosong. Apakah usulan sudah disetujui rapat pengurus dan berlaku sejak 21 September 2026, dan apakah ada perubahan?<small>Ditanyakan ke Sekretaris dan Ketua.</small></span></label></li>
+      <li class="cek"><label><input type="checkbox" data-id="t3"><span class="cek__isi"><b>Siapa yang mengambil nomor sertifikat.</b> Usulan menetapkan Sekretaris sebagai satu-satunya pengambil nomor. Sertifikat di website terbit otomatis saat presensi ditutup, jadi satu nomor urut kode G per kegiatan perlu dicadangkan lebih dulu. Usul: buku agenda surat keluar dipindah ke Ruang Administrasi, dan nomor sertifikat dicadangkan otomatis saat Sekretaris membuat kegiatan.<small>Ditanyakan ke Sekretaris. Nomor peserta mengikuti urutan scan QR, yang sama dengan urutan daftar hadir; yang datang terlambat masuk di bawah.</small></span></label></li>
+      <li class="cek"><label><input type="checkbox" data-id="t4"><span class="cek__isi"><b>Format nomor anggota.</b> Usulan penomoran hanya mengatur surat dan sertifikat. Bila belum ada aturan, contoh di PLANNING bisa dipakai: <code>MGMP-BIG-SPG-2026-0042</code>.<small>Ditanyakan ke Koord. Keanggotaan dan Sekretaris. Dipakai di kartu anggota dan data anggota.</small></span></label></li>
+      <li class="cek"><label><input type="checkbox" data-id="t5"><span class="cek__isi"><b>Nomor urut surat keluar terakhir saat website mulai dipakai.</b> Supaya deret nomor dari website melanjutkan buku agenda tanpa nomor ganda.<small>Ditanyakan ke Sekretaris, menjelang peluncuran.</small></span></label></li>
+      <li class="cek"><label><input type="checkbox" data-id="t6"><span class="cek__isi"><b>Alamat sekretariat.</b> Kop SK memuat Jl. Wijaya Kusuma No. 2, Sampang 69213. Apakah alamat ini dipakai di halaman Kontak?<small>Ditanyakan ke Ketua.</small></span></label></li>
+      <li class="cek"><label><input type="checkbox" data-id="t7"><span class="cek__isi"><b>Asal sekolah pengurus di halaman publik.</b> Lampiran I SK memuat asal sekolah tiap pengurus. Boleh ditampilkan di halaman Struktur Pengurus? NIP, NUPTK, dan pangkat tetap tidak ditampilkan.<small>Ditanyakan ke Ketua.</small></span></label></li>
+      <li class="cek"><label><input type="checkbox" data-id="t8"><span class="cek__isi"><b>Sebutan di website.</b> SK memakai "Tim Penggerak Komunitas Belajar", sedangkan website menyebut "pengurus". Cukup "pengurus", dengan nama lengkap SK disebut di halaman Tentang?<small>Ditanyakan ke Ketua.</small></span></label></li>
+    </ol>
+  </section>
+
+  <section class="bag" id="admin" aria-labelledby="admin-h">
+    <h2 id="admin-h">Pengelola website, sebelum coding dimulai</h2>
+    <p>Disiapkan sendiri oleh pengelola website pada minggu pertama dan kedua (Fase 0).</p>
+    <ul class="daftar" data-grup="Pengelola website">
+      <li class="cek"><label><input type="checkbox" data-id="a1"><span class="cek__isi"><b>Nama pengelola website untuk akun Admin.</b><small>Tampil di Ruang Sistem dan log aktivitas. Sampai diisi, tertulis "Pengelola website".</small></span></label></li>
+      <li class="cek"><label><input type="checkbox" data-id="a2"><span class="cek__isi"><b>Akun Google organisasi</b> dengan verifikasi 2 langkah, serta email dan nomor HP pemulihan milik organisasi.<small>Akun ini memiliki semua spreadsheet, folder Drive, dan Apps Script. Kata sandinya dipegang Ketua dan satu admin.</small></span></label></li>
+      <li class="cek"><label><input type="checkbox" data-id="a3"><span class="cek__isi"><b>Akses panel registrar domain.</b> Untuk mengganti nameserver ke Cloudflare. Sekalian catat record DNS yang sudah ada (misalnya email) dan cek apakah DNSSEC aktif.<small>Bila DNSSEC aktif, matikan dulu sebelum nameserver diganti.</small></span></label></li>
+      <li class="cek"><label><input type="checkbox" data-id="a4"><span class="cek__isi"><b>Tanggal kedaluwarsa domain</b>, dan nyalakan perpanjangan otomatis bila registrar menyediakannya.<small>Dicatat di Ruang Sistem supaya pengingat 60 dan 30 hari sebelumnya berjalan.</small></span></label></li>
+      <li class="cek"><label><input type="checkbox" data-id="a5"><span class="cek__isi"><b>Alamat email resmi</b> dan kotak masuk tujuan penerusannya.<small>Mockup memakai <code>info@mgmpbigsampang.or.id</code> hanya sebagai contoh.</small></span></label></li>
+      <li class="cek"><label><input type="checkbox" data-id="a6"><span class="cek__isi"><b>Akun GitHub (repo privat) dan akun Cloudflare</b> atas nama organisasi.</span></label></li>
+      <li class="cek"><label><input type="checkbox" data-id="a7"><span class="cek__isi"><b>Email Google admin cadangan</b>, yaitu Koord. Teknologi dan Media Pembelajaran.<small>Minimal ada 2 admin supaya akses tidak hilang.</small></span></label></li>
+      <li class="cek"><label><input type="checkbox" data-id="a8"><span class="cek__isi"><b>Daftar libur nasional dan cuti bersama 2027</b> dari SKB resmi.<small>Untuk kalender kegiatan. Diisi di Ruang Sistem.</small></span></label></li>
+      <li class="cek"><label><input type="checkbox" data-id="a9"><span class="cek__isi"><b>Draf Kebijakan Privasi</b> sesuai UU No. 27 Tahun 2022, lalu disetujui Ketua.<small>Ditautkan di formulir pendaftaran; anggota menyetujuinya saat mendaftar.</small></span></label></li>
+    </ul>
+  </section>
+
+  <section class="bag" id="pengurus" aria-labelledby="pengurus-h">
+    <h2 id="pengurus-h">Per pengurus, sebelum uji coba</h2>
+    <p>Dibutuhkan sebelum uji coba internal di minggu ke-11. Tombol "Salin untuk WhatsApp" menyalin hanya yang belum dicentang, siap dikirim ke orangnya.</p>
+
+    <div class="orang">
+      <div class="orang__atas">
+        <h3 id="o-ketua">Ketua<small>Swasti Shinta Meirina, S.Pd.</small></h3>
+        <button class="btn" type="button" data-salin="o-ketua"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><span>Salin untuk WhatsApp</span><span class="sr-only">: daftar Ketua</span></button>
+      </div>
+      <ul class="daftar" data-grup="Ketua">
+        <li class="cek"><label><input type="checkbox" data-id="k1"><span class="cek__isi"><b>Sejarah singkat, visi, misi, dan nilai MGMP</b> untuk halaman Tentang.</span></label></li>
+        <li class="cek"><label><input type="checkbox" data-id="k2"><span class="cek__isi"><b>Sambutan Ketua</b> sekitar 100 kata, dengan foto.</span></label></li>
+        <li class="cek"><label><input type="checkbox" data-id="k3"><span class="cek__isi"><b>Izin tertulis Dinas Pendidikan</b> untuk mencantumkan pejabat Dinas di sertifikat, beserta scan tanda tangan dan cap, serta nama dan jabatan pejabat yang tercantum.<small>Untuk opsi penanda tangan 1 (Ketua dan "Mengetahui" Dinas). Selama belum ada, opsi ini tidak muncul.</small></span></label></li>
+      </ul>
+    </div>
+
+    <div class="orang">
+      <div class="orang__atas">
+        <h3 id="o-sekretaris">Sekretaris<small>Jamaluddin, M.Pd.</small></h3>
+        <button class="btn" type="button" data-salin="o-sekretaris"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><span>Salin untuk WhatsApp</span><span class="sr-only">: daftar Sekretaris</span></button>
+      </div>
+      <ul class="daftar" data-grup="Sekretaris">
+        <li class="cek"><label><input type="checkbox" data-id="s1"><span class="cek__isi"><b>AD/ART dalam PDF</b> untuk halaman Tentang.</span></label></li>
+        <li class="cek"><label><input type="checkbox" data-id="s2"><span class="cek__isi"><b>Agenda 3 bulan pertama setelah peluncuran</b>, termasuk rencana kegiatan yang tanggalnya belum pasti.</span></label></li>
+        <li class="cek"><label><input type="checkbox" data-id="s3"><span class="cek__isi"><b>Desain latar sertifikat</b> A4 lanskap (boleh dari Canva), dengan bagian nama, nomor, dan tanda tangan dikosongkan.<small>Bersama Koord. Publikasi.</small></span></label></li>
+        <li class="cek"><label><input type="checkbox" data-id="s4"><span class="cek__isi"><b>Scan tanda tangan Ketua dan Sekretaris serta cap MGMP</b>, berupa PNG berlatar transparan.<small>Untuk opsi penanda tangan 2 dan 3.</small></span></label></li>
+        <li class="cek"><label><input type="checkbox" data-id="s5"><span class="cek__isi"><b>Pertanyaan yang sering diajukan anggota</b>, beserta jawabannya, untuk halaman FAQ.</span></label></li>
+      </ul>
+    </div>
+
+    <div class="orang">
+      <div class="orang__atas">
+        <h3 id="o-bendahara">Bendahara<small>Helmi, S.Pd.</small></h3>
+        <button class="btn" type="button" data-salin="o-bendahara"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><span>Salin untuk WhatsApp</span><span class="sr-only">: daftar Bendahara</span></button>
+      </div>
+      <ul class="daftar" data-grup="Bendahara">
+        <li class="cek"><label><input type="checkbox" data-id="b1"><span class="cek__isi"><b>Nominal iuran bulanan</b> dan bulan pertama tagihan.<small>Nominal bisa diubah kapan saja dari dashboard.</small></span></label></li>
+        <li class="cek"><label><input type="checkbox" data-id="b2"><span class="cek__isi"><b>Rekening atas nama organisasi:</b> nama bank, nomor rekening, dan nama pemilik rekening.<small>Hanya tampil untuk anggota yang sudah masuk.</small></span></label></li>
+        <li class="cek"><label><input type="checkbox" data-id="b3"><span class="cek__isi"><b>QRIS atas nama organisasi</b>, gambar QR resolusi tinggi.</span></label></li>
+        <li class="cek"><label><input type="checkbox" data-id="b4"><span class="cek__isi"><b>Saldo kas awal</b> dan catatan pemasukan serta pengeluaran tahun berjalan.<small>Untuk buku kas dan ringkasan kas yang dilihat anggota.</small></span></label></li>
+      </ul>
+    </div>
+
+    <div class="orang">
+      <div class="orang__atas">
+        <h3 id="o-keanggotaan">Koord. Keanggotaan dan Pengembangan Organisasi<small>Anis Nurlaili, S.Pd.</small></h3>
+        <button class="btn" type="button" data-salin="o-keanggotaan"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><span>Salin untuk WhatsApp</span><span class="sr-only">: daftar Koord. Keanggotaan</span></button>
+      </div>
+      <ul class="daftar" data-grup="Koord. Keanggotaan">
+        <li class="cek"><label><input type="checkbox" data-id="g1"><span class="cek__isi"><b>Data anggota dalam Excel:</b> nama lengkap dan gelar, sapaan, sekolah, kecamatan, nomor WhatsApp, dan email Google yang dipakai di HP. NIP dan NUPTK boleh dikosongkan.<small>Email Google wajib, karena anggota masuk ke website dengan akun itu.</small></span></label></li>
+        <li class="cek"><label><input type="checkbox" data-id="g2"><span class="cek__isi"><b>Daftar SMP negeri dan swasta se-Kabupaten Sampang</b>, dengan NPSN dan kecamatannya.<small>Untuk pilihan sekolah di formulir pendaftaran.</small></span></label></li>
+      </ul>
+    </div>
+
+    <div class="orang">
+      <div class="orang__atas">
+        <h3 id="o-publikasi">Koord. Publikasi dan Dokumentasi<small>Siti Nurul Azizah, S.Pd.</small></h3>
+        <button class="btn" type="button" data-salin="o-publikasi"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><span>Salin untuk WhatsApp</span><span class="sr-only">: daftar Koord. Publikasi</span></button>
+      </div>
+      <ul class="daftar" data-grup="Koord. Publikasi">
+        <li class="cek"><label><input type="checkbox" data-id="p1"><span class="cek__isi"><b>Logo final</b> dengan ejaan "KONTRIBUSI", ditambah versi vektor (SVG, AI, atau CDR) bila ada.<small>Logo yang ada sekarang masih tertulis "KONSTRIBUSI".</small></span></label></li>
+        <li class="cek"><label><input type="checkbox" data-id="p2"><span class="cek__isi"><b>Foto formal 10 pengurus</b>, sebaiknya berlatar polos dengan posisi yang sama.</span></label></li>
+        <li class="cek"><label><input type="checkbox" data-id="p3"><span class="cek__isi"><b>Gambar banner pertama:</b> 1920 × 640 px untuk layar lebar dan 1080 × 1080 px untuk HP.</span></label></li>
+        <li class="cek"><label><input type="checkbox" data-id="p4"><span class="cek__isi"><b>10 sampai 20 foto kegiatan terbaik</b> dalam resolusi tinggi, dan <b>5 sampai 10 berita kegiatan lama</b>.<small>Foto siswa hanya dengan izin sekolah atau orang tua.</small></span></label></li>
+        <li class="cek"><label><input type="checkbox" data-id="p5"><span class="cek__isi"><b>Nomor WhatsApp sekretariat dan alamat akun media sosial resmi</b> untuk halaman Kontak dan bagian bawah situs.</span></label></li>
+      </ul>
+    </div>
+
+    <div class="orang">
+      <div class="orang__atas">
+        <h3 id="o-bidang">Semua koordinator bidang<small>7 koordinator sesuai SK</small></h3>
+        <button class="btn" type="button" data-salin="o-bidang"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><span>Salin untuk WhatsApp</span><span class="sr-only">: daftar koordinator bidang</span></button>
+      </div>
+      <ul class="daftar" data-grup="Koordinator bidang">
+        <li class="cek"><label><input type="checkbox" data-id="d1"><span class="cek__isi"><b>Program kerja tiap bidang</b> dengan target yang bisa diukur (misalnya 4 workshop, 30 materi).<small>Dipakai untuk progres di Ruang Bidang dan Ruang Kendali. Deskripsi tugas tidak perlu ditulis lagi: rincian tugas di Lampiran II SK sudah bisa dipakai.</small></span></label></li>
+        <li class="cek"><label><input type="checkbox" data-id="d2"><span class="cek__isi"><b>20 sampai 30 materi awal</b> untuk Bank Materi dan Media.<small>Koord. Kurikulum dan Pembelajaran bersama Koord. Teknologi dan Media Pembelajaran.</small></span></label></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="bag" id="nanti" aria-labelledby="nanti-h">
+    <h2 id="nanti-h">Boleh menyusul setelah peluncuran</h2>
+    <p>Untuk fitur V1, bulan keempat sampai keenam.</p>
+    <ul class="daftar" data-grup="Menyusul">
+      <li class="cek"><label><input type="checkbox" data-id="n1"><span class="cek__isi"><b>Contoh kisi-kisi dan soal</b> untuk bank soal.<small>Koord. Evaluasi dan Asesmen.</small></span></label></li>
+      <li class="cek"><label><input type="checkbox" data-id="n2"><span class="cek__isi"><b>Konten English Corner</b> untuk satu bulan pertama.<small>Koord. Literasi dan Karya Inovatif.</small></span></label></li>
+      <li class="cek"><label><input type="checkbox" data-id="n3"><span class="cek__isi"><b>File kop surat</b> (Word atau gambar), bila surat akan dibuat dari website.<small>Sekretaris.</small></span></label></li>
+      <li class="cek"><label><input type="checkbox" data-id="n4"><span class="cek__isi"><b>Daftar mitra dan pendukung</b>, beserta logonya.<small>Koord. Keanggotaan.</small></span></label></li>
+    </ul>
+  </section>
+
+  <section class="bag bag--terima" id="diterima" aria-labelledby="diterima-h">
+    <h2 id="diterima-h">Sudah diterima</h2>
+    <ul class="terima">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span><b>Struktur pengurus</b>, 10 nama dan jabatan.<small>Diterima 10 Desember 2026.</small></span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span><b>File SK Tim Penggerak Komunitas Belajar periode 2026–2029</b>, ditetapkan 10 Agustus 2026, lengkap dengan rincian tugas tiap jabatan.<small>Nomor yang dipakai: 005/D.032/MGMP-BIG/VIII/2026.</small></span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span><b>Usulan kode dan penomoran surat</b> dari Sekretaris, September 2026: kode A sampai H, satu deret nomor surat keluar, dan pola khusus sertifikat <code>005/G.007.019/MGMP-BIG/I/2027</code>.<small>Disetujui 11 Desember 2026.</small></span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span><b>Logo PNG 2314 × 2314 px</b>, ejaan KONTRIBUSI sudah diperbaiki.<small>Ada di folder bahan/logo dalam tiga ukuran.</small></span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span><b>Domain mgmpbigsampang.or.id</b>, aktif sampai 27 Maret 2027.</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span><b>Data anggota dari formulir</b>, 116 isian atau 113 orang setelah isian ganda digabung.<small>Disimpan terpisah sebagai data pribadi.</small></span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span><b>Jadwal program kerja 2026–2029</b> dari Google Sheets.</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span><b>Draf sejarah, visi, misi, dan AD/ART</b> dari Google Docs.</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span><b>Tarif iuran tiga golongan dan rekening Bank Jatim</b>.<small>Diterima 11 Desember 2026.</small></span></li>
+    </ul>
+    <p class="catatan">NIP, NUPTK, dan pangkat di SK tidak disalin ke website. Data itu hanya masuk lewat impor data anggota dan tidak pernah tampil di halaman publik.</p>
+  </section>
+</div>
+<p class="toast" role="status" data-toast></p>
+
+<script>
+(() => {
+  'use strict';
+  const KUNCI = 'mgmp-daftar-data';
+  const kotak = [...document.querySelectorAll('.cek input')];
+  let simpan = {};
+  try { simpan = JSON.parse(localStorage.getItem(KUNCI)) || {}; } catch (e) { simpan = {}; }
+  const toastEl = document.querySelector('[data-toast]');
+  let t;
+  const toast = (m) => { toastEl.textContent = m; toastEl.classList.add('is-on'); clearTimeout(t); t = setTimeout(() => toastEl.classList.remove('is-on'), 3200); };
+  const hitung = () => {
+    const n = kotak.filter((k) => k.checked).length;
+    document.querySelector('[data-hitung]').textContent = `${n} dari ${kotak.length}`;
+    document.querySelector('[data-meter]').style.setProperty('--p', `${Math.round((n / kotak.length) * 100)}%`);
+    kotak.forEach((k) => k.closest('.cek').classList.toggle('is-ada', k.checked));
+  };
+  /* Jawaban pengurus, 11 Desember 2026. ok: sudah · draf: menunggu persetujuan · tunggu: masih ditunggu · nanti: boleh menyusul */
+  const JAWAB = {
+    t1: ['ok', '005/D.032/MGMP-BIG/VIII/2026. Lampiran I di SK masih tertulis 006/D.001; mohon diseragamkan bila SK dicetak ulang.'],
+    t2: ['ok', 'Pedoman disetujui dan dicatat di PLANNING, Lampiran B.'],
+    t3: ['ok', 'Sekretaris tetap satu-satunya pengambil nomor. Nomor urut kode G dipesan otomatis saat kegiatan dibuat dan tercatat di buku agenda surat keluar.'],
+    t4: ['ok', 'Dipersingkat menjadi BIG-26-042: tahun bergabung dan nomor urut.'],
+    t5: ['ok', '039. Sisa 2026 melanjutkan dari 040; mulai 1 Januari 2027 kembali ke 001.'],
+    t6: ['ok', 'Jl. Wijaya Kusuma No. 2, Sampang 69213.'],
+    t7: ['ok', 'Ya, asal sekolah pengurus ditampilkan.'],
+    t8: ['ok', 'Disebut "pengurus"; nama lengkap dari SK ditulis di halaman Tentang.'],
+    a1: ['ok', 'Jamaluddin.'],
+    a2: ['ok', 'Memakai akun Google pengelola website.'],
+    a3: ['nanti', 'Menyusul, sebelum domain diperpanjang.'],
+    a4: ['ok', '27 Maret 2027. Perpanjang paling lambat awal Maret.'],
+    a5: ['ok', 'info@mgmpbigsampang.or.id, diteruskan ke Gmail organisasi.'],
+    a6: ['ok', 'Sudah ada.'],
+    a7: ['ok', 'Akun Google kedua milik pengelola website. Koord. Teknologi tetap disarankan menjadi admin kedua, supaya akses tidak bergantung pada satu orang.'],
+    a8: ['ok', 'Dari SKB 3 Menteri: 18 libur nasional dan 8 cuti bersama 2027.'],
+    a9: ['draf', 'Draf sudah ditulis, menunggu dibaca Ketua. Sebaiknya ditinjau pihak yang paham hukum sebelum terbit.'],
+    k1: ['draf', 'Draf dari dokumen pengurus sudah dirapikan. Tahun berdiri 2005 diambil dari SINDARA; mohon dilengkapi tokoh perintisnya.'],
+    k2: ['draf', 'Teks draf sudah dibuat, menunggu persetujuan Ketua. Foto menyusul.'],
+    k3: ['nanti', 'Belum diperlukan. Opsi penanda tangan 1 disembunyikan.'],
+    s1: ['draf', 'AD/ART sudah dirapikan dalam Word, menunggu pengesahan Musyawarah Anggota.'],
+    s2: ['nanti', 'Menyusul. Bahan awal diambil dari jadwal program kerja.'],
+    s3: ['ok', 'Sudah didesain: A4 lanskap, versi dengan dan tanpa judul.'],
+    s4: ['nanti', 'Menyusul.'],
+    s5: ['draf', 'FAQ sudah ditulis, menunggu persetujuan.'],
+    b1: ['ok', 'Golongan A Rp25.000 (PNS dan PPPK), B Rp15.000 (PPPK Paruh Waktu dan honorer bersertifikat pendidik), C tidak ditagih (honorer belum bersertifikat pendidik).'],
+    b2: ['ok', 'Bank Jatim 0243579091 a.n. Helmi (Bendahara). Bila memungkinkan, buka rekening atas nama organisasi.'],
+    b3: ['tunggu', 'Belum ada. Iuran tetap bisa lewat transfer atau tunai.'],
+    b4: ['nanti', 'Menyusul.'],
+    g1: ['draf', '130 anggota: formulir pendaftaran digabung dengan daftar komunitas di SINDARA. 100 email belajar.id sudah terisi. Masih perlu email 30 anggota yang belum ada di SINDARA, WhatsApp dan status 17 anggota yang hanya ada di SINDARA, dan sertifikat pendidik 28 anggota non-ASN.'],
+    g2: ['ok', '345 SMP (53 negeri, 292 swasta) dari Data Referensi Kemendikdasmen.'],
+    p1: ['ok', 'Ejaan KONTRIBUSI sudah diperbaiki.'],
+    p2: ['nanti', 'Diunggah sendiri oleh tiap pengurus setelah website jalan.'],
+    p3: ['draf', 'Banner sementara sudah dibuat. Banner dengan foto kegiatan menyusul.'],
+    p4: ['nanti', 'Menyusul. Sementara memakai foto contoh.'],
+    p5: ['ok', 'WhatsApp Ketua 0813-3351-3242 dan Sekretaris 0823-3273-4002. Akun media sosial menyusul.'],
+    d1: ['ok', 'Dari jadwal program kerja 2026–2029.'],
+    d2: ['nanti', 'Menyusul.'],
+  };
+  const LABEL = { ok: 'Sudah', draf: 'Draf', tunggu: 'Masih ditunggu', nanti: 'Nanti' };
+  const IKON = { ok: '<path d="m5 12 5 5 9-10"/>', draf: '<path d="M4 20h4L19 9l-4-4L4 16z"/>', tunggu: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>', nanti: '<path d="M5 12h14"/>' };
+  kotak.forEach((k) => {
+    const j = JAWAB[k.dataset.id];
+    if (!j) return;
+    const p = document.createElement('p');
+    p.className = `jawab is-${j[0]}`;
+    p.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${IKON[j[0]]}</svg><span><b>${LABEL[j[0]]}.</b> </span>`;
+    p.lastChild.append(j[1]);
+    k.closest('.cek').append(p);
+  });
+  const sisa = document.querySelector('[data-sisa]');
+  const URUT = { tunggu: 0, draf: 1, nanti: 2 };
+  kotak.filter((k) => JAWAB[k.dataset.id] && JAWAB[k.dataset.id][0] !== 'ok')
+    .sort((x, y) => URUT[JAWAB[x.dataset.id][0]] - URUT[JAWAB[y.dataset.id][0]])
+    .forEach((k) => {
+    const [st, teks] = JAWAB[k.dataset.id];
+    const li = document.createElement('li');
+    const b = document.createElement('b');
+    b.textContent = `${LABEL[st]}: ${k.closest('.cek').querySelector('.cek__isi b').textContent.replace(/[.:]$/, '').replace(/^Draf /, '')}`;
+    const sm = document.createElement('small');
+    sm.textContent = teks;
+    li.append(b, sm);
+    sisa.append(li);
+  });
+  kotak.forEach((k) => {
+    const j = JAWAB[k.dataset.id];
+    k.checked = k.dataset.id in simpan ? !!simpan[k.dataset.id] : !!(j && j[0] === 'ok');
+    k.addEventListener('change', () => {
+      simpan[k.dataset.id] = k.checked;
+      try { localStorage.setItem(KUNCI, JSON.stringify(simpan)); } catch (e) { /* mode privat */ }
+      hitung();
+    });
+  });
+  hitung();
+
+  /* Teks WhatsApp: hanya butir yang belum dicentang, tanpa catatan kecil */
+  const teksButir = (li) => {
+    const isi = li.querySelector('.cek__isi').cloneNode(true);
+    isi.querySelectorAll('small').forEach((s) => s.remove());
+    return isi.textContent.replace(/\s+/g, ' ').trim();
+  };
+  document.querySelectorAll('[data-salin]').forEach((b) => b.addEventListener('click', async () => {
+    const h = document.getElementById(b.dataset.salin);
+    const jabatan = h.firstChild.textContent.trim();
+    const sisa = [...h.closest('.orang').querySelectorAll('.cek')].filter((li) => !li.querySelector('input').checked);
+    const label = b.querySelector('span');
+    if (!sisa.length) { toast(`Semua data dari ${jabatan} sudah ada.`); return; }
+    const teks = [
+      '*Data untuk website MGMP Bahasa Inggris SMP Kabupaten Sampang*',
+      `Untuk ${jabatan}:`,
+      '',
+      ...sisa.map((li, i) => `${i + 1}. ${teksButir(li)}`),
+      '',
+      'Mohon dikirim ke pengelola website. Selama belum ada, website memakai data contoh. Terima kasih.',
+    ].join('\n');
+    try {
+      await navigator.clipboard.writeText(teks);
+      b.classList.add('is-ok');
+      label.textContent = 'Tersalin';
+      toast(`${sisa.length} butir untuk ${jabatan} tersalin. Tempel di WhatsApp.`);
+      setTimeout(() => { b.classList.remove('is-ok'); label.textContent = 'Salin untuk WhatsApp'; }, 2400);
+    } catch (e) {
+      toast('Browser menolak menyalin. Pilih teksnya lalu salin manual.');
+    }
+  }));
+  document.querySelector('[data-cetak]').addEventListener('click', () => window.print());
+})();
+</script>
+</body>
+</html>

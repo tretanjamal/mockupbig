@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mockup tampilan: MGMP Bahasa Inggris SMP Kabupaten Sampang</title>
+<link rel="icon" type="image/png" href="aset/simbol-64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..700,0..100&amp;family=Plus+Jakarta+Sans:wght@400..800&amp;display=swap">
+<style>
+  :root {
+    --ink: #16213E; --slate: #475569; --line: #DCE7E7; --red: #E62129; --red-dark: #B91C22;
+    --teal: #0E7C86; --mint: #E9FEFE; --tur: #F2A900; --paper: #F8FBFB;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0; background: #E4EDED; color: var(--ink);
+    font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif; font-size: 15px; line-height: 1.6;
+  }
+  .wrap { max-width: 1560px; margin: 0 auto; padding: 32px clamp(16px, 3vw, 40px) 64px; }
+  .board-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 32px; margin-bottom: 20px; }
+  .board-head .brand { display: flex; align-items: center; gap: 14px; }
+  .board-head img { width: 56px; height: 56px; }
+  h1 {
+    margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 620; font-size: clamp(28px, 3vw, 40px); line-height: 1.1;
+    font-variation-settings: "SOFT" 50; letter-spacing: -.01em;
+  }
+  .board-head p { margin: 4px 0 0; color: var(--slate); }
+  .disclaimer { padding: 8px 14px; border-radius: 999px; background: #FFF1C2; color: #7A4D00; font-weight: 700; font-size: 14px; }
+  .jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 36px; padding: 0; list-style: none; }
+  .jump a {
+    display: inline-block; padding: 7px 14px; border-radius: 999px; background: #fff; box-shadow: inset 0 0 0 1px #C9D8D8;
+    color: var(--ink); font-weight: 700; font-size: 14px; text-decoration: none;
+  }
+  .jump a:hover { box-shadow: inset 0 0 0 1.5px var(--ink); }
+
+  .board-sec { scroll-margin-top: 24px; }
+  .board-sec + .board-sec { margin-top: 72px; padding-top: 44px; border-top: 1px solid #C9D8D8; }
+  .sec-h {
+    display: flex; align-items: center; gap: 12px; margin: 0 0 6px;
+    font-family: Fraunces, Georgia, serif; font-weight: 620; font-size: clamp(22px, 2.2vw, 28px); line-height: 1.2;
+    font-variation-settings: "SOFT" 50;
+  }
+  .sec-h i { flex: none; width: 12px; height: 12px; border-radius: 50%; background: var(--red); }
+  .sec-h i.teal { background: var(--teal); }
+  .sec-h i.indigo { background: #4F46E5; }
+  .sec-h i.zamrud { background: #047857; }
+  .sec-h i.navy { background: #1B2A4E; }
+  .sec-h i.ungu { background: #7C3AED; }
+  .sec-h i.koral { background: #E4572E; }
+  .sec-h i.slate { background: #334155; }
+  .sub-h { margin: 28px 0 14px; font-size: 17px; font-weight: 800; }
+  .sec-lead + .sub-h { margin-top: 8px; }
+  .sec-lead { max-width: 72ch; margin: 0 0 24px; color: var(--slate); }
+
+  .frames { display: grid; gap: 40px; align-items: start; }
+  @media (min-width: 1100px) { .frames { grid-template-columns: minmax(0, 1fr) 360px; } }
+  figure { margin: 0; min-width: 0; }
+  figcaption { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; margin-bottom: 10px; font-weight: 800; }
+  figcaption a { color: var(--red-dark); font-weight: 700; text-underline-offset: 3px; }
+  .browser { overflow: hidden; border-radius: 12px; background: #fff; box-shadow: 0 0 0 1px rgba(22, 33, 62, .08), 0 30px 60px -32px rgba(22, 33, 62, .55); }
+  .browser__bar { display: flex; align-items: center; height: 40px; padding: 0 14px; background: #F1F5F5; border-bottom: 1px solid var(--line); }
+  .browser__url {
+    display: flex; align-items: center; justify-content: center; gap: 6px;
+    width: min(420px, 70%); height: 26px; margin: 0 auto; border: 1px solid var(--line); border-radius: 13px;
+    background: #fff; color: var(--slate); font-size: 13px;
+  }
+  .browser__url svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+  .viewport { position: relative; overflow: hidden; }
+  .viewport iframe { position: absolute; inset: 0 auto auto 0; border: 0; transform-origin: 0 0; background: #fff; }
+  .phone { width: fit-content; margin-inline: auto; padding: 12px; border-radius: 46px; background: #1B2338; box-shadow: 0 30px 60px -30px rgba(22, 33, 62, .7); }
+  .phone .viewport { border-radius: 34px; }
+
+  .notes { display: grid; gap: 20px; margin-top: 40px; }
+  @media (min-width: 760px) { .notes { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1200px) { .notes { grid-template-columns: repeat(3, 1fr); } }
+  .note { padding: 20px 22px; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+  .note h3 { margin: 0 0 8px; font-size: 16px; font-weight: 800; }
+  .note ul { margin: 0; padding-left: 18px; }
+  .note li + li { margin-top: 6px; }
+  .warna { display: grid; gap: 8px 40px; }
+  @media (min-width: 760px) { .warna { grid-template-columns: repeat(3, auto); justify-content: start; } }
+  .swatches { display: grid; gap: 8px; list-style: none; margin: 0; padding: 0 !important; }
+  .swatches li { display: flex; align-items: center; gap: 10px; margin: 0 !important; }
+  .swatches i { width: 24px; height: 24px; border-radius: 6px; box-shadow: inset 0 0 0 1px rgba(22, 33, 62, .12); }
+  .swatches code { margin-left: auto; padding-left: 16px; color: var(--slate); font-size: 13px; }
+  :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="board-head">
+    <div class="brand">
+      <img src="aset/logo-168.webp" alt="" width="168" height="168">
+      <div>
+        <h1>Mockup tampilan</h1>
+        <p>MGMP Bahasa Inggris SMP Kabupaten Sampang. Versi 9, 11 Desember 2026, dengan data dari pengurus.</p>
+      </div>
+    </div>
+    <p class="disclaimer">Teks, angka, nama sekolah, dan gambar masih contoh</p>
+  </header>
+  <nav aria-label="Bagian papan">
+    <ul class="jump">
+      <li><a href="#beranda">Beranda publik</a></li>
+      <li><a href="#ruang-guru">Ruang Guru (dashboard anggota)</a></li>
+      <li><a href="#ruang-administrasi">Ruang Administrasi (Sekretaris)</a></li>
+      <li><a href="#ruang-keuangan">Ruang Keuangan (Bendahara)</a></li>
+      <li><a href="#ruang-kendali">Ruang Kendali (Ketua)</a></li>
+      <li><a href="#ruang-bidang">Ruang Bidang (Koordinator)</a></li>
+      <li><a href="#ruang-redaksi">Ruang Redaksi (Publikasi)</a></li>
+      <li><a href="#ruang-sistem">Ruang Sistem (Admin)</a></li>
+      <li><a href="#warna">Warna &amp; huruf</a></li>
+      <li><a href="daftar-data.html">Data yang perlu disiapkan</a></li>
+    </ul>
+  </nav>
+
+  <section class="board-sec" id="beranda" aria-labelledby="beranda-h">
+    <h2 class="sec-h" id="beranda-h"><i aria-hidden="true"></i>Beranda publik</h2>
+    <p class="sec-lead">Halaman pertama yang dilihat semua orang, sebelum masuk.</p>
+    <div class="frames">
+      <figure>
+        <figcaption>Laptop, lebar 1440 px <a href="beranda.html" target="_blank" rel="noopener">Buka ukuran penuh</a></figcaption>
+        <div class="browser">
+          <div class="browser__bar">
+            <div class="browser__url"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>mgmpbigsampang.or.id</div>
+          </div>
+          <div class="viewport" data-vp data-w="1440" data-h="900">
+            <iframe src="beranda.html" title="Beranda versi laptop" width="1440" height="900"></iframe>
+          </div>
+        </div>
+      </figure>
+      <figure>
+        <figcaption>HP, lebar 390 px</figcaption>
+        <div class="phone">
+          <div class="viewport" data-vp data-w="390" data-h="844">
+            <iframe src="beranda.html" title="Beranda versi HP" width="390" height="844"></iframe>
+          </div>
+        </div>
+      </figure>
+    </div>
+    <div class="notes">
+      <div class="note">
+        <h3>Ide tampilan</h3>
+        <ul>
+          <li>Banner memakai kertas buku tulis: garis biru dan garis margin merah dari warna logo. Tulisan selalu di atas kertas putih, jadi tetap terbaca di atas foto apa pun tanpa lapisan gelap.</li>
+          <li>Statistik ditulis sebagai satu kalimat, angkanya diberi stabilo kuning.</li>
+          <li>Kosakata hari ini berbentuk sticky note berisi entri kamus.</li>
+          <li>Ajakan bergabung di bagian bawah memakai kertas yang sama dengan banner.</li>
+        </ul>
+      </div>
+      <div class="note">
+        <h3>Yang bisa dicoba</h3>
+        <ul>
+          <li>Ganti banner dengan panah, titik, atau geser jari di HP. Banner berhenti berganti selama kursor ada di atasnya.</li>
+          <li>Tombol Dengarkan di kosakata hari ini.</li>
+          <li>ID / EN di header: menu dan judul bagian ikut berganti.</li>
+          <li>Tombol Menu di menu bawah versi HP.</li>
+          <li>Sorot batang grafik anggota per kecamatan.</li>
+        </ul>
+      </div>
+      <div class="note">
+        <h3>Catatan</h3>
+        <ul>
+          <li>Gambar berupa ilustrasi pengganti. Nanti diganti foto kegiatan yang diunggah Admin atau Redaksi (1920×640 untuk laptop, 1080×1080 untuk HP).</li>
+          <li>Peta sebaran diganti grafik batang per kecamatan karena lebih mudah dibaca di HP. Peta interaktif tetap ada di halaman Direktori Anggota.</li>
+          <li>Sambutan ketua memakai teks contoh dan foto kosong, menunggu isi dari Ketua.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="board-sec" id="ruang-guru" aria-labelledby="rg-h">
+    <h2 class="sec-h" id="rg-h"><i class="teal" aria-hidden="true"></i>Ruang Guru, dashboard anggota</h2>
+    <p class="sec-lead">Yang dilihat anggota setelah masuk dengan Google. Contoh: Bu Rahma, tokoh rekaan dari PLANNING §2.1, pada Jumat, 11 Desember 2026.</p>
+    <div class="frames">
+      <figure>
+        <figcaption>Laptop, lebar 1440 px <a href="ruang-guru.html" target="_blank" rel="noopener">Buka ukuran penuh</a></figcaption>
+        <div class="browser">
+          <div class="browser__bar">
+            <div class="browser__url"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>mgmpbigsampang.or.id/dashboard#/anggota</div>
+          </div>
+          <div class="viewport" data-vp data-w="1440" data-h="900">
+            <iframe src="ruang-guru.html" title="Ruang Guru versi laptop" width="1440" height="900"></iframe>
+          </div>
+        </div>
+      </figure>
+      <figure>
+        <figcaption>HP, lebar 390 px</figcaption>
+        <div class="phone">
+          <div class="viewport" data-vp data-w="390" data-h="844">
+            <iframe src="ruang-guru.html" title="Ruang Guru versi HP" width="390" height="844"></iframe>
+          </div>
+        </div>
+      </figure>
+    </div>
+    <div class="notes">
+      <div class="note">
+        <h3>Ide tampilan</h3>
+        <ul>
+          <li>Ruang kerja yang tenang dengan aksen teal. Warna mencolok hanya untuk hal yang perlu ditindaklanjuti.</li>
+          <li>Kartu iuran meniru kartu iuran kertas: bulan lunas diberi cap LUNAS. Bulan yang belum dibayar berupa lingkaran putus-putus kuning, bukan merah, supaya tidak terasa menegur.</li>
+          <li>Kegiatan berikutnya berbentuk tiket dengan tombol utama Scan QR presensi.</li>
+          <li>Kalender kegiatan: tanggal merah untuk hari Minggu dan libur nasional, titik untuk kegiatan, lingkaran kosong untuk rencana kegiatan.</li>
+        </ul>
+      </div>
+      <div class="note">
+        <h3>Yang bisa dicoba</h3>
+        <ul>
+          <li>Scan QR presensi di tiket, tombol Absen di menu bawah HP, atau Presensi di sidebar. Lalu tekan Simulasikan QR terbaca, atau buka "Kamera bermasalah?" dan ketik 6 angka apa saja.</li>
+          <li>Ketuk tanggal 14, 23, atau 25 Desember di kalender, lalu pindah bulan dengan panah. Di laptop, tanggal juga bisa digeser dengan tombol panah keyboard.</li>
+          <li>Bayar iuran: centang bulan, pilih foto bukti, lalu kirim. Bulannya berubah menjadi "diperiksa Bendahara".</li>
+          <li>Lonceng notifikasi, Unduh PDF, Salin tautan, Dengarkan, dan ID / EN di sidebar atau lembar Menu.</li>
+          <li>Sorot bilah jam pelatihan untuk melihat nama kegiatannya.</li>
+        </ul>
+      </div>
+      <div class="note">
+        <h3>Catatan</h3>
+        <ul>
+          <li>Tidak ada tombol "hadir". Kehadiran hanya tercatat lewat scan QR di lokasi. Kode 6 angka dari layar panitia hanya cadangan bila kamera bermasalah.</li>
+          <li>Di mockup, kamera disimulasikan. Di situs asli, tombolnya langsung membuka kamera HP setelah izin kamera diberikan.</li>
+          <li>Isi kalender diatur Sekretaris dan Admin dari ruang kerja mereka. Contohnya ada di bagian Ruang Administrasi di bawah.</li>
+          <li>Jam pelatihan memakai bilah, bukan cincin seperti di PLANNING, karena lebih mudah dibaca. Perlu persetujuan.</li>
+          <li>Contoh anggota golongan A, Rp&nbsp;25.000 per bulan, dengan rekening Bank Jatim yang asli. Target 32&nbsp;JP hanya contoh.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="board-sec" id="ruang-administrasi" aria-labelledby="ra-h">
+    <h2 class="sec-h" id="ra-h"><i class="indigo" aria-hidden="true"></i>Ruang Administrasi, dashboard Sekretaris</h2>
+    <p class="sec-lead">Ruang kerja Sekretaris (Jamaluddin, M.Pd., sesuai SK) pada hari yang sama, saat rapat pengurus sedang berlangsung. Admin memakai halaman kalender yang sama.</p>
+    <h3 class="sub-h">Ringkasan</h3>
+    <div class="frames">
+      <figure>
+        <figcaption>Laptop, lebar 1440 px <a href="ruang-administrasi.html" target="_blank" rel="noopener">Buka ukuran penuh</a></figcaption>
+        <div class="browser">
+          <div class="browser__bar">
+            <div class="browser__url"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>mgmpbigsampang.or.id/dashboard#/sekretaris</div>
+          </div>
+          <div class="viewport" data-vp data-w="1440" data-h="900">
+            <iframe src="ruang-administrasi.html" title="Ringkasan Ruang Administrasi versi laptop" width="1440" height="900" loading="lazy"></iframe>
+          </div>
+        </div>
+      </figure>
+      <figure>
+        <figcaption>HP, lebar 390 px</figcaption>
+        <div class="phone">
+          <div class="viewport" data-vp data-w="390" data-h="844">
+            <iframe src="ruang-administrasi.html" title="Ringkasan Ruang Administrasi versi HP" width="390" height="844" loading="lazy"></iframe>
+          </div>
+        </div>
+      </figure>
+    </div>
+    <h3 class="sub-h">Kalender kegiatan</h3>
+    <div class="frames">
+      <figure>
+        <figcaption>Laptop, lebar 1440 px <a href="ruang-administrasi.html#kalender" target="_blank" rel="noopener">Buka ukuran penuh</a></figcaption>
+        <div class="browser">
+          <div class="browser__bar">
+            <div class="browser__url"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>mgmpbigsampang.or.id/dashboard#/sekretaris/kalender</div>
+          </div>
+          <div class="viewport" data-vp data-w="1440" data-h="900">
+            <iframe src="ruang-administrasi.html#kalender" title="Kalender kegiatan versi laptop" width="1440" height="900" loading="lazy"></iframe>
+          </div>
+        </div>
+      </figure>
+      <figure>
+        <figcaption>HP, menu bawah Kegiatan</figcaption>
+        <div class="phone">
+          <div class="viewport" data-vp data-w="390" data-h="844">
+            <iframe src="ruang-administrasi.html#kalender" title="Kalender kegiatan versi HP" width="390" height="844" loading="lazy"></iframe>
+          </div>
+        </div>
+      </figure>
+    </div>
+    <div class="notes">
+      <div class="note">
+        <h3>Ide tampilan</h3>
+        <ul>
+          <li>Aksen indigo dan susunan berbasis tabel, sesuai suasana "rapi dan produktif" di PLANNING. Di HP, tabel berubah menjadi kartu.</li>
+          <li>Satu hiasan saja: nomor surat berikutnya tampil sebagai cap stempel bertinta.</li>
+          <li>Kalender memberi warna, ikon, dan nama untuk tiap jenis kegiatan. Warnanya sudah diuji untuk buta warna, dan ikon tetap membedakan jenis tanpa warna.</li>
+          <li>Layar QR untuk proyektor berlatar gelap supaya terbaca dari belakang ruangan. Layar hanya menampilkan jumlah yang hadir, tanpa nama.</li>
+        </ul>
+      </div>
+      <div class="note">
+        <h3>Yang bisa dicoba</h3>
+        <ul>
+          <li>Tampilkan QR presensi: QR dan kode berganti tiap 30 detik, jumlah hadir bertambah sendiri. Lalu tekan Tutup presensi; Ringkasan ikut berubah.</li>
+          <li>Jadwalkan usulan Lomba Story Telling: tanggal sarannya jatuh pada Imlek, jadi formulir memberi peringatan. Ganti tanggalnya, lalu jadwalkan.</li>
+          <li>Ubah Workshop Deep Learning dan pindahkan ke tanggal lain: formulir menyebut 37 pendaftar akan diberi tahu.</li>
+          <li>Batalkan sebuah kegiatan: kegiatan tetap tampil dengan coretan dan alasannya, dan bisa dipulihkan.</li>
+          <li>Kalender: tanggal bisa digeser dengan tombol panah, Home/End, dan Page Up/Down. Ada juga tampilan Daftar.</li>
+        </ul>
+      </div>
+      <div class="note">
+        <h3>Catatan</h3>
+        <ul>
+          <li>Nomor surat sudah mengikuti pedoman: berikutnya 005/B.040/MGMP-BIG/XII/2026, karena nomor terakhir 039.</li>
+          <li>Libur nasional diambil dari SKB 3 Menteri 2026 dan 2027, diisi Admin; Sekretaris hanya membaca. Cuti bersama belum dimasukkan.</li>
+          <li>Pemberitahuan perubahan jadwal masuk ke notifikasi Ruang Guru. WhatsApp tetap lewat teks siap salin, sesuai PLANNING.</li>
+          <li>Pola di layar proyektor bukan kode QR asli. Situs asli membuat QR sungguhan yang berisi token presensi.</li>
+          <li>Nama pendaftar baru adalah rekaan.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="board-sec" id="ruang-keuangan" aria-labelledby="rk-h">
+    <h2 class="sec-h" id="rk-h"><i class="zamrud" aria-hidden="true"></i>Ruang Keuangan, dashboard Bendahara</h2>
+    <p class="sec-lead">Ruang kerja Bendahara (Helmi, S.Pd., sesuai PLANNING) pada hari yang sama. Bukti bayar yang dikirim Bu Rahma dari Ruang Guru ada di urutan pertama.</p>
+    <h3 class="sub-h">Ringkasan</h3>
+    <div class="frames">
+      <figure>
+        <figcaption>Laptop, lebar 1440 px <a href="ruang-keuangan.html" target="_blank" rel="noopener">Buka ukuran penuh</a></figcaption>
+        <div class="browser">
+          <div class="browser__bar">
+            <div class="browser__url"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>mgmpbigsampang.or.id/dashboard#/bendahara</div>
+          </div>
+          <div class="viewport" data-vp data-w="1440" data-h="900">
+            <iframe src="ruang-keuangan.html" title="Ringkasan Ruang Keuangan versi laptop" width="1440" height="900" loading="lazy"></iframe>
+          </div>
+        </div>
+      </figure>
+      <figure>
+        <figcaption>HP, lebar 390 px</figcaption>
+        <div class="phone">
+          <div class="viewport" data-vp data-w="390" data-h="844">
+            <iframe src="ruang-keuangan.html" title="Ringkasan Ruang Keuangan versi HP" width="390" height="844" loading="lazy"></iframe>
+          </div>
+        </div>
+      </figure>
+    </div>
+    <h3 class="sub-h">Iuran anggota dan buku kas</h3>
+    <div class="frames">
+      <figure>
+        <figcaption>Laptop, lebar 1440 px <a href="ruang-keuangan.html#iuran" target="_blank" rel="noopener">Buka ukuran penuh</a></figcaption>
+        <div class="browser">
+          <div class="browser__bar">
+            <div class="browser__url"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>mgmpbigsampang.or.id/dashboard#/bendahara/iuran</div>
+          </div>
+          <div class="viewport" data-vp data-w="1440" data-h="900">
+            <iframe src="ruang-keuangan.html#iuran" title="Matriks iuran versi laptop" width="1440" height="900" loading="lazy"></iframe>
+          </div>
+        </div>
+      </figure>
+      <figure>
+        <figcaption>HP, menu bawah Buku Kas</figcaption>
+        <div class="phone">
+          <div class="viewport" data-vp data-w="390" data-h="844">
+            <iframe src="ruang-keuangan.html#kas" title="Buku kas versi HP" width="390" height="844" loading="lazy"></iframe>
+          </div>
+        </div>
+      </figure>
+    </div>
+    <div class="notes">
+      <div class="note">
+        <h3>Ide tampilan</h3>
+        <ul>
+          <li>Aksen hijau zamrud, sesuai suasana "presisi" di PLANNING. Satu hiasan saja: Kas hari ini ditulis seperti buku kas tulisan tangan, dengan garis kolom hijau, tanda tambah dan kurang, serta garis ganda di bawah saldo. Halaman Buku Kas memakai garis yang sama.</li>
+          <li>Matriks iuran: tiap status punya warna, ikon, dan nama. Lunas berupa centang hijau, menunggu berupa jam kuning, belum dibayar berupa kotak merah, dibebaskan berupa arsir. Warnanya sudah diuji untuk buta warna.</li>
+          <li>Grafik arus kas: pemasukan di atas garis nol, pengeluaran di bawahnya, dalam satu sumbu. Angkanya juga tersedia sebagai tabel.</li>
+          <li>Di HP, matriks dan buku kas berubah menjadi kartu.</li>
+        </ul>
+      </div>
+      <div class="note">
+        <h3>Yang bisa dicoba</h3>
+        <ul>
+          <li>Periksa bukti Bu Rahma, lalu Terima. Saldo kas, persen lunas, dan angka di menu ikut berubah. Bukti Fathorrahman sengaja buram: coba Tolak, lalu pilih alasannya.</li>
+          <li>Matriks iuran: saring Belum lunas (urut dari tunggakan terbanyak), cari nama, atau ketuk kotak kuning untuk membuka buktinya.</li>
+          <li>Catat tunai: bulan yang dicentang selalu dimulai dari bulan tertua yang belum dibayar.</li>
+          <li>Catat transaksi: pengeluaran Rp&nbsp;750.000 tanpa anggaran kegiatan masuk daftar "Menunggu persetujuan Ketua". Pilih Rapat rutin Desember untuk melihat sisa anggarannya.</li>
+          <li>Salin pengingat di daftar tunggakan, dan sorot atau geser batang grafik dengan tombol panah.</li>
+        </ul>
+      </div>
+      <div class="note">
+        <h3>Catatan</h3>
+        <ul>
+          <li>Tarif sudah sesuai keputusan pengurus: golongan A Rp&nbsp;25.000, B Rp&nbsp;15.000, C tidak ditagih. Saring Golongan C untuk melihat anggota yang tidak ditagih. Batas Rp&nbsp;500.000 untuk persetujuan Ketua masih contoh.</li>
+          <li>Struk memakai rekening Bank Jatim yang asli; QRIS belum ada. Nama anggota, golongannya, dan angka kas tetap rekaan.</li>
+          <li>Iuran yang diterima masuk buku kas sebagai satu baris per hari, rinciannya ada di matriks. PLANNING §8.3 menulis satu baris per pembayaran; perlu persetujuan.</li>
+          <li>Transaksi tidak bisa dihapus. Kesalahan dikoreksi dengan baris koreksi.</li>
+          <li>Ubah tarif, Anggaran Kegiatan, Laporan, dan Transparansi belum dibuat. Nama anggota rekaan.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="board-sec" id="ruang-kendali" aria-labelledby="rkd-h">
+    <h2 class="sec-h" id="rkd-h"><i class="navy" aria-hidden="true"></i>Ruang Kendali, dashboard Ketua</h2>
+    <p class="sec-lead">Ruang kerja Ketua (Swasti Shinta Meirina, S.Pd., sesuai PLANNING) pada hari yang sama. Pengajuan printer yang ada di Ruang Keuangan menunggu keputusan di sini.</p>
+    <h3 class="sub-h">Ringkasan</h3>
+    <div class="frames">
+      <figure>
+        <figcaption>Laptop, lebar 1440 px <a href="ruang-kendali.html" target="_blank" rel="noopener">Buka ukuran penuh</a></figcaption>
+        <div class="browser">
+          <div class="browser__bar">
+            <div class="browser__url"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>mgmpbigsampang.or.id/dashboard#/ketua</div>
+          </div>
+          <div class="viewport" data-vp data-w="1440" data-h="900">
+            <iframe src="ruang-kendali.html" title="Ringkasan Ruang Kendali versi laptop" width="1440" height="900" loading="lazy"></iframe>
+          </div>
+        </div>
+      </figure>
+      <figure>
+        <figcaption>HP, lebar 390 px</figcaption>
+        <div class="phone">
+          <div class="viewport" data-vp data-w="390" data-h="844">
+            <iframe src="ruang-kendali.html" title="Ringkasan Ruang Kendali versi HP" width="390" height="844" loading="lazy"></iframe>
+          </div>
+        </div>
+      </figure>
+    </div>
+    <h3 class="sub-h">Program kerja dan persetujuan</h3>
+    <div class="frames">
+      <figure>
+        <figcaption>Laptop, lebar 1440 px <a href="ruang-kendali.html#proker" target="_blank" rel="noopener">Buka ukuran penuh</a></figcaption>
+        <div class="browser">
+          <div class="browser__bar">
+            <div class="browser__url"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>mgmpbigsampang.or.id/dashboard#/ketua/proker</div>
+          </div>
+          <div class="viewport" data-vp data-w="1440" data-h="900">
+            <iframe src="ruang-kendali.html#proker" title="Program kerja versi laptop" width="1440" height="900" loading="lazy"></iframe>
+          </div>
+        </div>
+      </figure>
+      <figure>
+        <figcaption>HP, menu bawah Persetujuan</figcaption>
+        <div class="phone">
+          <div class="viewport" data-vp data-w="390" data-h="844">
+            <iframe src="ruang-kendali.html#persetujuan" title="Persetujuan versi HP" width="390" height="844" loading="lazy"></iframe>
+          </div>
+        </div>
+      </figure>
+    </div>
+    <div class="notes">
+      <div class="note">
+        <h3>Ide tampilan</h3>
+        <ul>
+          <li>Aksen biru navy dan emas, sesuai suasana "eksekutif, ringkas, berbasis angka" di PLANNING. Satu hiasan saja: tiap pengajuan berbentuk lembar disposisi, dan keputusan Ketua ditandai segel emas bercincin ganda. Emas hanya dipakai untuk keputusan.</li>
+          <li>Lima angka organisasi dalam satu pita: anggota aktif, kehadiran, saldo kas, iuran lunas, dan kegiatan tahun ini.</li>
+          <li>Status program kerja dihitung otomatis dari tenggat dan progres: Terlambat, Perlu perhatian, atau Sesuai jadwal. Selalu dengan ikon dan nama, bukan warna saja.</li>
+          <li>Kehadiran per kecamatan: batang mendatar urut dari tertinggi, dengan garis rata-rata. Angkanya juga tersedia sebagai tabel.</li>
+        </ul>
+      </div>
+      <div class="note">
+        <h3>Yang bisa dicoba</h3>
+        <ul>
+          <li>Setujui RAB Speech Contest dengan satu klik. Segel emas muncul, dana yang dialokasikan dan angka di menu ikut berubah. Urungkan untuk membatalkan.</li>
+          <li>Tolak pengajuan printer: alasan wajib diisi, lalu dikirim ke pengaju.</li>
+          <li>Buka Rincian: rincian anggaran, dampak ke kas (saldo bebas setelah RAB lain), hasil pemeriksaan Bendahara, dan riwayat pengajuan.</li>
+          <li>Program Kerja: saring per status, buka bidang, dan Tanyakan kabar pada program yang terlambat. Bidang di Ringkasan langsung membuka rinciannya.</li>
+          <li>Sorot atau geser batang grafik kehadiran dengan tombol panah.</li>
+        </ul>
+      </div>
+      <div class="note">
+        <h3>Catatan</h3>
+        <ul>
+          <li>Menyetujui tetap satu klik. Menolak perlu menulis alasan dulu supaya pengaju tahu apa yang harus diperbaiki; PLANNING §9.2 menulis satu klik untuk keduanya, perlu persetujuan.</li>
+          <li>Batas "Perlu perhatian" (tenggat 3 minggu lagi atau kurang, progres di bawah 70%) hanya contoh.</li>
+          <li>Jumlah hadir Rapat rutin November sekarang 41 di semua halaman, sesuai presensi di Ruang Administrasi. Beranda sebelumnya menulis 64.</li>
+          <li>Laporan Bidang, Anggota, Keuangan, Kegiatan, Broadcast, Polling, Tanda Tangan &amp; Cap, dan Log Aktivitas belum dibuat. Keputusan di mockup hilang saat halaman dimuat ulang.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="board-sec" id="ruang-bidang" aria-labelledby="rbd-h">
+    <h2 class="sec-h" id="rbd-h"><i class="ungu" aria-hidden="true"></i>Ruang Bidang, dashboard Koordinator Bidang</h2>
+    <p class="sec-lead">Contohnya Bidang Literasi dan Karya Inovatif (Mardiyah, S.Pd., M.Pd., sesuai PLANNING), pada hari yang sama. Lima bidang lain memakai bingkai yang sama dengan modul bidangnya sendiri.</p>
+    <h3 class="sub-h">Beranda Bidang</h3>
+    <div class="frames">
+      <figure>
+        <figcaption>Laptop, lebar 1440 px <a href="ruang-bidang.html" target="_blank" rel="noopener">Buka ukuran penuh</a></figcaption>
+        <div class="browser">
+          <div class="browser__bar">
+            <div class="browser__url"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>mgmpbigsampang.or.id/dashboard#/bidang/literasi</div>
+          </div>
+          <div class="viewport" data-vp data-w="1440" data-h="900">
+            <iframe src="ruang-bidang.html" title="Beranda Ruang Bidang versi laptop" width="1440" height="900" loading="lazy"></iframe>
+          </div>
+        </div>
+      </figure>
+      <figure>
+        <figcaption>HP, lebar 390 px</figcaption>
+        <div class="phone">
+          <div class="viewport" data-vp data-w="390" data-h="844">
+            <iframe src="ruang-bidang.html" title="Beranda Ruang Bidang versi HP" width="390" height="844" loading="lazy"></iframe>
+          </div>
+        </div>
+      </figure>
+    </div>
+    <h3 class="sub-h">Program kerja dan laporan</h3>
+    <div class="frames">
+      <figure>
+        <figcaption>Laptop, lebar 1440 px <a href="ruang-bidang.html#proker" target="_blank" rel="noopener">Buka ukuran penuh</a></figcaption>
+        <div class="browser">
+          <div class="browser__bar">
+            <div class="browser__url"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>mgmpbigsampang.or.id/dashboard#/bidang/literasi/proker</div>
+          </div>
+          <div class="viewport" data-vp data-w="1440" data-h="900">
+            <iframe src="ruang-bidang.html#proker" title="Program kerja bidang versi laptop" width="1440" height="900" loading="lazy"></iframe>
+          </div>
+        </div>
+      </figure>
+      <figure>
+        <figcaption>HP, menu bawah Laporan</figcaption>
+        <div class="phone">
+          <div class="viewport" data-vp data-w="390" data-h="844">
+            <iframe src="ruang-bidang.html#laporan" title="Laporan bidang versi HP" width="390" height="844" loading="lazy"></iframe>
+          </div>
+        </div>
+      </figure>
+    </div>
+    <div class="notes">
+      <div class="note">
+        <h3>Ide tampilan</h3>
+        <ul>
+          <li>Aksen ungu, sesuai PLANNING §9.2. Satu hiasan saja: papan English Corner berupa deretan catatan tempel, sama dengan "Kosakata hari ini" yang dilihat anggota di Beranda dan Ruang Guru. Hari yang belum ada kosakatanya berbingkai putus-putus.</li>
+          <li>Yang perlu dikerjakan tampil lebih dulu (karya menunggu kurasi, hari kosong di English Corner), baru pantauan: program kerja, pengajuan yang sedang di Bendahara, Ketua, atau Sekretaris, kegiatan bidang, dan tugas dari notulen.</li>
+          <li>Angka dan status program sama dengan yang dilihat Ketua di Ruang Kendali. Progres kurasi dihitung sendiri dari jumlah karya yang terbit.</li>
+        </ul>
+      </div>
+      <div class="note">
+        <h3>Yang bisa dicoba</h3>
+        <ul>
+          <li>Isi kosakata 16 atau 18 Desember. Catatan tempel di laci ikut berubah saat Anda mengetik.</li>
+          <li>Tinjau karya: centang tiga pemeriksaan lalu Terbitkan (progres kurasi naik), atau Minta perbaikan dengan catatan untuk penulis. Urungkan untuk membatalkan.</li>
+          <li>Perbarui progres: geser angkanya dan lihat status barunya sebelum disimpan. Tambah bukti dari perangkat; program 100% wajib punya bukti.</li>
+          <li>Laporan: angka program dan hasil bulan ini terisi sendiri. Tulis rencana Januari, Kirim ke Ketua, lalu coba Tarik kembali.</li>
+          <li>Centang tugas dari notulen rapat.</li>
+        </ul>
+      </div>
+      <div class="note">
+        <h3>Catatan</h3>
+        <ul>
+          <li>Bidang Literasi dipilih karena datanya tersambung ke ruang lain: RAB Speech Contest (Ruang Keuangan dan Ruang Kendali) dan usulan Lomba Story Telling (Ruang Administrasi).</li>
+          <li>Bidang Publikasi memakai Ruang Redaksi sendiri dengan aksen koral, sesuai PLANNING. Lihat bagian berikutnya.</li>
+          <li>Berkas bukti hanya dibaca namanya, tidak diunggah. Nama penulis English Corner dan pengirim karya adalah rekaan.</li>
+          <li>Kegiatan Bidang, Pengajuan Dana, Lomba Siswa, dan Tim Bidang belum dibuat. Perubahan di mockup hilang saat halaman dimuat ulang.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="board-sec" id="ruang-redaksi" aria-labelledby="rdk-h">
+    <h2 class="sec-h" id="rdk-h"><i class="koral" aria-hidden="true"></i>Ruang Redaksi, dashboard Koordinator Bidang Publikasi</h2>
+    <p class="sec-lead">Untuk Siti Nurul Azizah, S.Pd. (sesuai PLANNING), pada hari yang sama. Naskah dari bidang lain masuk ke sini untuk disunting dan diterbitkan; foto kiriman anggota dipilih di sini sebelum tampil di Galeri.</p>
+    <h3 class="sub-h">Beranda Redaksi</h3>
+    <div class="frames">
+      <figure>
+        <figcaption>Laptop, lebar 1440 px <a href="ruang-redaksi.html" target="_blank" rel="noopener">Buka ukuran penuh</a></figcaption>
+        <div class="browser">
+          <div class="browser__bar">
+            <div class="browser__url"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>mgmpbigsampang.or.id/dashboard#/redaksi</div>
+          </div>
+          <div class="viewport" data-vp data-w="1440" data-h="900">
+            <iframe src="ruang-redaksi.html" title="Beranda Ruang Redaksi versi laptop" width="1440" height="900" loading="lazy"></iframe>
+          </div>
+        </div>
+      </figure>
+      <figure>
+        <figcaption>HP, lebar 390 px</figcaption>
+        <div class="phone">
+          <div class="viewport" data-vp data-w="390" data-h="844">
+            <iframe src="ruang-redaksi.html" title="Beranda Ruang Redaksi versi HP" width="390" height="844" loading="lazy"></iframe>
+          </div>
+        </div>
+      </figure>
+    </div>
+    <h3 class="sub-h">Galeri dan berita</h3>
+    <div class="frames">
+      <figure>
+        <figcaption>Laptop, lebar 1440 px <a href="ruang-redaksi.html#galeri" target="_blank" rel="noopener">Buka ukuran penuh</a></figcaption>
+        <div class="browser">
+          <div class="browser__bar">
+            <div class="browser__url"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>mgmpbigsampang.or.id/dashboard#/redaksi/galeri</div>
+          </div>
+          <div class="viewport" data-vp data-w="1440" data-h="900">
+            <iframe src="ruang-redaksi.html#galeri" title="Galeri dan lembar kontak versi laptop" width="1440" height="900" loading="lazy"></iframe>
+          </div>
+        </div>
+      </figure>
+      <figure>
+        <figcaption>HP, menu bawah Berita</figcaption>
+        <div class="phone">
+          <div class="viewport" data-vp data-w="390" data-h="844">
+            <iframe src="ruang-redaksi.html#berita" title="Daftar berita versi HP" width="390" height="844" loading="lazy"></iframe>
+          </div>
+        </div>
+      </figure>
+    </div>
+    <div class="notes">
+      <div class="note">
+        <h3>Ide tampilan</h3>
+        <ul>
+          <li>Aksen koral, sesuai PLANNING §9.2. Koral <code>#E4572E</code> terlalu terang untuk teks dan tombol di atas putih (kontras 3,7 banding 1), jadi teks dan tombol memakai koral tua <code>#BE4420</code> (5,2 banding 1). Koral asli hanya dipakai untuk lingkaran di lembar kontak.</li>
+          <li>Satu hiasan saja: lembar kontak. Foto kiriman anggota berjajar seperti strip film, dan foto yang layak terbit dilingkari, seperti editor foto melingkari cetakan dengan pensil.</li>
+          <li>Yang perlu dikerjakan tampil lebih dulu: naskah yang menunggu disunting, foto yang menunggu dipilih, lalu dokumentasi tiap kegiatan (foto, berita, video, notulen) dengan batas 3 hari sesuai target PLANNING.</li>
+        </ul>
+      </div>
+      <div class="note">
+        <h3>Yang bisa dicoba</h3>
+        <ul>
+          <li>Sunting naskah Workshop Asesmen Formatif. Terbitkan ditolak karena ringkasan masih kosong. Isi ringkasan dan perhatikan pratinjau kartu Beranda serta hitungan huruf judul. Setelah terbit, dokumentasi kegiatan itu jadi Lengkap dan angka 17 dari 18 jadi 18 dari 18.</li>
+          <li>Pilih Jadwalkan dengan waktu yang sudah lewat untuk melihat pesannya.</li>
+          <li>Kembalikan naskah Kursi Workshop ke penulis dengan catatan. Urungkan untuk membatalkan.</li>
+          <li>Galeri: ketuk foto untuk melingkarinya, ganti sampul, lalu Terbitkan album.</li>
+          <li>Tulis berita lalu Simpan draf, atau ubah berita terjadwal. Di Banner, coba Jeda dan Tayangkan lagi.</li>
+        </ul>
+      </div>
+      <div class="note">
+        <h3>Catatan</h3>
+        <ul>
+          <li>Isi berita di sini kotak teks biasa. Di situs asli memakai editor teks kaya (tebal, miring, tautan, gambar).</li>
+          <li>Ketua mendapat notifikasi setiap ada berita terbit dan bisa menurunkannya dari Ruang Kendali, sesuai alur PLANNING §8.6.</li>
+          <li>Editor banner lengkap ada di Ruang Sistem dan dipakai bersama Admin. Di sini Koordinator Publikasi bisa melihat klik dan menjeda banner.</li>
+          <li>Unggah foto, video YouTube, Banner baru, dan generator kartu media sosial (V2) belum dibuat. Nama pengirim foto adalah rekaan. Perubahan hilang saat halaman dimuat ulang.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="board-sec" id="ruang-sistem" aria-labelledby="rss-h">
+    <h2 class="sec-h" id="rss-h"><i class="slate" aria-hidden="true"></i>Ruang Sistem, dashboard Admin</h2>
+    <p class="sec-lead">Untuk pengelola website, pada hari yang sama. Admin adalah Jamaluddin, yang juga Sekretaris, dengan Koord. Teknologi sebagai admin kedua (PLANNING §2.3). Di sini peran pengguna diatur, banner Beranda dipasang, dan kesehatan sistem dipantau.</p>
+    <h3 class="sub-h">Pengguna dan peran</h3>
+    <div class="frames">
+      <figure>
+        <figcaption>Laptop, lebar 1440 px <a href="ruang-sistem.html" target="_blank" rel="noopener">Buka ukuran penuh</a></figcaption>
+        <div class="browser">
+          <div class="browser__bar">
+            <div class="browser__url"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>mgmpbigsampang.or.id/dashboard#/sistem</div>
+          </div>
+          <div class="viewport" data-vp data-w="1440" data-h="900">
+            <iframe src="ruang-sistem.html" title="Pengguna dan peran, Ruang Sistem versi laptop" width="1440" height="900" loading="lazy"></iframe>
+          </div>
+        </div>
+      </figure>
+      <figure>
+        <figcaption>HP, lebar 390 px</figcaption>
+        <div class="phone">
+          <div class="viewport" data-vp data-w="390" data-h="844">
+            <iframe src="ruang-sistem.html" title="Pengguna dan peran, Ruang Sistem versi HP" width="390" height="844" loading="lazy"></iframe>
+          </div>
+        </div>
+      </figure>
+    </div>
+    <h3 class="sub-h">Editor banner dan kesehatan sistem</h3>
+    <div class="frames">
+      <figure>
+        <figcaption>Laptop, lebar 1440 px <a href="ruang-sistem.html#editor" target="_blank" rel="noopener">Buka ukuran penuh</a></figcaption>
+        <div class="browser">
+          <div class="browser__bar">
+            <div class="browser__url"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>mgmpbigsampang.or.id/dashboard#/sistem/banner</div>
+          </div>
+          <div class="viewport" data-vp data-w="1440" data-h="900">
+            <iframe src="ruang-sistem.html#editor" title="Editor banner dengan pratinjau versi laptop" width="1440" height="900" loading="lazy"></iframe>
+          </div>
+        </div>
+      </figure>
+      <figure>
+        <figcaption>HP, menu bawah Kesehatan</figcaption>
+        <div class="phone">
+          <div class="viewport" data-vp data-w="390" data-h="844">
+            <iframe src="ruang-sistem.html#kesehatan" title="Kesehatan sistem versi HP" width="390" height="844" loading="lazy"></iframe>
+          </div>
+        </div>
+      </figure>
+    </div>
+    <div class="notes">
+      <div class="note">
+        <h3>Ide tampilan</h3>
+        <ul>
+          <li>Aksen slate <code>#334155</code>, sesuai PLANNING §9.2. Nada teknis dan tenang: tabel, angka rata kanan, kode peran ditulis seperti di spreadsheet (<code>koord_publikasi</code>).</li>
+          <li>Satu hiasan saja: pratinjau banner. Banner digambar ulang persis seperti Beranda (kertas bergaris, garis margin merah, tombol merah) di bingkai layar lebar dan HP, lalu diperkecil. Admin melihat hasilnya sebelum menyimpan, termasuk potongan gambar di HP.</li>
+          <li>PLANNING §10.8 menyebut lapisan gelap di atas gambar. Beranda yang disetujui memakai kertas bergaris, jadi editor mengikuti Beranda. Pilihan "tulisan sudah ada di gambar" menyembunyikan kertasnya.</li>
+        </ul>
+      </div>
+      <div class="note">
+        <h3>Yang bisa dicoba</h3>
+        <ul>
+          <li>Ubah peran: centang Admin untuk Helmi (muncul peringatan akses data pribadi), Simpan, lalu Urungkan. Coba cabut Admin dari Agustin: ditolak karena minimal 2 admin. Coba pilih jabatan Ketua untuk orang lain: diarahkan ke Pergantian kepengurusan.</li>
+          <li>Editor banner: ketik judul dan lihat pratinjau berubah, geser titik fokus HP, isi tautan <code>javascript:</code> atau <code>wa.me</code> tanpa https untuk melihat pesannya. Buat dua banner baru sampai 5 slot penuh; banner keenam ditolak. Pilih Pita pengumuman untuk melihat aturan satu pita.</li>
+          <li>Pengaturan: ubah tanggal kedaluwarsa domain, jadwalkan tarif baru untuk satu golongan lalu Urungkan, nyalakan mode pemeliharaan (ada peringatan rapat yang sedang berjalan). Kesehatan: Cadangkan sekarang. Semua tercatat di Log aktivitas.</li>
+        </ul>
+      </div>
+      <div class="note">
+        <h3>Catatan</h3>
+        <ul>
+          <li>Sudah memakai data asli: periode dan nomor SK, domain sampai 27 Maret 2027, libur 2027, alamat sekretariat, WhatsApp, rekening, dan pola nomor dari pedoman. Media sosial dan QRIS masih kosong karena belum ada.</li>
+          <li>Pengurus ditampilkan tanpa nama sekolah. Akun anggota, pendaftar, dan akun nonaktif adalah contoh rekaan. Angka kuota, waktu respons, dan baris spreadsheet juga contoh.</li>
+          <li>Unggah gambar hanya ditampilkan di browser ini, tidak dikirim. Cadangan, mode pemeliharaan, dan keluarkan sesi disimulasikan. Ubah periode SK, Pergantian kepengurusan, kalender, dan unduh Excel belum dibuat. Perubahan hilang saat halaman dimuat ulang.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="board-sec" id="warna" aria-labelledby="warna-h">
+    <h2 class="sec-h" id="warna-h">Warna &amp; huruf</h2>
+    <div class="note warna">
+      <ul class="swatches">
+        <li><i style="background:#E62129"></i>Merah logo <code>#E62129</code></li>
+        <li><i style="background:#E9FEFE"></i>Mint logo <code>#E9FEFE</code></li>
+        <li><i style="background:#16213E"></i>Tinta malam <code>#16213E</code></li>
+      </ul>
+      <ul class="swatches">
+        <li><i style="background:#0E7C86"></i>Teal, aksen Ruang Guru <code>#0E7C86</code></li>
+        <li><i style="background:#4F46E5"></i>Indigo, aksen Ruang Administrasi <code>#4F46E5</code></li>
+        <li><i style="background:#047857"></i>Zamrud, aksen Ruang Keuangan <code>#047857</code></li>
+        <li><i style="background:#1B2A4E"></i>Navy, aksen Ruang Kendali <code>#1B2A4E</code></li>
+        <li><i style="background:#C9A227"></i>Emas, khusus segel keputusan Ketua <code>#C9A227</code></li>
+        <li><i style="background:#7C3AED"></i>Ungu, aksen Ruang Bidang <code>#7C3AED</code></li>
+        <li><i style="background:#E4572E"></i>Koral, aksen Ruang Redaksi <code>#E4572E</code> (teks dan tombol <code>#BE4420</code>)</li>
+        <li><i style="background:#334155"></i>Slate, aksen Ruang Sistem <code>#334155</code></li>
+        <li><i style="background:#F2A900"></i>Kunyit <code>#F2A900</code></li>
+        <li><i style="background:#FFF1C2"></i>Kunyit muda <code>#FFF1C2</code></li>
+      </ul>
+      <ul>
+        <li>Fraunces untuk judul</li>
+        <li>Plus Jakarta Sans untuk teks dan tombol</li>
+        <li>Gentium Plus hanya untuk lambang bunyi (IPA)</li>
+      </ul>
+    </div>
+  </section>
+</div>
+<script>
+  (() => {
+    const fit = () => {
+      document.querySelectorAll('[data-vp]').forEach((vp) => {
+        const w = Number(vp.dataset.w);
+        const h = Number(vp.dataset.h);
+        const phone = vp.closest('.phone');
+        // HP: kolom 360 px (atau selebar layar bila bertumpuk) dikurangi bingkai 2 × 12 px
+        const room = phone ? Math.min(vp.closest('figure').clientWidth, 360) - 24 : vp.parentElement.clientWidth;
+        const s = phone ? Math.min(0.86, room / w) : room / w;
+        vp.style.width = (w * s) + 'px';
+        vp.style.height = (h * s) + 'px';
+        vp.querySelector('iframe').style.transform = `scale(${s})`;
+      });
+    };
+    fit();
+    window.addEventListener('resize', fit);
+    // Bingkai baru berukuran setelah fit(), jadi lompat ulang ke bagian yang dituju di alamat
+    if (location.hash.length > 1) {
+      const tujuan = document.getElementById(location.hash.slice(1));
+      if (tujuan) tujuan.scrollIntoView();
+    }
+  })();
+</script>
+</body>
+</html>

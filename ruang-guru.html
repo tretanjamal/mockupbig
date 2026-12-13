@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ruang Guru: MGMP Bahasa Inggris SMP Kabupaten Sampang</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/png" href="aset/simbol-64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..800,0..100;1,9..144,300..800,0..100&amp;family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..800&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Plus&amp;display=swap&amp;text=%2Fabdefhijklmnoprstuvwz%C3%A6%C3%B0%C5%8B%C9%91%C9%92%C9%94%C9%99%C9%9C%C9%AA%CA%83%CA%8A%CA%8C%CA%92%CB%88%CB%8C%CB%90%CE%B8">
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/ruang-guru.css">
+<script src="js/dashboard.js" defer></script>
+<script src="js/ruang-guru.js" defer></script>
+</head>
+<body>
+<!-- Ikon garis (gaya Lucide), cap LUNAS, dan efek tinta cap -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="tinta" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency=".38" numOctaves="2" seed="11" result="bintik"/>
+      <feColorMatrix in="bintik" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -3.4 0 0 0 2.55" result="topeng"/>
+      <feComposite in="SourceGraphic" in2="topeng" operator="in"/>
+    </filter>
+  </defs>
+  <symbol id="cap" viewBox="0 0 48 48">
+    <g filter="url(#tinta)" fill="none" stroke="currentColor">
+      <circle cx="24" cy="24" r="21.5" stroke-width="2"/>
+      <circle cx="24" cy="24" r="15.5" stroke-width="1.1"/>
+      <path id="cap-atas" d="M7.1 24a16.9 16.9 0 0 1 33.8 0" stroke="none"/>
+      <path id="cap-bawah" d="M4.6 24a19.4 19.4 0 0 0 38.8 0" stroke="none"/>
+      <text font-family="Plus Jakarta Sans, sans-serif" font-size="5.4" font-weight="800" letter-spacing=".9" fill="currentColor" stroke="none"><textPath href="#cap-atas" startOffset="50%" text-anchor="middle">LUNAS</textPath></text>
+      <text font-family="Plus Jakarta Sans, sans-serif" font-size="4.6" font-weight="700" letter-spacing="1.1" fill="currentColor" stroke="none"><textPath href="#cap-bawah" startOffset="50%" text-anchor="middle">MGMP BIG</textPath></text>
+      <path d="M16.6 24.6l5 5 10.2-11.2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .7-1.5l7-6a2 2 0 0 1 2.6 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M3 10h18"/></symbol>
+  <symbol id="i-calendar-plus" viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/><path d="M21 13V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8"/><path d="M3 10h18"/><path d="M16 19h6"/><path d="M19 16v6"/></symbol>
+  <symbol id="i-scan" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></symbol>
+  <!-- Pola mirip kode QR untuk simulasi kamera (bukan kode QR sungguhan) -->
+  <symbol id="qr-palsu" viewBox="-1 -1 23 23"><path d="M0 0h7v1h-7zM8 0h1v1h-1zM12 0h1v1h-1zM14 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM11 1h1v1h-1zM14 1h1v1h-1zM20 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h1v1h-1zM10 2h2v1h-2zM14 2h1v1h-1zM16 2h3v1h-3zM20 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h2v1h-2zM12 3h1v1h-1zM14 3h1v1h-1zM16 3h3v1h-3zM20 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM10 4h1v1h-1zM12 4h1v1h-1zM14 4h1v1h-1zM16 4h3v1h-3zM20 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h3v1h-3zM12 5h1v1h-1zM14 5h1v1h-1zM20 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h7v1h-7zM9 7h1v1h-1zM0 8h1v1h-1zM3 8h2v1h-2zM6 8h1v1h-1zM8 8h3v1h-3zM13 8h1v1h-1zM15 8h3v1h-3zM19 8h1v1h-1zM0 9h2v1h-2zM4 9h2v1h-2zM7 9h1v1h-1zM9 9h3v1h-3zM14 9h2v1h-2zM18 9h1v1h-1zM0 10h2v1h-2zM4 10h4v1h-4zM9 10h5v1h-5zM16 10h1v1h-1zM18 10h3v1h-3zM0 11h3v1h-3zM4 11h2v1h-2zM9 11h1v1h-1zM11 11h1v1h-1zM18 11h2v1h-2zM2 12h1v1h-1zM5 12h2v1h-2zM8 12h5v1h-5zM14 12h3v1h-3zM18 12h1v1h-1zM20 12h1v1h-1zM8 13h5v1h-5zM14 13h1v1h-1zM16 13h1v1h-1zM19 13h1v1h-1zM0 14h7v1h-7zM10 14h4v1h-4zM16 14h1v1h-1zM20 14h1v1h-1zM0 15h1v1h-1zM6 15h1v1h-1zM9 15h1v1h-1zM14 15h1v1h-1zM16 15h3v1h-3zM20 15h1v1h-1zM0 16h1v1h-1zM2 16h3v1h-3zM6 16h1v1h-1zM8 16h1v1h-1zM10 16h1v1h-1zM12 16h1v1h-1zM14 16h1v1h-1zM17 16h1v1h-1zM19 16h1v1h-1zM0 17h1v1h-1zM2 17h3v1h-3zM6 17h1v1h-1zM11 17h3v1h-3zM15 17h2v1h-2zM0 18h1v1h-1zM2 18h3v1h-3zM6 18h1v1h-1zM10 18h1v1h-1zM12 18h2v1h-2zM16 18h1v1h-1zM19 18h2v1h-2zM0 19h1v1h-1zM6 19h1v1h-1zM8 19h1v1h-1zM10 19h2v1h-2zM13 19h4v1h-4zM18 19h2v1h-2zM0 20h7v1h-7zM9 20h1v1h-1zM14 20h2v1h-2zM19 20h2v1h-2z"/></symbol>
+  <symbol id="i-qr" viewBox="0 0 24 24"><rect x="3" y="3" width="5" height="5" rx="1"/><rect x="16" y="3" width="5" height="5" rx="1"/><rect x="3" y="16" width="5" height="5" rx="1"/><path d="M21 16h-3a2 2 0 0 0-2 2v3"/><path d="M21 21v.01"/><path d="M12 7v3a2 2 0 0 1-2 2H7"/><path d="M3 12h.01"/><path d="M12 3h.01"/><path d="M12 16v.01"/><path d="M16 12h1"/><path d="M21 12v.01"/><path d="M12 21v-1"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24"><path d="m15.5 12.9 1.5 8.5a.5.5 0 0 1-.8.5l-3.6-2.7a1 1 0 0 0-1.2 0l-3.6 2.7a.5.5 0 0 1-.8-.5l1.5-8.5"/><circle cx="12" cy="8" r="6"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M21.4 10.9a1 1 0 0 0 0-1.8l-8.6-3.9a2 2 0 0 0-1.6 0L2.6 9.1a1 1 0 0 0 0 1.8l8.6 3.9a2 2 0 0 0 1.6 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></symbol>
+  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.7V17c0 .6-.5 1-1 1.2C7.9 18.8 7 20.2 7 22"/><path d="M14 14.7V17c0 .6.5 1 1 1.2 1.1.6 2 2 2 3.8"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></symbol>
+  <symbol id="i-list-check" viewBox="0 0 24 24"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></symbol>
+  <symbol id="i-messages" viewBox="0 0 24 24"><path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2z"/><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"/></symbol>
+  <symbol id="i-id-card" viewBox="0 0 24 24"><path d="M16 10h2"/><path d="M16 14h2"/><path d="M6.2 15a3 3 0 0 1 5.6 0"/><circle cx="9" cy="11" r="2"/><rect x="2" y="5" width="20" height="14" rx="2"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></symbol>
+  <symbol id="i-lifebuoy" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 4.3 4.3"/><path d="m14.8 9.2 4.3-4.3"/><path d="m14.8 14.8 4.3 4.3"/><path d="m9.2 14.8-4.3 4.3"/><circle cx="12" cy="12" r="4"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+  <symbol id="i-logout" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+  <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></symbol>
+  <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-timer" viewBox="0 0 24 24"><path d="M10 2h4"/><path d="m12 14 3-3"/><circle cx="12" cy="14" r="8"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-volume" viewBox="0 0 24 24"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol>
+  <symbol id="i-upload" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></symbol>
+  <symbol id="i-megaphone" viewBox="0 0 24 24"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></symbol>
+</svg>
+
+<a class="skip-link" href="#isi">Lompat ke isi</a>
+
+<div class="shell">
+  <!-- Sidebar laptop & tablet. Isinya sama dengan menu bawah + lembar Menu di HP (PLANNING §9.8) -->
+  <aside class="sidebar" aria-label="Ruang Guru">
+    <a class="side-brand" href="beranda.html">
+      <img src="aset/logo-168.webp" alt="" width="168" height="168">
+      <span class="side-brand__text">
+        <span class="side-brand__title">MGMP Bahasa Inggris</span>
+        <span class="side-brand__sub">SMP Kabupaten Sampang</span>
+      </span>
+      <span class="sr-only">, buka situs publik</span>
+    </a>
+    <nav class="side-nav" aria-label="Menu Ruang Guru">
+      <ul>
+        <li><a href="#isi" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg><span class="side-nav__label" data-en="Home">Beranda</span></a></li>
+        <li><a href="#kalender"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><span class="side-nav__label" data-en="Calendar &amp; events">Kalender &amp; agenda</span></a></li>
+        <li><button type="button" data-open="absen"><svg class="icon" aria-hidden="true"><use href="#i-scan"/></svg><span class="side-nav__label" data-en="Attendance">Presensi</span></button></li>
+        <li><a href="#sertifikat"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg><span class="side-nav__label" data-en="Certificates">Sertifikat</span></a></li>
+        <li><a href="#pkb"><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg><span class="side-nav__label" data-en="CPD portfolio">Portofolio PKB</span></a></li>
+        <li><a href="#iuran"><svg class="icon" aria-hidden="true"><use href="#i-wallet"/></svg><span class="side-nav__label" data-en="Dues">Iuran</span><span class="count" data-due><span aria-hidden="true">2</span><span class="sr-only">, 2 bulan belum dibayar</span></span></a></li>
+      </ul>
+      <p class="side-nav__heading" data-en="Teaching resources">Bahan ajar</p>
+      <ul>
+        <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg><span class="side-nav__label" data-en="Materials &amp; tests">Materi &amp; Soal</span></a></li>
+        <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-send"/></svg><span class="side-nav__label" data-en="Submit work">Kirim Karya</span></a></li>
+        <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-trophy"/></svg><span class="side-nav__label" data-en="Student contests">Lomba Siswa</span></a></li>
+      </ul>
+      <p class="side-nav__heading" data-en="Community">Komunitas</p>
+      <ul>
+        <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-list-check"/></svg><span class="side-nav__label" data-en="Surveys">Survei</span></a></li>
+        <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-messages"/></svg><span class="side-nav__label" data-en="Forum">Forum</span></a></li>
+      </ul>
+      <p class="side-nav__heading" data-en="Account">Akun</p>
+      <ul>
+        <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-id-card"/></svg><span class="side-nav__label" data-en="Member card">Kartu Anggota</span></a></li>
+        <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg><span class="side-nav__label" data-en="Cash report">Laporan Kas</span></a></li>
+        <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-lifebuoy"/></svg><span class="side-nav__label" data-en="Help">Bantuan</span></a></li>
+        <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg><span class="side-nav__label" data-en="Profile">Profil</span></a></li>
+      </ul>
+    </nav>
+    <div class="side-foot">
+      <div class="lang" role="group" aria-label="Bahasa">
+        <button type="button" data-lang="id" aria-pressed="true">ID</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="side-foot__link" href="beranda.html"><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg><span class="side-nav__label" data-en="Public site">Situs publik</span></a>
+      <a class="side-foot__link" href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-logout"/></svg><span class="side-nav__label" data-en="Sign out">Keluar</span></a>
+    </div>
+  </aside>
+
+  <div class="main-col">
+    <header class="topbar">
+      <img class="topbar__logo" src="aset/simbol-64.png" alt="" width="64" height="64">
+      <div class="pop">
+        <button class="ruang" type="button" aria-expanded="false" aria-controls="pop-ruang">
+          <span class="ruang__dot" aria-hidden="true"></span>
+          <span class="ruang__name">Ruang Guru</span>
+          <svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+        </button>
+        <div class="pop__panel pop__panel--kiri" id="pop-ruang" hidden>
+          <p class="pop__title">Ruang kerja Anda</p>
+          <ul class="pop__list">
+            <li><a href="#isi" aria-current="true"><span class="ruang__dot" aria-hidden="true"></span><span><strong>Ruang Guru</strong><small>Agenda, iuran, sertifikat, materi</small></span><svg class="icon pop__check" aria-hidden="true"><use href="#i-check"/></svg></a></li>
+            <li><a href="beranda.html"><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg><span><strong>Situs publik</strong><small>Beranda yang dilihat semua orang</small></span></a></li>
+          </ul>
+        </div>
+      </div>
+
+      <form class="search" role="search" action="#" data-search>
+        <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+        <label class="sr-only" for="cari">Cari</label>
+        <input id="cari" type="search" placeholder="Cari materi, agenda, pengumuman" autocomplete="off">
+        <kbd>Ctrl K</kbd>
+      </form>
+
+      <div class="topbar__end">
+        <button class="icon-btn search-btn" type="button" data-soon aria-label="Cari"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></button>
+        <div class="pop">
+          <button class="icon-btn" type="button" aria-expanded="false" aria-controls="pop-notif" aria-label="Notifikasi, 2 belum dibaca" data-bell>
+            <svg class="icon" aria-hidden="true"><use href="#i-bell"/></svg>
+            <span class="bell__count" data-notif-count aria-hidden="true">2</span>
+          </button>
+          <div class="pop__panel pop__panel--kanan" id="pop-notif" hidden>
+            <div class="pop__head">
+              <p class="pop__title">Notifikasi</p>
+              <button class="link-btn" type="button" data-notif-read>Tandai sudah dibaca</button>
+            </div>
+            <ul class="notif-list">
+              <li class="is-unread"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg><div><p>Sertifikat <strong>Rapat rutin November</strong> sudah terbit dan bisa diunduh.</p><p class="notif-list__time">28 November</p></div></li>
+              <li class="is-unread"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><div><p>Agenda baru: <strong>Speech Contest antar-SMP 2027</strong>. Pendaftaran siswa sampai 20 Desember.</p><p class="notif-list__time">9 Desember</p></div></li>
+            </ul>
+            <a class="pop__foot" href="#" data-soon>Lihat semua notifikasi</a>
+          </div>
+        </div>
+        <a class="me" href="#" data-soon><span class="avatar" aria-hidden="true">R</span><span class="me__name">Bu Rahma</span><span class="sr-only">Profil Bu Rahma</span></a>
+      </div>
+    </header>
+
+    <main id="isi" class="content" tabindex="-1">
+      <div class="dash">
+
+        <section class="greet area-greet" aria-labelledby="sapa">
+          <h1 id="sapa" class="greet__title" lang="en"><span data-greeting>Good morning</span>, Bu&nbsp;Rahma.</h1>
+          <p class="greet__date">Jumat, 11 Desember 2026</p>
+          <p class="greet__digest">Workshop Deep Learning tinggal <a href="#berikutnya">3 hari lagi</a>. <span data-digest-iuran>Iuran <a href="#iuran">November dan Desember</a> belum dibayar.</span></p>
+        </section>
+
+        <section class="note area-word" aria-labelledby="kata-h">
+          <h2 id="kata-h" class="note__label" data-en="Word of the day">Kosakata hari ini</h2>
+          <div class="note__row">
+            <p class="note__word" lang="en">resilient</p>
+            <button class="btn btn--note" type="button" data-speak="resilient"><svg class="icon" aria-hidden="true"><use href="#i-volume"/></svg><span class="note__speak" data-en="Listen">Dengarkan</span></button>
+          </div>
+          <p class="note__info"><span class="ipa" lang="en-fonipa">/rɪˈzɪliənt/</span> <i lang="en">adjective</i></p>
+          <p class="note__arti">tangguh; cepat bangkit setelah mengalami kesulitan</p>
+        </section>
+
+        <section class="area-next" id="berikutnya" aria-labelledby="next-h">
+          <h2 id="next-h" class="sec-title" data-en="Next event">Kegiatan berikutnya</h2>
+          <article class="ticket" aria-labelledby="next-title">
+            <div class="ticket__stub" aria-hidden="true">
+              <span class="ticket__mon">Des</span>
+              <span class="ticket__day">14</span>
+              <span class="ticket__dow">Senin</span>
+            </div>
+            <div class="ticket__body">
+              <p class="chip chip--soon"><svg class="icon" aria-hidden="true"><use href="#i-timer"/></svg>3 hari lagi</p>
+              <h3 id="next-title" class="ticket__title">Workshop Deep Learning untuk Guru Bahasa Inggris</h3>
+              <ul class="meta">
+                <li class="sr-only">Senin, 14 Desember 2026</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>08.00–12.00 WIB</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>SMPN 1 Sampang</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg>4&nbsp;JP, bersertifikat</li>
+              </ul>
+              <!-- Kehadiran hanya lewat scan QR di lokasi; tidak ada tombol "hadir" (PLANNING §8.5) -->
+              <div class="ticket__absen">
+                <button class="btn btn--primary" type="button" data-open="absen" aria-describedby="absen-hint"><svg class="icon" aria-hidden="true"><use href="#i-scan"/></svg><span data-en="Scan attendance QR">Scan QR presensi</span></button>
+                <p class="ticket__hint" id="absen-hint">Presensi dibuka Senin pukul 08.00. Di lokasi, tombol ini membuka kamera untuk scan kode QR dari panitia.</p>
+              </div>
+              <div class="ticket__actions">
+                <a class="btn btn--secondary btn--s" href="#" data-soon data-en="View details">Lihat detail</a>
+                <a class="btn btn--ghost btn--s" href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-calendar-plus"/></svg><span data-en="Add to Google Calendar">Tambah ke Google Calendar</span></a>
+              </div>
+            </div>
+            <p class="ticket__foot"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg>Sertifikat 4&nbsp;JP terbit otomatis untuk yang tercatat hadir lewat scan QR.</p>
+          </article>
+        </section>
+
+        <!-- Kalender kegiatan: ketuk tanggal untuk melihat kegiatan dan rencana kegiatan. Isinya diatur Sekretaris dan Admin. -->
+        <section class="panel cal area-cal" id="kalender" aria-labelledby="cal-h">
+          <div class="cal__head">
+            <h2 id="cal-h" class="panel__title" data-en="Events calendar">Kalender kegiatan</h2>
+            <div class="cal__nav">
+              <button class="icon-btn icon-btn--s" type="button" data-cal-step="-1" aria-label="Bulan sebelumnya"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg></button>
+              <p class="cal__month" id="cal-bulan" aria-live="polite" data-cal-month>Desember 2026</p>
+              <button class="icon-btn icon-btn--s" type="button" data-cal-step="1" aria-label="Bulan berikutnya"><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+            </div>
+          </div>
+          <table class="cal__grid" aria-labelledby="cal-h cal-bulan">
+            <thead>
+              <tr>
+                <th scope="col"><span aria-hidden="true">Sen</span><span class="sr-only">Senin</span></th>
+                <th scope="col"><span aria-hidden="true">Sel</span><span class="sr-only">Selasa</span></th>
+                <th scope="col"><span aria-hidden="true">Rab</span><span class="sr-only">Rabu</span></th>
+                <th scope="col"><span aria-hidden="true">Kam</span><span class="sr-only">Kamis</span></th>
+                <th scope="col"><span aria-hidden="true">Jum</span><span class="sr-only">Jumat</span></th>
+                <th scope="col"><span aria-hidden="true">Sab</span><span class="sr-only">Sabtu</span></th>
+                <th scope="col" class="is-merah"><span aria-hidden="true">Min</span><span class="sr-only">Minggu</span></th>
+              </tr>
+            </thead>
+            <tbody data-cal-body></tbody>
+          </table>
+          <ul class="cal__legend" aria-label="Keterangan kalender">
+            <li><span class="cal-dot" aria-hidden="true"></span>Kegiatan</li>
+            <li><span class="cal-dot cal-dot--rencana" aria-hidden="true"></span>Rencana kegiatan</li>
+            <li><span class="cal-merah" aria-hidden="true">25</span>Libur nasional</li>
+          </ul>
+          <div class="cal__day" data-cal-day></div>
+          <p class="cal__by"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>Isi kalender diatur Sekretaris dan Admin.</p>
+        </section>
+
+        <!-- Kartu iuran: bulan lunas diberi cap, seperti kartu iuran kertas (PLANNING §8.3, §10.7) -->
+        <section class="kartu area-iuran" id="iuran" aria-labelledby="iuran-h">
+          <div class="kartu__head">
+            <h2 id="iuran-h" class="kartu__title" data-en="Dues card 2026">Kartu iuran 2026</h2>
+            <p class="kartu__tarif">Golongan A, Rp&nbsp;25.000 per bulan</p>
+          </div>
+          <ol class="bulan-grid" aria-label="Status iuran per bulan">
+            <li class="bulan is-lunas" style="--rot:-7deg"><span class="bulan__nama" aria-hidden="true">Jan</span><span class="bulan__slot"><svg class="cap" aria-hidden="true"><use href="#cap"/></svg></span><span class="sr-only">Januari: lunas</span></li>
+            <li class="bulan is-lunas" style="--rot:5deg"><span class="bulan__nama" aria-hidden="true">Feb</span><span class="bulan__slot"><svg class="cap" aria-hidden="true"><use href="#cap"/></svg></span><span class="sr-only">Februari: lunas</span></li>
+            <li class="bulan is-lunas" style="--rot:-3deg"><span class="bulan__nama" aria-hidden="true">Mar</span><span class="bulan__slot"><svg class="cap" aria-hidden="true"><use href="#cap"/></svg></span><span class="sr-only">Maret: lunas</span></li>
+            <li class="bulan is-lunas" style="--rot:8deg"><span class="bulan__nama" aria-hidden="true">Apr</span><span class="bulan__slot"><svg class="cap" aria-hidden="true"><use href="#cap"/></svg></span><span class="sr-only">April: lunas</span></li>
+            <li class="bulan is-lunas" style="--rot:-10deg"><span class="bulan__nama" aria-hidden="true">Mei</span><span class="bulan__slot"><svg class="cap" aria-hidden="true"><use href="#cap"/></svg></span><span class="sr-only">Mei: lunas</span></li>
+            <li class="bulan is-lunas" style="--rot:3deg"><span class="bulan__nama" aria-hidden="true">Jun</span><span class="bulan__slot"><svg class="cap" aria-hidden="true"><use href="#cap"/></svg></span><span class="sr-only">Juni: lunas</span></li>
+            <li class="bulan is-lunas" style="--rot:-5deg"><span class="bulan__nama" aria-hidden="true">Jul</span><span class="bulan__slot"><svg class="cap" aria-hidden="true"><use href="#cap"/></svg></span><span class="sr-only">Juli: lunas</span></li>
+            <li class="bulan is-lunas" style="--rot:9deg"><span class="bulan__nama" aria-hidden="true">Agu</span><span class="bulan__slot"><svg class="cap" aria-hidden="true"><use href="#cap"/></svg></span><span class="sr-only">Agustus: lunas</span></li>
+            <li class="bulan is-lunas" style="--rot:-2deg"><span class="bulan__nama" aria-hidden="true">Sep</span><span class="bulan__slot"><svg class="cap" aria-hidden="true"><use href="#cap"/></svg></span><span class="sr-only">September: lunas</span></li>
+            <li class="bulan is-lunas" style="--rot:6deg"><span class="bulan__nama" aria-hidden="true">Okt</span><span class="bulan__slot"><svg class="cap" aria-hidden="true"><use href="#cap"/></svg></span><span class="sr-only">Oktober: lunas</span></li>
+            <li class="bulan is-belum" data-bulan="2026-11" data-nama="November"><span class="bulan__nama" aria-hidden="true">Nov</span><span class="bulan__slot"></span><span class="sr-only" data-status>November: belum dibayar</span></li>
+            <li class="bulan is-belum" data-bulan="2026-12" data-nama="Desember"><span class="bulan__nama" aria-hidden="true">Des</span><span class="bulan__slot"></span><span class="sr-only" data-status>Desember: belum dibayar</span></li>
+          </ol>
+          <div class="kartu__status">
+            <p class="kartu__due" data-iuran-status><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><span><strong>2 bulan belum dibayar:</strong> November dan Desember, total Rp&nbsp;20.000.</span></p>
+            <div class="kartu__actions">
+              <button class="btn btn--primary" type="button" data-open="bayar" data-bayar-btn><svg class="icon" aria-hidden="true"><use href="#i-wallet"/></svg><span data-en="Pay dues">Bayar iuran</span></button>
+              <a class="text-link" href="#" data-soon data-en="Payment history">Riwayat pembayaran</a>
+            </div>
+          </div>
+          <ul class="kartu__legend" aria-label="Keterangan kartu iuran">
+            <li><svg class="cap cap--mini" aria-hidden="true"><use href="#cap"/></svg>Lunas</li>
+            <li><span class="slot-mini slot-mini--tunggu" aria-hidden="true"><svg class="icon"><use href="#i-clock"/></svg></span>Diperiksa Bendahara</li>
+            <li><span class="slot-mini" aria-hidden="true"></span>Belum dibayar</li>
+          </ul>
+        </section>
+
+        <!-- Satu rasio terhadap target = bilah meter, bukan cincin (lihat catatan di papan mockup) -->
+        <section class="panel area-pkb" id="pkb" aria-labelledby="pkb-h">
+          <div class="panel__head">
+            <h2 id="pkb-h" class="panel__title" data-en="Training hours 2026">Jam pelatihan 2026</h2>
+            <a class="text-link" href="#" data-soon data-en="CPD portfolio">Portofolio PKB</a>
+          </div>
+          <p class="figure"><span class="figure__value">24&nbsp;JP</span><span class="figure__of">dari target 32&nbsp;JP</span></p>
+          <div class="meter-wrap" data-meter-wrap>
+            <div class="meter" role="img" aria-label="24 dari 32&nbsp;JP sudah selesai, 4&nbsp;JP terjadwal, 4&nbsp;JP belum ada kegiatannya" data-meter>
+              <span class="meter__seg" style="--jp:8" data-n="8" data-label="Workshop Modul Ajar, Februari"></span>
+              <span class="meter__seg" style="--jp:4" data-n="4" data-label="IHT Literasi Membaca, April"></span>
+              <span class="meter__seg" style="--jp:8" data-n="8" data-label="Bimtek Pembelajaran Mendalam, Juli"></span>
+              <span class="meter__seg" style="--jp:4" data-n="4" data-label="Workshop Asesmen Formatif, November"></span>
+              <span class="meter__seg meter__seg--plan" style="--jp:4" data-n="4" data-label="Workshop Deep Learning, 14 Desember (terjadwal)"></span>
+              <span class="meter__seg meter__seg--rest" style="--jp:4" data-n="4" data-label="Belum ada kegiatan"></span>
+            </div>
+            <p class="tip" data-tip hidden></p>
+          </div>
+          <ul class="legend">
+            <li><span class="sw" aria-hidden="true"></span>Selesai 24&nbsp;JP</li>
+            <li><span class="sw sw--plan" aria-hidden="true"></span>Terjadwal 4&nbsp;JP</li>
+            <li><span class="sw sw--rest" aria-hidden="true"></span>Belum 4&nbsp;JP</li>
+          </ul>
+          <details class="rincian">
+            <summary><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg>Rincian 5 kegiatan</summary>
+            <ol>
+              <li><span class="rincian__nama">Workshop Modul Ajar</span><span class="rincian__jp">8&nbsp;JP</span><span class="rincian__kapan">Februari</span></li>
+              <li><span class="rincian__nama">IHT Literasi Membaca</span><span class="rincian__jp">4&nbsp;JP</span><span class="rincian__kapan">April</span></li>
+              <li><span class="rincian__nama">Bimtek Pembelajaran Mendalam</span><span class="rincian__jp">8&nbsp;JP</span><span class="rincian__kapan">Juli</span></li>
+              <li><span class="rincian__nama">Workshop Asesmen Formatif</span><span class="rincian__jp">4&nbsp;JP</span><span class="rincian__kapan">November</span></li>
+              <li class="is-plan"><span class="rincian__nama">Workshop Deep Learning</span><span class="rincian__jp">4&nbsp;JP</span><span class="rincian__kapan">14 Desember, terjadwal</span></li>
+            </ol>
+          </details>
+          <button class="btn btn--ghost btn--s pkb__pdf" type="button" data-pdf="rekap PKB 2026"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span>Unduh rekap PDF</span></button>
+        </section>
+
+        <section class="panel area-sert" id="sertifikat" aria-labelledby="sert-h">
+          <div class="panel__head">
+            <h2 id="sert-h" class="panel__title" data-en="Latest certificates">Sertifikat terbaru</h2>
+            <a class="text-link" href="#" data-soon>Semua sertifikat (6)</a>
+          </div>
+          <ul class="sert-list">
+            <li>
+              <span class="sert__icon" aria-hidden="true"><svg class="icon"><use href="#i-award"/></svg></span>
+              <div class="sert__body">
+                <h3 class="sert__title">Rapat rutin November <span class="badge">Baru</span></h3>
+                <p class="sert__meta">28 November 2026, sebagai peserta</p>
+              </div>
+              <div class="sert__actions">
+                <button class="btn btn--secondary btn--s" type="button" data-pdf="sertifikat Rapat rutin November"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span>Unduh PDF</span></button>
+                <button class="btn btn--ghost btn--s" type="button" data-copy="https://mgmpbigsampang.or.id/verifikasi?kode=R4N7-2KQX" aria-label="Salin tautan verifikasi sertifikat Rapat rutin November"><svg class="icon" aria-hidden="true"><use href="#i-link"/></svg><span>Salin tautan</span></button>
+              </div>
+            </li>
+            <li>
+              <span class="sert__icon" aria-hidden="true"><svg class="icon"><use href="#i-award"/></svg></span>
+              <div class="sert__body">
+                <h3 class="sert__title">Workshop Asesmen Formatif</h3>
+                <p class="sert__meta">21 November 2026, sebagai peserta, 4&nbsp;JP</p>
+              </div>
+              <div class="sert__actions">
+                <button class="btn btn--secondary btn--s" type="button" data-pdf="sertifikat Workshop Asesmen Formatif"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span>Unduh PDF</span></button>
+                <button class="btn btn--ghost btn--s" type="button" data-copy="https://mgmpbigsampang.or.id/verifikasi?kode=W8PD-5MHT" aria-label="Salin tautan verifikasi sertifikat Workshop Asesmen Formatif"><svg class="icon" aria-hidden="true"><use href="#i-link"/></svg><span>Salin tautan</span></button>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <section class="panel area-info" aria-labelledby="info-h">
+          <div class="panel__head">
+            <h2 id="info-h" class="panel__title" data-en="Announcements">Pengumuman</h2>
+            <a class="text-link" href="#" data-soon data-en="See all">Lihat semua</a>
+          </div>
+          <ul class="info-list">
+            <li>
+              <h3 class="info__title">Rapat rutin Desember di SMPN 1 Torjun</h3>
+              <p class="info__text">Senin, 21 Desember 2026 pukul 08.00. Bawa laptop untuk melanjutkan modul ajar.</p>
+              <p class="info__by">Sekretaris, 9 Desember</p>
+            </li>
+            <li>
+              <h3 class="info__title">Modul ajar hasil rapat November sudah bisa diunduh</h3>
+              <p class="info__text">Ada 21 modul ajar untuk kelas 7, 8, dan 9 di menu Materi &amp; Soal.</p>
+              <p class="info__by">Bidang Kurikulum dan Pembelajaran, 4 Desember</p>
+            </li>
+          </ul>
+        </section>
+
+      </div>
+    </main>
+  </div>
+</div>
+
+<!-- Menu bawah HP: Beranda, Agenda, Absen (bulat di tengah), Sertifikat, Menu (PLANNING §9.8) -->
+<nav class="bottom-nav" aria-label="Menu utama">
+  <ul>
+    <li><a href="#isi" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg><span data-en="Home">Beranda</span></a></li>
+    <li><a href="#kalender"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><span data-en="Events">Agenda</span></a></li>
+    <li class="bottom-nav__absen"><button type="button" data-open="absen"><span class="absen-bulat" aria-hidden="true"><svg class="icon"><use href="#i-scan"/></svg></span><span data-en="Check in">Absen</span></button></li>
+    <li><a href="#sertifikat"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg><span data-en="Certificates">Sertifikat</span></a></li>
+    <li><button type="button" data-open-menu aria-expanded="false" aria-controls="menu-sheet"><span class="menu-ic"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg><span class="dot" data-due aria-hidden="true"></span></span><span>Menu</span><span class="sr-only" data-due>, ada iuran yang belum dibayar</span></button></li>
+  </ul>
+</nav>
+
+<dialog id="menu-sheet" class="sheet" aria-labelledby="menu-h">
+  <div class="sheet__inner">
+    <div class="sheet__grip" aria-hidden="true"></div>
+    <div class="sheet__head">
+      <h2 id="menu-h">Menu</h2>
+      <button class="icon-btn" type="button" data-close aria-label="Tutup menu"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+    </div>
+    <div class="sheet__me">
+      <span class="avatar" aria-hidden="true">R</span>
+      <div>
+        <p class="sheet__name">Bu Rahma</p>
+        <p class="sheet__sub">Anggota sejak 2024, SMPN 1 Robatal</p>
+      </div>
+    </div>
+    <ul class="sheet__list">
+      <li><a href="#iuran"><svg class="icon" aria-hidden="true"><use href="#i-wallet"/></svg><span data-en="Dues">Iuran</span><span class="pill" data-due-pill>2 bulan</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron-right"/></svg></a></li>
+      <li><a href="#pkb"><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg><span data-en="CPD portfolio">Portofolio PKB</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron-right"/></svg></a></li>
+      <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg><span data-en="Materials &amp; tests">Materi &amp; Soal</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron-right"/></svg></a></li>
+      <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-send"/></svg><span data-en="Submit work">Kirim Karya</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron-right"/></svg></a></li>
+      <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-trophy"/></svg><span data-en="Student contests">Lomba Siswa</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron-right"/></svg></a></li>
+      <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-list-check"/></svg><span data-en="Surveys">Survei</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron-right"/></svg></a></li>
+      <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-messages"/></svg><span data-en="Forum">Forum</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron-right"/></svg></a></li>
+      <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-id-card"/></svg><span data-en="Member card">Kartu Anggota</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron-right"/></svg></a></li>
+      <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg><span data-en="Cash report">Laporan Kas</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron-right"/></svg></a></li>
+      <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-lifebuoy"/></svg><span data-en="Help">Bantuan</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron-right"/></svg></a></li>
+      <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg><span data-en="Profile">Profil</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron-right"/></svg></a></li>
+      <li><a href="beranda.html"><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg><span data-en="Public site">Situs publik</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron-right"/></svg></a></li>
+    </ul>
+    <div class="sheet__foot">
+      <div class="sheet__lang">
+        <span data-en="Language">Bahasa</span>
+        <div class="lang" role="group" aria-label="Bahasa">
+          <button type="button" data-lang="id" aria-pressed="true">ID</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+      <a class="sheet__out" href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-logout"/></svg><span data-en="Sign out">Keluar</span></a>
+    </div>
+  </div>
+</dialog>
+
+<!-- Bayar iuran: di HP tampil satu layar penuh tanpa menu bawah, tombol kirim menempel di bawah (PLANNING §10.7) -->
+<dialog id="bayar" class="drawer" aria-labelledby="bayar-h">
+  <form class="drawer__inner" action="#" novalidate data-bayar-form>
+    <header class="drawer__head">
+      <button class="icon-btn" type="button" data-close aria-label="Tutup, kembali ke Ruang Guru"><svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg></button>
+      <h2 id="bayar-h">Bayar iuran</h2>
+    </header>
+    <div class="drawer__body">
+      <p class="drawer__lead">Golongan A (PNS dan PPPK), Rp&nbsp;25.000 per bulan. Centang bulan yang mau dibayar. Bulan depan juga boleh, untuk bayar di muka.</p>
+      <fieldset class="months">
+        <legend>Bulan yang dibayar</legend>
+        <label class="month-opt"><input type="checkbox" name="bulan" value="2026-11" data-nominal="25000" data-label="November" checked><span class="month-opt__name">November 2026</span><span class="month-opt__tag">Belum dibayar</span><span class="month-opt__rp">Rp&nbsp;25.000</span></label>
+        <label class="month-opt"><input type="checkbox" name="bulan" value="2026-12" data-nominal="25000" data-label="Desember" checked><span class="month-opt__name">Desember 2026</span><span class="month-opt__tag">Belum dibayar</span><span class="month-opt__rp">Rp&nbsp;25.000</span></label>
+        <label class="month-opt"><input type="checkbox" name="bulan" value="2027-01" data-nominal="25000" data-label="Januari 2027"><span class="month-opt__name">Januari 2027</span><span class="month-opt__tag">Bayar di muka</span><span class="month-opt__rp">Rp&nbsp;25.000</span></label>
+      </fieldset>
+      <p class="total" aria-live="polite"><span>Total <span data-total-count>(2 bulan)</span></span><strong data-total>Rp&nbsp;50.000</strong></p>
+      <div class="rekening">
+        <h3>Transfer ke rekening MGMP</h3>
+        <dl class="rekening__data">
+          <div><dt>Bank</dt><dd>Bank Jatim</dd></div>
+          <div><dt>Nomor rekening</dt><dd class="rekening__no">0243579091</dd></div>
+          <div><dt>Atas nama</dt><dd>Helmi (Bendahara MGMP)</dd></div>
+        </dl>
+        <button class="btn btn--secondary btn--s" type="button" data-copy="0243579091" data-copy-pesan="Nomor rekening disalin." aria-label="Salin nomor rekening 0243579091"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span>Salin nomor rekening</span></button>
+        <p>QRIS belum tersedia.</p>
+      </div>
+      <div class="bukti">
+        <p class="bukti__label" id="bukti-label">Foto bukti transfer</p>
+        <label class="btn btn--secondary bukti__pick"><svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg><span>Pilih foto</span><input class="sr-only" type="file" accept="image/*" data-bukti aria-labelledby="bukti-label" aria-describedby="bukti-nama bukti-error"></label>
+        <p class="bukti__nama" id="bukti-nama" data-bukti-nama>Belum ada foto.</p>
+        <p class="field-error" id="bukti-error" data-bukti-error hidden><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg>Pilih foto bukti transfer dulu.</p>
+      </div>
+    </div>
+    <footer class="drawer__foot">
+      <button class="btn btn--primary btn--block" type="submit" data-kirim><svg class="icon" aria-hidden="true"><use href="#i-upload"/></svg><span data-kirim-label>Kirim bukti transfer, Rp&nbsp;50.000</span></button>
+    </footer>
+  </form>
+</dialog>
+
+<!-- Scan QR presensi: tombol Absen / Scan QR presensi langsung membuka kamera. Di HP layar penuh tanpa menu bawah.
+     Kode 6 angka hanya cadangan bila kamera bermasalah; kodenya juga tampil di layar panitia di lokasi (PLANNING §8.5). -->
+<dialog id="absen" class="modal modal--kamera" aria-labelledby="absen-h">
+  <div class="modal__inner">
+    <header class="modal__head">
+      <h2 id="absen-h">Scan QR presensi</h2>
+      <button class="icon-btn" type="button" data-close aria-label="Tutup kamera"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+    </header>
+    <div class="absen" data-absen-scan>
+      <div class="scanner" aria-hidden="true">
+        <svg class="scanner__qr"><use href="#qr-palsu"/></svg>
+        <span class="scanner__frame"></span>
+        <span class="scanner__line"></span>
+        <span class="scanner__tag">Simulasi kamera</span>
+      </div>
+      <p class="absen__lead">Arahkan kamera ke kode QR yang ditampilkan panitia di lokasi kegiatan.</p>
+      <p class="absen__status" role="status" data-absen-status>Mencari kode QR…</p>
+      <button class="btn btn--block absen__demo" type="button" data-absen-demo><span class="absen__demo-tag">Mockup</span>Simulasikan QR terbaca</button>
+      <details class="kode-alt" data-kode-alt>
+        <summary>Kamera bermasalah? Ketik kode 6 angka</summary>
+        <form class="kode" action="#" novalidate data-kode-form>
+          <label for="kode">Kode 6 angka di bawah QR pada layar panitia</label>
+          <div class="kode__row">
+            <input id="kode" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" aria-describedby="kode-error">
+            <button class="btn btn--primary" type="submit">Kirim kode</button>
+          </div>
+          <p class="field-error" id="kode-error" data-kode-error hidden><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg>Kode terdiri dari 6 angka.</p>
+        </form>
+      </details>
+    </div>
+    <div class="absen absen--ok" data-absen-ok hidden>
+      <span class="ok-mark" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span>
+      <h3 class="ok-title" tabindex="-1">Terima kasih, Bu Rahma!</h3>
+      <p>Presensi tercatat pukul <span data-absen-jam>08.12</span> WIB.</p>
+      <p class="ok-event">Workshop Deep Learning untuk Guru Bahasa Inggris</p>
+      <p class="absen__muted">Sertifikat terbit otomatis setelah panitia menutup presensi.</p>
+      <button class="btn btn--primary" type="button" data-close>Selesai</button>
+    </div>
+  </div>
+</dialog>
+
+<div class="toast" role="status" aria-live="polite" data-toast></div>
+</body>
+</html>

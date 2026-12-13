@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ruang Keuangan: MGMP Bahasa Inggris SMP Kabupaten Sampang</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/png" href="aset/simbol-64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..800,0..100;1,9..144,300..800,0..100&amp;family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..800&amp;display=swap">
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/ruang-keuangan.css">
+<script src="js/dashboard.js" defer></script>
+<script src="js/ruang-keuangan.js" defer></script>
+</head>
+<body>
+<!-- Ikon garis (gaya Lucide) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .7-1.5l7-6a2 2 0 0 1 2.6 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol>
+  <symbol id="i-calc" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8"/><path d="M16 14v4"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></symbol>
+  <symbol id="i-coins" viewBox="0 0 24 24"><circle cx="8" cy="8" r="6"/><path d="M18.1 10.4A6 6 0 1 1 10.3 18"/><path d="M7 6h1v4"/><path d="m16.7 13.9.7.7-2.8 2.8"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></symbol>
+  <symbol id="i-messages" viewBox="0 0 24 24"><path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2z"/><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.1 12.3a1 1 0 0 1 0-.6 10.8 10.8 0 0 1 19.8 0 1 1 0 0 1 0 .6 10.8 10.8 0 0 1-19.8 0"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M21.4 10.9a1 1 0 0 0 0-1.8l-8.6-3.9a2 2 0 0 0-1.6 0L2.6 9.1a1 1 0 0 0 0 1.8l8.6 3.9a2 2 0 0 0 1.6 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+  <symbol id="i-logout" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+  <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></symbol>
+  <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-pencil" viewBox="0 0 24 24"><path d="M21.2 6.8a1 1 0 0 0-4-4L3.8 16.2a2 2 0 0 0-.5.8l-1.3 4.4a.5.5 0 0 0 .6.6l4.4-1.3a2 2 0 0 0 .8-.5z"/><path d="m15 5 4 4"/></symbol>
+  <symbol id="i-printer" viewBox="0 0 24 24"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/><rect x="6" y="14" width="12" height="8" rx="1"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol>
+  <symbol id="i-upload" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></symbol>
+  <symbol id="i-clip" viewBox="0 0 24 24"><path d="m16 6-8.4 8.6a2 2 0 0 0 2.8 2.8l8.4-8.6a4 4 0 0 0-5.6-5.6l-8.4 8.6a6 6 0 1 0 8.4 8.4L21.5 12"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+  <symbol id="i-cash" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></symbol>
+  <symbol id="i-receipt" viewBox="0 0 24 24"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></symbol>
+  <symbol id="i-table" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M3 15h18"/><path d="M12 3v18"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></symbol>
+  <symbol id="i-warn" viewBox="0 0 24 24"><path d="m21.7 18-8-14a2 2 0 0 0-3.5 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.7-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol>
+  <symbol id="i-inbox" viewBox="0 0 24 24"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.5 5.1 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.5-6.9A2 2 0 0 0 16.8 4H7.2a2 2 0 0 0-1.7 1.1z"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+  <symbol id="i-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></symbol>
+  <symbol id="i-qris" viewBox="0 0 24 24"><rect x="3" y="3" width="5" height="5" rx="1"/><rect x="16" y="3" width="5" height="5" rx="1"/><rect x="3" y="16" width="5" height="5" rx="1"/><path d="M21 16h-3a2 2 0 0 0-2 2v3"/><path d="M21 21v.01"/><path d="M12 7v3a2 2 0 0 1-2 2H7"/><path d="M12 3h.01"/><path d="M12 16v.01"/><path d="M16 12h1"/><path d="M12 21v-1"/></symbol>
+  <symbol id="i-bank" viewBox="0 0 24 24"><path d="M3 22h18"/><path d="M6 18v-7"/><path d="M10 18v-7"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="m12 2 8 5H4z"/></symbol>
+</svg>
+
+<a class="skip-link" href="#isi">Lompat ke isi</a>
+
+<div class="shell">
+  <!-- Sidebar laptop & tablet. Isinya sama dengan menu bawah + lembar Menu di HP (PLANNING §9.8) -->
+  <aside class="sidebar" aria-label="Ruang Keuangan">
+    <a class="side-brand" href="beranda.html">
+      <img src="aset/logo-168.webp" alt="" width="168" height="168">
+      <span class="side-brand__text">
+        <span class="side-brand__title">MGMP Bahasa Inggris</span>
+        <span class="side-brand__sub">SMP Kabupaten Sampang</span>
+      </span>
+      <span class="sr-only">, buka situs publik</span>
+    </a>
+    <nav class="side-nav" aria-label="Menu Ruang Keuangan">
+      <ul>
+        <li><a href="#ringkasan" data-view-link="ringkasan" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg><span class="side-nav__label" data-en="Overview">Ringkasan</span></a></li>
+        <li><a href="#iuran" data-view-link="iuran"><svg class="icon" aria-hidden="true"><use href="#i-wallet"/></svg><span class="side-nav__label" data-en="Member dues">Iuran Anggota</span><span class="count" data-count-bukti><span aria-hidden="true">6</span><span class="sr-only">, 6 bukti menunggu diperiksa</span></span></a></li>
+        <li><a href="#kas" data-view-link="kas"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg><span class="side-nav__label" data-en="Cash book">Buku Kas</span></a></li>
+      </ul>
+      <p class="side-nav__heading" data-en="Finance">Keuangan</p>
+      <ul>
+        <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-calc"/></svg><span class="side-nav__label" data-en="Event budgets">Anggaran Kegiatan</span></a></li>
+        <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-coins"/></svg><span class="side-nav__label" data-en="Funding sources">Sumber Dana</span></a></li>
+        <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg><span class="side-nav__label" data-en="Reports">Laporan</span></a></li>
+        <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-messages"/></svg><span class="side-nav__label" data-en="Reminders">Pengingat</span></a></li>
+        <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-eye"/></svg><span class="side-nav__label" data-en="Transparency">Transparansi</span></a></li>
+      </ul>
+      <p class="side-nav__heading" data-en="Personal">Pribadi</p>
+      <ul>
+        <li><a href="ruang-guru.html"><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg><span class="side-nav__label" data-en="My Ruang Guru">Ruang Guru saya</span></a></li>
+        <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg><span class="side-nav__label" data-en="Profile">Profil</span></a></li>
+      </ul>
+    </nav>
+    <div class="side-foot">
+      <div class="lang" role="group" aria-label="Bahasa">
+        <button type="button" data-lang="id" aria-pressed="true">ID</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="side-foot__link" href="beranda.html"><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg><span class="side-nav__label" data-en="Public site">Situs publik</span></a>
+      <a class="side-foot__link" href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-logout"/></svg><span class="side-nav__label" data-en="Sign out">Keluar</span></a>
+    </div>
+  </aside>
+
+  <div class="main-col">
+    <header class="topbar">
+      <img class="topbar__logo" src="aset/simbol-64.png" alt="" width="64" height="64">
+      <div class="pop">
+        <button class="ruang" type="button" aria-expanded="false" aria-controls="pop-ruang">
+          <span class="ruang__dot" aria-hidden="true"></span>
+          <span class="ruang__name">Ruang Keuangan</span>
+          <svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+        </button>
+        <div class="pop__panel pop__panel--kiri" id="pop-ruang" hidden>
+          <p class="pop__title">Ruang kerja Anda</p>
+          <ul class="pop__list">
+            <li><a href="#ringkasan" aria-current="true"><span class="ruang__dot" aria-hidden="true"></span><span><strong>Ruang Keuangan</strong><small>Iuran, buku kas, anggaran, laporan</small></span><svg class="icon pop__check" aria-hidden="true"><use href="#i-check"/></svg></a></li>
+            <li><a href="ruang-guru.html"><span class="ruang__dot ruang__dot--guru" aria-hidden="true"></span><span><strong>Ruang Guru</strong><small>Presensi, iuran, dan sertifikat pribadi</small></span></a></li>
+            <li><a href="beranda.html"><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg><span><strong>Situs publik</strong><small>Beranda yang dilihat semua orang</small></span></a></li>
+          </ul>
+        </div>
+      </div>
+
+      <form class="search" role="search" action="#" data-search>
+        <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+        <label class="sr-only" for="cari">Cari</label>
+        <input id="cari" type="search" placeholder="Cari anggota atau transaksi" autocomplete="off">
+        <kbd>Ctrl K</kbd>
+      </form>
+
+      <div class="topbar__end">
+        <button class="icon-btn search-btn" type="button" data-soon aria-label="Cari"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></button>
+        <div class="pop">
+          <button class="icon-btn" type="button" aria-expanded="false" aria-controls="pop-notif" aria-label="Notifikasi, 2 belum dibaca" data-bell>
+            <svg class="icon" aria-hidden="true"><use href="#i-bell"/></svg>
+            <span class="bell__count" data-notif-count aria-hidden="true">2</span>
+          </button>
+          <div class="pop__panel pop__panel--kanan" id="pop-notif" hidden>
+            <div class="pop__head">
+              <p class="pop__title">Notifikasi</p>
+              <button class="link-btn" type="button" data-notif-read>Tandai sudah dibaca</button>
+            </div>
+            <ul class="notif-list">
+              <li class="is-unread"><svg class="icon" aria-hidden="true"><use href="#i-receipt"/></svg><div><p><strong>Rahma, S.Pd.</strong> mengirim bukti iuran November dan Desember.</p><p class="notif-list__time">11 Desember, 07.42</p></div></li>
+              <li class="is-unread"><svg class="icon" aria-hidden="true"><use href="#i-calc"/></svg><div><p>Bidang Literasi dan Karya Inovatif mengajukan <strong>RAB Speech Contest 2027</strong>. Sudah diteruskan ke Ketua.</p><p class="notif-list__time">9 Desember</p></div></li>
+            </ul>
+            <a class="pop__foot" href="#" data-soon>Lihat semua notifikasi</a>
+          </div>
+        </div>
+        <a class="me" href="#" data-soon><span class="avatar" aria-hidden="true">H</span><span class="me__name">Helmi</span><span class="sr-only">Profil Helmi, Bendahara</span></a>
+      </div>
+    </header>
+
+    <main id="isi" class="content" tabindex="-1">
+
+      <!-- ============ Ringkasan (PLANNING §6.4: widget beranda Bendahara) ============ -->
+      <section class="view" data-view="ringkasan" aria-labelledby="sapa">
+        <div class="rk-dash">
+          <div class="rk-kiri">
+            <section class="greet area-greet" aria-labelledby="sapa">
+              <h1 id="sapa" class="greet__title" tabindex="-1"><span lang="en"><span data-greeting>Good morning</span>, Helmi.</span></h1>
+              <p class="greet__date">Jumat, 11 Desember 2026</p>
+              <p class="greet__digest" data-digest></p>
+            </section>
+
+            <!-- Satu hal yang diingat di ruang ini: hitungan kas ala buku besar, ditutup garis ganda -->
+            <section class="panel neraca" id="neraca" aria-labelledby="neraca-h">
+              <div class="panel__head">
+                <h2 id="neraca-h" class="panel__title" data-en="Cash today">Kas hari ini</h2>
+                <p class="rk-muted">Tercatat sampai 11 Desember, 10.15 WIB</p>
+              </div>
+              <dl class="neraca__hitung">
+                <div class="neraca__baris"><dt>Saldo 1 Desember</dt><dd data-n-awal></dd></div>
+                <div class="neraca__baris"><dt>Pemasukan Desember</dt><dd><span class="neraca__op" aria-hidden="true">+</span><span data-n-masuk></span></dd></div>
+                <div class="neraca__baris"><dt>Pengeluaran Desember</dt><dd><span class="neraca__op" aria-hidden="true">−</span><span data-n-keluar></span></dd></div>
+                <div class="neraca__baris neraca__baris--total"><dt>Saldo kas hari ini</dt><dd><span class="neraca__saldo" data-n-saldo></span></dd></div>
+              </dl>
+              <p class="neraca__tunda" data-n-tunda hidden></p>
+              <div class="neraca__aksi">
+                <button class="btn btn--primary" type="button" data-catat><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><span>Catat transaksi</span></button>
+                <a class="text-link" href="#kas">Buka buku kas</a>
+              </div>
+            </section>
+
+            <section class="panel arus" id="arus" aria-labelledby="arus-h">
+              <div class="panel__head">
+                <h2 id="arus-h" class="panel__title" data-en="Cash flow 2026">Arus kas Januari sampai Desember 2026</h2>
+                <button class="link-btn" type="button" aria-expanded="false" aria-controls="arus-tabel" data-arus-tabel-btn><svg class="icon" aria-hidden="true"><use href="#i-table"/></svg><span>Lihat sebagai tabel</span></button>
+              </div>
+              <ul class="arus__legend" aria-label="Keterangan grafik">
+                <li><span class="arus__sw arus__sw--masuk" aria-hidden="true"></span>Pemasukan, di atas garis</li>
+                <li><span class="arus__sw arus__sw--keluar" aria-hidden="true"></span>Pengeluaran, di bawah garis</li>
+              </ul>
+              <div class="arus__plot" data-arus-plot>
+                <div class="arus__tip" data-arus-tip hidden></div>
+              </div>
+              <p class="arus__catatan">Desember dihitung sampai tanggal 11. Arahkan kursor atau gunakan tombol panah untuk melihat angka tiap bulan.</p>
+              <div class="arus__tabel" id="arus-tabel" hidden>
+                <table class="rk-table rk-table--angka">
+                  <caption class="sr-only">Pemasukan dan pengeluaran kas per bulan, 2026</caption>
+                  <thead><tr><th scope="col">Bulan</th><th scope="col">Pemasukan</th><th scope="col">Pengeluaran</th><th scope="col">Selisih</th></tr></thead>
+                  <tbody data-arus-tbody></tbody>
+                </table>
+              </div>
+            </section>
+
+            <section class="panel area-akhir" aria-labelledby="akhir-h">
+              <div class="panel__head">
+                <h2 id="akhir-h" class="panel__title" data-en="Latest transactions">Transaksi terakhir</h2>
+                <a class="text-link" href="#kas">Semua transaksi</a>
+              </div>
+              <ul class="akhir" data-akhir></ul>
+            </section>
+
+            <section class="panel area-anggaran" aria-labelledby="anggaran-h">
+              <div class="panel__head">
+                <h2 id="anggaran-h" class="panel__title" data-en="Event budgets">Anggaran kegiatan berjalan</h2>
+                <a class="text-link" href="#" data-soon>Semua RAB</a>
+              </div>
+              <ul class="anggaran" data-anggaran></ul>
+            </section>
+          </div>
+
+          <div class="rk-kanan">
+            <section class="panel area-bukti" id="bukti" aria-labelledby="bukti-h">
+              <div class="panel__head">
+                <h2 id="bukti-h" class="panel__title" data-en="Payments to check">Bukti pembayaran menunggu</h2>
+                <span class="pill" data-bukti-pill>6</span>
+              </div>
+              <p class="rk-muted rk-mb">Cocokkan dengan mutasi rekening MGMP, lalu terima atau tolak.</p>
+              <ul class="bukti-list" data-bukti-list></ul>
+              <button class="btn btn--primary btn--block rk-mt" type="button" data-periksa-semua><svg class="icon" aria-hidden="true"><use href="#i-receipt"/></svg><span>Periksa satu per satu</span></button>
+            </section>
+
+            <section class="panel area-lunas" id="lunas" aria-labelledby="lunas-h">
+              <div class="panel__head">
+                <h2 id="lunas-h" class="panel__title" data-en="December dues">Iuran Desember</h2>
+                <a class="text-link" href="#iuran">Matriks iuran</a>
+              </div>
+              <p class="lunas__angka" data-lunas-angka></p>
+              <div class="tumpuk" data-tumpuk aria-hidden="true"></div>
+              <ul class="tumpuk__ket" data-tumpuk-ket></ul>
+              <h3 class="rk-sub">Tunggakan tiga bulan atau lebih</h3>
+              <ul class="tunggak" data-tunggak></ul>
+              <button class="link-btn rk-mt-s" type="button" data-lihat-tunggak></button>
+            </section>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ Iuran anggota (PLANNING §6.4, §8.3): matriks anggota × 12 bulan ============ -->
+      <section class="view" data-view="iuran" aria-labelledby="iu-h" hidden>
+        <div class="v-head">
+          <div>
+            <h1 id="iu-h" class="v-title" tabindex="-1" data-en="Member dues">Iuran anggota 2026</h1>
+            <p class="rk-muted">Tarif per bulan: <strong>golongan A Rp&nbsp;25.000</strong> (PNS dan PPPK), <strong>golongan B Rp&nbsp;15.000</strong> (PPPK Paruh Waktu dan honorer bersertifikat pendidik), golongan C tidak ditagih (honorer belum bersertifikat pendidik). Tagihan dibuat otomatis tiap tanggal 1 untuk anggota aktif golongan A dan B. Transfer masuk ke Bank Jatim 0243579091 a.n. Helmi.</p>
+          </div>
+          <div class="v-head__aksi">
+            <button class="btn btn--secondary" type="button" data-soon><svg class="icon" aria-hidden="true"><use href="#i-pencil"/></svg><span>Ubah tarif</span></button>
+            <button class="btn btn--primary" type="button" data-periksa-semua><svg class="icon" aria-hidden="true"><use href="#i-receipt"/></svg><span>Periksa bukti</span><span class="btn__n" data-bukti-n>6</span></button>
+          </div>
+        </div>
+
+        <div class="mx-alat">
+          <div class="mx-cari">
+            <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+            <label class="sr-only" for="mx-q">Cari nama atau sekolah</label>
+            <input id="mx-q" type="search" placeholder="Cari nama atau sekolah" autocomplete="off" data-mx-q>
+          </div>
+          <div class="saring" role="group" aria-label="Saring anggota" data-saring></div>
+        </div>
+
+        <section class="panel mx-panel" aria-labelledby="mx-h">
+          <h2 id="mx-h" class="sr-only">Matriks iuran per anggota</h2>
+          <div class="mx-wrap" data-mx-wrap>
+            <table class="mx">
+              <caption class="sr-only" data-mx-caption>Status iuran 2026 per anggota dan per bulan</caption>
+              <thead>
+                <tr>
+                  <th scope="col" class="mx-nama">Anggota</th>
+                  <th scope="col" abbr="Januari">Jan</th><th scope="col" abbr="Februari">Feb</th><th scope="col" abbr="Maret">Mar</th>
+                  <th scope="col" abbr="April">Apr</th><th scope="col" abbr="Mei">Mei</th><th scope="col" abbr="Juni">Jun</th>
+                  <th scope="col" abbr="Juli">Jul</th><th scope="col" abbr="Agustus">Agu</th><th scope="col" abbr="September">Sep</th>
+                  <th scope="col" abbr="Oktober">Okt</th><th scope="col" abbr="November">Nov</th><th scope="col" abbr="Desember">Des</th>
+                  <th scope="col" class="mx-act">Tunggakan</th>
+                </tr>
+              </thead>
+              <tbody data-mx-body></tbody>
+            </table>
+          </div>
+          <p class="mx-kosong" data-mx-kosong hidden>Tidak ada anggota yang cocok. Coba kata lain atau pilih <strong>Semua</strong>.</p>
+          <div class="mx-kaki">
+            <p class="rk-muted" data-mx-info aria-live="polite"></p>
+            <div class="mx-hal">
+              <button class="icon-btn icon-btn--s" type="button" data-mx-hal="-1" aria-label="Halaman sebelumnya"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg></button>
+              <span data-mx-hal-teks></span>
+              <button class="icon-btn icon-btn--s" type="button" data-mx-hal="1" aria-label="Halaman berikutnya"><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+            </div>
+          </div>
+        </section>
+
+        <ul class="mx-legend" aria-label="Keterangan matriks">
+          <li><span class="mxc is-L" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span>Lunas</li>
+          <li><span class="mxc is-T" aria-hidden="true"><svg class="icon"><use href="#i-clock"/></svg></span>Bukti menunggu diperiksa</li>
+          <li><span class="mxc is-B" aria-hidden="true"></span>Belum dibayar</li>
+          <li><span class="mxc is-D" aria-hidden="true"><svg class="icon"><use href="#i-minus"/></svg></span>Dibebaskan, dengan catatan</li>
+          <li><span class="mxc is-N" aria-hidden="true"></span>Belum menjadi anggota</li>
+        </ul>
+      </section>
+
+      <!-- ============ Buku kas (PLANNING §6.4): jurnal pemasukan & pengeluaran ============ -->
+      <section class="view" data-view="kas" aria-labelledby="kas-h" hidden>
+        <div class="v-head">
+          <div>
+            <h1 id="kas-h" class="v-title" tabindex="-1" data-en="Cash book">Buku kas</h1>
+            <p class="rk-muted">Semua uang masuk dan keluar. Iuran yang diterima tercatat otomatis, satu baris per hari; rinciannya ada di Iuran anggota.</p>
+          </div>
+          <div class="v-head__aksi">
+            <button class="btn btn--secondary" type="button" data-soon><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span>Unduh Excel</span></button>
+            <button class="btn btn--primary" type="button" data-catat><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><span>Catat transaksi</span></button>
+          </div>
+        </div>
+
+        <div class="kas-bar">
+          <div class="kas-nav">
+            <button class="icon-btn icon-btn--s" type="button" data-kas-step="-1" aria-label="Bulan sebelumnya"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg></button>
+            <h2 class="kas-bulan" id="kas-bulan" aria-live="polite" data-kas-bulan>Desember 2026</h2>
+            <button class="icon-btn icon-btn--s" type="button" data-kas-step="1" aria-label="Bulan berikutnya"><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+          </div>
+          <p class="kas-ringkas" data-kas-ringkas></p>
+        </div>
+
+        <section class="panel tunda" data-tunda hidden aria-labelledby="tunda-h">
+          <h2 id="tunda-h" class="panel__title">Menunggu persetujuan Ketua</h2>
+          <p class="rk-muted rk-mb">Belum mengurangi saldo. Tercatat di buku kas setelah disetujui.</p>
+          <ul class="akhir" data-tunda-list></ul>
+        </section>
+
+        <div class="buku-wrap" data-buku-wrap>
+          <table class="buku" aria-labelledby="kas-bulan">
+            <thead>
+              <tr><th scope="col" class="buku__tgl">Tanggal</th><th scope="col">Uraian</th><th scope="col" class="buku__rp">Masuk</th><th scope="col" class="buku__rp">Keluar</th><th scope="col" class="buku__rp">Saldo</th></tr>
+            </thead>
+            <tbody data-buku-body></tbody>
+            <tfoot data-buku-foot></tfoot>
+          </table>
+        </div>
+        <p class="rk-muted rk-mt"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>Mockup berisi November dan Desember 2026. Transaksi yang salah dikoreksi dengan baris koreksi, bukan dihapus, agar jejaknya tetap ada.</p>
+      </section>
+    </main>
+  </div>
+</div>
+
+<!-- Menu bawah HP: Ringkasan, Iuran, Buku Kas, Laporan, Menu (PLANNING §9.8) -->
+<nav class="bottom-nav" aria-label="Menu utama">
+  <ul>
+    <li><a href="#ringkasan" data-view-link="ringkasan" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg><span data-en="Overview">Ringkasan</span></a></li>
+    <li><a href="#iuran" data-view-link="iuran"><span class="menu-ic"><svg class="icon" aria-hidden="true"><use href="#i-wallet"/></svg><span class="nav-n" data-nav-n aria-hidden="true">6</span></span><span data-en="Dues">Iuran</span><span class="sr-only" data-nav-n-sr>, 6 bukti menunggu diperiksa</span></a></li>
+    <li><a href="#kas" data-view-link="kas"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg><span data-en="Cash book">Buku Kas</span></a></li>
+    <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg><span data-en="Reports">Laporan</span></a></li>
+    <li><button type="button" data-open-menu aria-expanded="false" aria-controls="menu-sheet"><span class="menu-ic"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></span><span>Menu</span></button></li>
+  </ul>
+</nav>
+
+<dialog id="menu-sheet" class="sheet" aria-labelledby="menu-h">
+  <div class="sheet__inner">
+    <div class="sheet__grip" aria-hidden="true"></div>
+    <div class="sheet__head">
+      <h2 id="menu-h">Menu</h2>
+      <button class="icon-btn" type="button" data-close aria-label="Tutup menu"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+    </div>
+    <div class="sheet__me">
+      <span class="avatar" aria-hidden="true">H</span>
+      <div>
+        <p class="sheet__name">Helmi, S.Pd.</p>
+        <p class="sheet__sub">Bendahara</p>
+      </div>
+    </div>
+    <ul class="sheet__list">
+      <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-calc"/></svg><span data-en="Event budgets">Anggaran Kegiatan</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron-right"/></svg></a></li>
+      <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-coins"/></svg><span data-en="Funding sources">Sumber Dana</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron-right"/></svg></a></li>
+      <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-messages"/></svg><span data-en="Reminders">Pengingat</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron-right"/></svg></a></li>
+      <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-eye"/></svg><span data-en="Transparency">Transparansi</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron-right"/></svg></a></li>
+      <li><a href="ruang-guru.html"><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg><span data-en="My Ruang Guru">Ruang Guru saya</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron-right"/></svg></a></li>
+      <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg><span data-en="Profile">Profil</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron-right"/></svg></a></li>
+      <li><a href="beranda.html"><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg><span data-en="Public site">Situs publik</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron-right"/></svg></a></li>
+    </ul>
+    <div class="sheet__foot">
+      <div class="sheet__lang">
+        <span data-en="Language">Bahasa</span>
+        <div class="lang" role="group" aria-label="Bahasa">
+          <button type="button" data-lang="id" aria-pressed="true">ID</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+      <a class="sheet__out" href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-logout"/></svg><span data-en="Sign out">Keluar</span></a>
+    </div>
+  </div>
+</dialog>
+
+<!-- Periksa bukti pembayaran: terima (bulan jadi lunas + masuk buku kas) atau tolak dengan alasan (PLANNING §8.3) -->
+<dialog id="periksa" class="drawer drawer--bukti" aria-labelledby="pk-h">
+  <div class="drawer__inner">
+    <header class="drawer__head pk-head">
+      <button class="icon-btn" type="button" data-close aria-label="Tutup"><svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg></button>
+      <h2 id="pk-h">Periksa bukti pembayaran</h2>
+      <div class="pk-nav">
+        <span class="pk-pos" data-pk-pos aria-live="polite"></span>
+        <button class="icon-btn icon-btn--s" type="button" data-pk-step="-1" aria-label="Bukti sebelumnya"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg></button>
+        <button class="icon-btn icon-btn--s" type="button" data-pk-step="1" aria-label="Bukti berikutnya"><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+      </div>
+    </header>
+    <p class="pk-hasil" data-pk-hasil role="status" aria-live="polite" hidden></p>
+    <div class="drawer__body pk" data-pk-body>
+      <div class="pk-orang">
+        <span class="avatar" aria-hidden="true" data-pk-inisial></span>
+        <div>
+          <p class="pk-nama" id="pk-nama" tabindex="-1" data-pk-nama></p>
+          <p class="pk-sub" data-pk-sub></p>
+        </div>
+      </div>
+      <div class="pk-grid">
+        <figure class="pk-bukti">
+          <div class="struk" data-struk></div>
+          <figcaption><span class="mock">Mockup</span>Contoh bukti. Di situs asli, foto yang diunggah anggota.</figcaption>
+        </figure>
+        <div class="pk-rinci">
+          <dl class="pk-dl">
+            <div><dt>Bulan yang dibayar</dt><dd><ul class="pk-bulan" data-pk-bulan></ul></dd></div>
+            <div><dt>Tagihan</dt><dd data-pk-tagihan></dd></div>
+            <div><dt>Cara bayar</dt><dd data-pk-via></dd></div>
+          </dl>
+          <p class="pk-cocok" data-pk-cocok></p>
+        </div>
+      </div>
+      <fieldset class="pk-tolak" data-pk-tolak hidden>
+        <legend>Alasan penolakan, dikirim ke anggota</legend>
+        <label class="opsi"><input type="radio" name="alasan" value="Foto bukti tidak terbaca. Mohon unggah ulang foto yang lebih jelas."><span><strong>Foto bukti tidak terbaca</strong></span></label>
+        <label class="opsi"><input type="radio" name="alasan" value="Nominal di bukti tidak sama dengan tagihan."><span><strong>Nominal tidak sama dengan tagihan</strong></span></label>
+        <label class="opsi"><input type="radio" name="alasan" value="Dana belum masuk di mutasi rekening MGMP."><span><strong>Dana belum masuk di mutasi rekening</strong></span></label>
+        <label class="opsi"><input type="radio" name="alasan" value="lain"><span><strong>Alasan lain</strong></span></label>
+        <div class="f" data-pk-lain hidden>
+          <label for="pk-lain">Tulis alasannya</label>
+          <textarea id="pk-lain" rows="2"></textarea>
+        </div>
+        <p class="field-error" id="pk-err" hidden><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><span data-pk-err-teks>Pilih alasan penolakan.</span></p>
+      </fieldset>
+    </div>
+    <div class="drawer__body pk-selesai" data-pk-selesai hidden>
+      <svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>
+      <h3 id="pk-selesai-h" tabindex="-1">Semua bukti sudah diperiksa</h3>
+      <p>Bukti baru akan muncul di Ringkasan dan di menu Iuran.</p>
+      <button class="btn btn--secondary" type="button" data-close>Tutup</button>
+    </div>
+    <footer class="drawer__foot pk-foot" data-pk-foot>
+      <div class="pk-foot__biasa" data-pk-biasa>
+        <button class="btn btn--bahaya" type="button" data-pk-tolak-btn><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg><span>Tolak</span></button>
+        <button class="btn btn--primary" type="button" data-pk-terima><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Terima, tandai lunas</span></button>
+      </div>
+      <div class="pk-foot__tolak" data-pk-mode-tolak hidden>
+        <button class="btn btn--ghost" type="button" data-pk-batal-tolak>Batal</button>
+        <button class="btn btn--bahaya-isi" type="button" data-pk-kirim-tolak>Kirim penolakan</button>
+      </div>
+    </footer>
+  </div>
+</dialog>
+
+<!-- Catat iuran tunai: dibayar langsung ke Bendahara, tanpa foto bukti -->
+<dialog id="tunai" class="modal" aria-labelledby="tn-h">
+  <form class="modal__inner tn" action="#" novalidate data-tn>
+    <div class="tn__body">
+      <h2 id="tn-h">Catat iuran tunai</h2>
+      <p class="tn__siapa" data-tn-siapa></p>
+      <fieldset class="f">
+        <legend>Bulan yang dibayar</legend>
+        <p class="f-hint">Dihitung dari bulan tertua yang belum dibayar.</p>
+        <div class="tn-bulan" data-tn-bulan></div>
+        <p class="field-error" id="tn-err" hidden><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg>Pilih minimal satu bulan.</p>
+      </fieldset>
+      <div class="f">
+        <label for="tn-tgl">Tanggal diterima</label>
+        <input id="tn-tgl" type="date" min="2026-12-01" max="2026-12-11" value="2026-12-11">
+      </div>
+      <p class="tn__total" data-tn-total></p>
+      <p class="f-hint">Uang diterima langsung oleh Bendahara. Anggota mendapat notifikasi bahwa iurannya sudah lunas.</p>
+    </div>
+    <div class="kf__foot">
+      <button class="btn btn--ghost" type="button" data-close>Batal</button>
+      <button class="btn btn--primary" type="submit">Catat pembayaran</button>
+    </div>
+  </form>
+</dialog>
+
+<!-- Catat transaksi buku kas -->
+<dialog id="catat" class="drawer drawer--lebar" aria-labelledby="ct-h">
+  <form class="drawer__inner" action="#" novalidate data-ct>
+    <header class="drawer__head">
+      <button class="icon-btn" type="button" data-close aria-label="Tutup formulir"><svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg></button>
+      <h2 id="ct-h">Catat transaksi</h2>
+    </header>
+    <div class="drawer__body ct">
+      <fieldset class="f">
+        <legend>Jenis</legend>
+        <div class="pilih2">
+          <label class="pilih2__opt"><input type="radio" name="arah" value="masuk"><span>Pemasukan</span></label>
+          <label class="pilih2__opt"><input type="radio" name="arah" value="keluar" checked><span>Pengeluaran</span></label>
+        </div>
+      </fieldset>
+
+      <div class="f">
+        <label for="ct-uraian">Uraian</label>
+        <input id="ct-uraian" name="uraian" type="text" autocomplete="off" placeholder="Contoh: Konsumsi rapat rutin Desember" aria-describedby="ct-uraian-err">
+        <p class="field-error" id="ct-uraian-err" hidden><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg>Tulis uraian transaksi.</p>
+      </div>
+
+      <div class="f-row">
+        <div class="f">
+          <label for="ct-nominal">Nominal</label>
+          <div class="rp-input"><span aria-hidden="true">Rp</span><input id="ct-nominal" name="nominal" type="text" inputmode="numeric" autocomplete="off" aria-describedby="ct-nominal-err"></div>
+          <p class="field-error" id="ct-nominal-err" hidden><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><span data-ct-nominal-err>Isi nominal.</span></p>
+        </div>
+        <div class="f">
+          <label for="ct-tgl">Tanggal</label>
+          <input id="ct-tgl" name="tgl" type="date" min="2026-12-01" max="2026-12-11" value="2026-12-11" aria-describedby="ct-tgl-hint">
+          <p class="f-hint" id="ct-tgl-hint">Buku November sudah ditutup.</p>
+        </div>
+      </div>
+
+      <div class="f-row">
+        <div class="f">
+          <label for="ct-kat">Kategori</label>
+          <select id="ct-kat" name="kat" data-ct-kat></select>
+        </div>
+        <div class="f">
+          <label for="ct-keg">Kegiatan terkait</label>
+          <select id="ct-keg" name="keg" data-ct-keg>
+            <option value="">Tidak terkait kegiatan</option>
+            <option value="k4">Workshop Deep Learning, 14 Des</option>
+            <option value="k6">Rapat rutin Desember, 21 Des</option>
+            <option value="k8">Speech Contest 2027, 16 Jan</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="f">
+        <span class="f-label" id="ct-nota-l">Foto nota atau kuitansi</span>
+        <label class="unggah" for="ct-nota">
+          <svg class="icon" aria-hidden="true"><use href="#i-upload"/></svg>
+          <span data-ct-nota-teks><strong>Pilih foto</strong> atau seret ke sini. JPG, PNG, atau PDF.</span>
+        </label>
+        <input id="ct-nota" class="sr-only" type="file" accept="image/*,application/pdf" aria-labelledby="ct-nota-l">
+      </div>
+
+      <div class="cek" role="status" aria-live="polite" data-ct-cek></div>
+    </div>
+    <footer class="drawer__foot fk-foot">
+      <button class="btn btn--ghost" type="button" data-close>Tutup</button>
+      <button class="btn btn--primary" type="submit" data-ct-simpan>Catat transaksi</button>
+    </footer>
+  </form>
+</dialog>
+
+<div class="toast" role="status" aria-live="polite" data-toast></div>
+</body>
+</html>

@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ruang Sistem: MGMP Bahasa Inggris SMP Kabupaten Sampang</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/png" href="aset/simbol-64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..800,0..100;1,9..144,300..800,0..100&amp;family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..800&amp;display=swap">
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/ruang-sistem.css">
+<script src="js/dashboard.js" defer></script>
+<script src="js/ruang-sistem.js" defer></script>
+</head>
+<body>
+<!-- Ikon garis (gaya Lucide) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9"/><path d="M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+  <symbol id="i-banner" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 14h7"/><path d="M6 10h11"/><path d="M15 17h3"/></symbol>
+  <symbol id="i-settings" viewBox="0 0 24 24"><path d="M12.2 2h-.4a2 2 0 0 0-2 2v.2a2 2 0 0 1-1 1.7l-.4.3a2 2 0 0 1-2 0l-.2-.1a2 2 0 0 0-2.7.7l-.2.4a2 2 0 0 0 .7 2.7l.2.1a2 2 0 0 1 1 1.7v.5a2 2 0 0 1-1 1.7l-.2.1a2 2 0 0 0-.7 2.7l.2.4a2 2 0 0 0 2.7.7l.2-.1a2 2 0 0 1 2 0l.4.3a2 2 0 0 1 1 1.7v.2a2 2 0 0 0 2 2h.4a2 2 0 0 0 2-2v-.2a2 2 0 0 1 1-1.7l.4-.3a2 2 0 0 1 2 0l.2.1a2 2 0 0 0 2.7-.7l.2-.4a2 2 0 0 0-.7-2.7l-.2-.1a2 2 0 0 1-1-1.7v-.5a2 2 0 0 1 1-1.7l.2-.1a2 2 0 0 0 .7-2.7l-.2-.4a2 2 0 0 0-2.7-.7l-.2.1a2 2 0 0 1-2 0l-.4-.3a2 2 0 0 1-1-1.7V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M22 12h-2.5a2 2 0 0 0-1.9 1.5l-2.4 8.3a.3.3 0 0 1-.5 0L9.2 2.2a.3.3 0 0 0-.5 0l-2.4 8.3A2 2 0 0 1 4.5 12H2"/></symbol>
+  <symbol id="i-scroll" viewBox="0 0 24 24"><path d="M15 12h-5"/><path d="M15 8h-5"/><path d="M19 17V5a2 2 0 0 0-2-2H4"/><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M12.6 2.6A2 2 0 0 0 11.2 2H4a2 2 0 0 0-2 2v7.2a2 2 0 0 0 .6 1.4l8.7 8.7a2.4 2.4 0 0 0 3.4 0l6.6-6.6a2.4 2.4 0 0 0 0-3.4z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></symbol>
+  <symbol id="i-calendar-off" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/><path d="m14 14-4 4"/><path d="m10 14 4 4"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
+  <symbol id="i-hash" viewBox="0 0 24 24"><path d="M4 9h16"/><path d="M4 15h16"/><path d="M10 3 8 21"/><path d="M16 3l-2 18"/></symbol>
+  <symbol id="i-id" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h2"/><path d="M15 12h2"/><path d="M7 16h10"/></symbol>
+  <symbol id="i-power" viewBox="0 0 24 24"><path d="M12 2v10"/><path d="M18.4 6.6a9 9 0 1 1-12.8 0"/></symbol>
+  <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.8 9.8 0 0 1 6.7 2.7L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.8 9.8 0 0 1-6.7-2.7L3 16"/><path d="M8 16H3v5"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.7 9a1 1 0 0 1-.7 0C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.2-2.7a1.2 1.2 0 0 1 1.6 0C14.5 3.8 17 5 19 5a1 1 0 0 1 1 1z"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><path d="m15.5 7.5 2.3 2.3a1 1 0 0 0 1.4 0l2.1-2.1a1 1 0 0 0 0-1.4L19 4"/><path d="m21 2-9.6 9.6"/><circle cx="7.5" cy="15.5" r="5.5"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></symbol>
+  <symbol id="i-megaphone" viewBox="0 0 24 24"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><rect x="14" y="4" width="4" height="16" rx="1"/><rect x="6" y="4" width="4" height="16" rx="1"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 4l13 8-13 8z"/></symbol>
+  <symbol id="i-pointer" viewBox="0 0 24 24"><path d="M4 4l7 17 2.5-7.5L21 11z"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.4 3.6a2.1 2.1 0 1 1 3 3L7 19l-4 1 1-4Z"/></symbol>
+  <symbol id="i-upload" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+  <symbol id="i-undo" viewBox="0 0 24 24"><path d="M3 7v6h6"/><path d="M21 17a9 9 0 0 0-9-9 9 9 0 0 0-6 2.3L3 13"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+  <symbol id="i-logout" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+  <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></symbol>
+  <symbol id="i-warn" viewBox="0 0 24 24"><path d="m21.7 18-8-14a2 2 0 0 0-3.5 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.7-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol>
+  <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+</svg>
+
+<a class="skip-link" href="#isi">Lompat ke isi</a>
+
+<div class="shell">
+  <!-- Sidebar laptop & tablet. Isi sesuai PLANNING §6.7 dan wireframe §10.8 -->
+  <aside class="sidebar" aria-label="Ruang Sistem">
+    <a class="side-brand" href="beranda.html">
+      <img src="aset/logo-168.webp" alt="" width="168" height="168">
+      <span class="side-brand__text">
+        <span class="side-brand__title">MGMP Bahasa Inggris</span>
+        <span class="side-brand__sub">SMP Kabupaten Sampang</span>
+      </span>
+      <span class="sr-only">, buka situs publik</span>
+    </a>
+    <nav class="side-nav" aria-label="Menu Ruang Sistem">
+      <ul>
+        <li><a href="#pengguna" data-view-link="pengguna" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg><span class="side-nav__label" data-en="Users and roles">Pengguna dan peran</span></a></li>
+        <li><a href="#banner" data-view-link="banner"><svg class="icon" aria-hidden="true"><use href="#i-banner"/></svg><span class="side-nav__label" data-en="Home banners">Banner beranda</span></a></li>
+        <li><a href="#pengaturan" data-view-link="pengaturan"><svg class="icon" aria-hidden="true"><use href="#i-settings"/></svg><span class="side-nav__label" data-en="Settings">Pengaturan</span><span class="count" data-count-atur><span aria-hidden="true">2</span><span class="sr-only">, 2 isian perlu dilengkapi</span></span></a></li>
+        <li><a href="#kesehatan" data-view-link="kesehatan"><svg class="icon" aria-hidden="true"><use href="#i-pulse"/></svg><span class="side-nav__label" data-en="System health">Kesehatan</span></a></li>
+        <li><a href="#log" data-view-link="log"><svg class="icon" aria-hidden="true"><use href="#i-scroll"/></svg><span class="side-nav__label" data-en="Activity log">Log aktivitas</span></a></li>
+      </ul>
+      <p class="side-nav__heading" data-en="Shared with officers">Bersama pengurus</p>
+      <ul>
+        <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><span class="side-nav__label" data-en="Event calendar">Kalender kegiatan</span></a></li>
+        <li><a href="#iuran" data-ke="iuran"><svg class="icon" aria-hidden="true"><use href="#i-wallet"/></svg><span class="side-nav__label" data-en="Monthly dues">Tarif iuran</span></a></li>
+        <li><a href="#libur" data-ke="libur"><svg class="icon" aria-hidden="true"><use href="#i-calendar-off"/></svg><span class="side-nav__label" data-en="Public holidays">Libur nasional</span></a></li>
+        <li><a href="#kategori" data-ke="kategori"><svg class="icon" aria-hidden="true"><use href="#i-tag"/></svg><span class="side-nav__label" data-en="Categories">Kategori</span></a></li>
+      </ul>
+    </nav>
+    <div class="side-foot">
+      <div class="lang" role="group" aria-label="Bahasa">
+        <button type="button" data-lang="id" aria-pressed="true">ID</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="side-foot__link" href="beranda.html"><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg><span class="side-nav__label" data-en="Public site">Situs publik</span></a>
+      <a class="side-foot__link" href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-logout"/></svg><span class="side-nav__label" data-en="Sign out">Keluar</span></a>
+    </div>
+  </aside>
+
+  <div class="main-col">
+    <header class="topbar">
+      <img class="topbar__logo" src="aset/simbol-64.png" alt="" width="64" height="64">
+      <div class="pop">
+        <button class="ruang" type="button" aria-expanded="false" aria-controls="pop-ruang">
+          <span class="ruang__ic" aria-hidden="true"><svg class="icon"><use href="#i-settings"/></svg></span>
+          <span class="ruang__name">Ruang Sistem</span>
+          <svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+        </button>
+        <div class="pop__panel pop__panel--kiri" id="pop-ruang" hidden>
+          <p class="pop__title">Ruang kerja Anda</p>
+          <ul class="pop__list">
+            <li><a href="#pengguna" aria-current="true"><span class="ruang__dot" aria-hidden="true"></span><span><strong>Ruang Sistem</strong><small>Pengguna, banner, pengaturan, dan kesehatan sistem</small></span><svg class="icon pop__check" aria-hidden="true"><use href="#i-check"/></svg></a></li>
+            <li><a href="beranda.html"><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg><span><strong>Situs publik</strong><small>Beranda yang dilihat semua orang</small></span></a></li>
+          </ul>
+        </div>
+      </div>
+
+      <form class="search" role="search" action="#" data-search>
+        <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+        <label class="sr-only" for="cari">Cari</label>
+        <input id="cari" type="search" placeholder="Cari pengguna, banner, atau pengaturan" autocomplete="off">
+        <kbd>Ctrl K</kbd>
+      </form>
+
+      <div class="topbar__end">
+        <button class="icon-btn search-btn" type="button" data-soon aria-label="Cari"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></button>
+        <div class="pop">
+          <button class="icon-btn" type="button" aria-expanded="false" aria-controls="pop-notif" aria-label="Notifikasi, 2 belum dibaca" data-bell>
+            <svg class="icon" aria-hidden="true"><use href="#i-bell"/></svg>
+            <span class="bell__count" data-notif-count aria-hidden="true">2</span>
+          </button>
+          <div class="pop__panel pop__panel--kanan" id="pop-notif" hidden>
+            <div class="pop__head">
+              <p class="pop__title">Notifikasi</p>
+              <button class="link-btn" type="button" data-notif-read>Tandai sudah dibaca</button>
+            </div>
+            <ul class="notif-list">
+              <li class="is-unread"><svg class="icon" aria-hidden="true"><use href="#i-banner"/></svg><div><p>Banner <strong>Workshop Deep Learning</strong> turun otomatis Senin, 14 Desember. Slot banner utama tinggal 2.</p><p class="notif-list__time">11 Desember, 07.00</p></div></li>
+              <li class="is-unread"><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><div><p>Satu unggahan foto ditolak karena lebih dari 5 MB. Rinciannya ada di Kesehatan.</p><p class="notif-list__time">10 Desember, 16.38</p></div></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><div><p>Anis Nurlaili mengekspor <strong>data anggota</strong> ke Excel, 123 baris.</p><p class="notif-list__time">8 Desember, 09.15</p></div></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-database"/></svg><div><p>Cadangan mingguan berhasil: 4 spreadsheet.</p><p class="notif-list__time">6 Desember, 02.04</p></div></li>
+            </ul>
+            <a class="pop__foot" href="#" data-soon>Lihat semua notifikasi</a>
+          </div>
+        </div>
+        <a class="me" href="#" data-soon><span class="avatar" aria-hidden="true">J</span><span class="me__name">Jamaluddin</span><span class="sr-only">Profil Jamaluddin, Sekretaris dan Admin</span></a>
+      </div>
+    </header>
+
+    <main id="isi" class="content" tabindex="-1">
+      <p class="rawat-pita" data-rawat-pita hidden><svg class="icon" aria-hidden="true"><use href="#i-power"/></svg><span>Mode pemeliharaan aktif. Pengunjung melihat halaman pemeliharaan; dashboard hanya bisa dibuka Admin.</span><a href="#rawat" data-ke="rawat">Matikan</a></p>
+
+      <!-- ============ Pengguna dan peran (PLANNING §2.2, §6.7) ============ -->
+      <section class="view" data-view="pengguna" aria-labelledby="sapa">
+        <section class="greet" aria-labelledby="sapa">
+          <h1 id="sapa" class="greet__title" tabindex="-1"><span lang="en"><span data-greeting>Good morning</span>.</span></h1>
+          <p class="greet__date">Jumat, 11 Desember 2026</p>
+          <p class="greet__digest" data-digest></p>
+        </section>
+
+        <section class="panel" id="pengurus" aria-labelledby="jb-h">
+          <div class="panel__head">
+            <h2 id="jb-h" class="panel__title" tabindex="-1" data-en="Officers and roles">Pengurus dan peran sistem</h2>
+            <span class="pill is-ok" data-periode-pill>Periode 2026–2029</span>
+          </div>
+          <p class="rs-lead">Jabatan sesuai SK Ketua Nomor 005/D.032/MGMP-BIG/VIII/2026, ditambah peran Admin. Satu orang bisa memegang lebih dari satu peran, misalnya Sekretaris yang juga Admin.</p>
+          <ul class="jb-list" data-jabatan></ul>
+          <div class="rs-foot">
+            <button class="btn btn--secondary btn--s" type="button" data-soon><svg class="icon" aria-hidden="true"><use href="#i-id"/></svg><span>Ubah periode dan nomor SK</span></button>
+            <button class="btn btn--ghost btn--s" type="button" data-soon><svg class="icon" aria-hidden="true"><use href="#i-refresh"/></svg><span>Pergantian kepengurusan</span></button>
+          </div>
+        </section>
+
+        <section class="panel" id="akun" aria-labelledby="ak-h">
+          <div class="panel__head">
+            <h2 id="ak-h" class="panel__title" tabindex="-1" data-en="All accounts">Semua akun</h2>
+          </div>
+          <p class="rs-lead" data-ak-lead></p>
+          <div class="ak-alat">
+            <div class="ak-cari">
+              <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+              <label class="sr-only" for="ak-cari">Cari nama</label>
+              <input id="ak-cari" type="search" placeholder="Cari nama atau sekolah" autocomplete="off" data-ak-cari>
+            </div>
+            <div class="saring" role="group" aria-label="Saring akun" data-ak-saring></div>
+          </div>
+          <p class="ak-hasil" data-ak-hasil tabindex="-1" hidden></p>
+          <table class="ak-tabel">
+            <caption class="sr-only">Akun pengguna</caption>
+            <thead>
+              <tr><th scope="col">Nama</th><th scope="col">Peran</th><th scope="col">Status</th><th scope="col">Terakhir masuk</th><th scope="col"><span class="sr-only">Tindakan</span></th></tr>
+            </thead>
+            <tbody data-ak-list></tbody>
+          </table>
+          <div class="rs-foot rs-foot--antara">
+            <p class="rs-muted" data-ak-jumlah aria-live="polite"></p>
+            <button class="btn btn--ghost btn--s" type="button" data-soon><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span>Unduh Excel</span></button>
+          </div>
+        </section>
+      </section>
+
+      <!-- ============ Banner beranda (PLANNING §6.7, §10.8) ============ -->
+      <section class="view" data-view="banner" aria-labelledby="bn-h" hidden>
+        <div class="v-head">
+          <div>
+            <h1 id="bn-h" class="v-title" tabindex="-1" data-en="Home banners">Banner beranda</h1>
+            <p class="rs-muted">Dipakai bersama Koordinator Bidang Publikasi. Banner muncul dan turun sendiri sesuai masa tayangnya, dan bisa dijeda kapan saja.</p>
+          </div>
+          <button class="btn btn--primary" type="button" data-bn-baru><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><span>Banner baru</span></button>
+        </div>
+        <section class="bn-sec" aria-labelledby="bu-h">
+          <div class="bn-sec__head">
+            <h2 id="bu-h" class="rs-h2">Banner utama</h2>
+            <p class="slot" data-slot></p>
+          </div>
+          <ul class="bn-list" data-bn-utama></ul>
+        </section>
+        <section class="bn-sec" aria-labelledby="bp-h">
+          <div class="bn-sec__head">
+            <h2 id="bp-h" class="rs-h2">Pita pengumuman</h2>
+            <p class="rs-muted">Satu baris di atas header, dengan satu tombol. Hanya satu pita yang tayang pada satu waktu.</p>
+          </div>
+          <ul class="bn-list" data-bn-pita></ul>
+        </section>
+        <section class="bn-sec" aria-labelledby="bl-h">
+          <h2 id="bl-h" class="rs-h2">Selesai tayang</h2>
+          <ul class="bn-list bn-list--lalu" data-bn-lalu></ul>
+        </section>
+      </section>
+
+      <!-- ============ Editor banner: isian kiri, pratinjau layar lebar dan HP kanan ============ -->
+      <section class="view" data-view="editor" aria-labelledby="ed-h" hidden>
+        <a class="kembali" href="#banner"><svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg><span>Banner beranda</span></a>
+        <h1 id="ed-h" class="v-title" tabindex="-1" data-ed-judul>Banner baru</h1>
+        <div class="ed">
+          <form class="ed-form" data-ed-form novalidate>
+            <fieldset class="f-grup">
+              <legend>Posisi</legend>
+              <div class="opsi-baris">
+                <label class="opsi"><input type="radio" name="ed-posisi" value="utama" checked><span><b>Banner utama</b><small>Gambar besar di atas Beranda, bergantian, maksimal 5</small></span></label>
+                <label class="opsi"><input type="radio" name="ed-posisi" value="pita"><span><b>Pita pengumuman</b><small>Satu baris teks di atas header, dengan satu tombol</small></span></label>
+              </div>
+            </fieldset>
+
+            <div data-ed-utama>
+              <fieldset class="f-grup">
+                <legend>Gambar</legend>
+                <p class="f-hint" id="ed-gb-hint">Ukuran layar lebar 1920 × 640 px. Di HP gambar dipotong persegi; atur bagian yang tetap terlihat dengan titik fokus.</p>
+                <div class="gb-grid" data-ed-gambar></div>
+                <div class="gb-unggah">
+                  <label class="btn btn--secondary btn--s" for="ed-file"><svg class="icon" aria-hidden="true"><use href="#i-upload"/></svg><span>Pilih dari perangkat</span></label>
+                  <input id="ed-file" class="sr-only" type="file" accept="image/png,image/jpeg,image/webp" data-ed-file>
+                  <p class="f-hint" data-ed-file-info>jpg, png, atau webp sampai 5 MB. Dikompres di browser sebelum dikirim.</p>
+                </div>
+                <div class="f">
+                  <label for="ed-fokus">Titik fokus di HP</label>
+                  <input id="ed-fokus" type="range" min="0" max="100" step="1" value="67" aria-describedby="ed-fokus-hint">
+                  <p class="f-hint" id="ed-fokus-hint" data-ed-fokus-hint>67% dari kiri.</p>
+                </div>
+                <label class="cek"><input type="checkbox" data-ed-menyatu><span>Tulisan sudah ada di gambar (misalnya desain dari Canva). Kertas bertulisan tidak ditampilkan; judul dipakai sebagai teks alternatif.</span></label>
+              </fieldset>
+
+              <fieldset class="f-grup">
+                <legend>Teks</legend>
+                <div class="f">
+                  <label for="ed-judul">Judul</label>
+                  <input id="ed-judul" type="text" maxlength="80" autocomplete="off" aria-describedby="ed-judul-hint ed-judul-err">
+                  <p class="f-hint" id="ed-judul-hint" data-ed-judul-hint></p>
+                  <p class="field-error" id="ed-judul-err" hidden><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg>Tulis judul banner.</p>
+                </div>
+                <div class="f" data-ed-sub-wadah>
+                  <label for="ed-sub">Subjudul <span class="opsional">opsional</span></label>
+                  <textarea id="ed-sub" rows="2" maxlength="140" aria-describedby="ed-sub-hint"></textarea>
+                  <p class="f-hint" id="ed-sub-hint" data-ed-sub-hint></p>
+                </div>
+                <div class="f">
+                  <label for="ed-alt">Teks alternatif</label>
+                  <input id="ed-alt" type="text" maxlength="160" autocomplete="off" aria-describedby="ed-alt-hint ed-alt-err">
+                  <p class="f-hint" id="ed-alt-hint" data-ed-alt-hint>Untuk pembaca layar. Kosongkan bila gambar hanya hiasan.</p>
+                  <p class="field-error" id="ed-alt-err" hidden><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg>Tulis teks alternatif. Tulisan di gambar tidak terbaca oleh pembaca layar.</p>
+                </div>
+              </fieldset>
+            </div>
+
+            <div data-ed-pita hidden>
+              <fieldset class="f-grup">
+                <legend>Teks pita</legend>
+                <div class="f">
+                  <label for="ed-pita">Pengumuman</label>
+                  <input id="ed-pita" type="text" maxlength="100" autocomplete="off" aria-describedby="ed-pita-hint ed-pita-err">
+                  <p class="f-hint" id="ed-pita-hint" data-ed-pita-hint></p>
+                  <p class="field-error" id="ed-pita-err" hidden><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg>Tulis teks pengumuman.</p>
+                </div>
+              </fieldset>
+            </div>
+
+            <fieldset class="f-grup">
+              <legend data-ed-tombol-legend>Tombol</legend>
+              <div class="tb" data-tb="1">
+                <p class="tb__h" data-tb1-h>Tombol 1</p>
+                <div class="f-row">
+                  <div class="f">
+                    <label for="tb1-label">Tulisan tombol</label>
+                    <input id="tb1-label" type="text" maxlength="24" autocomplete="off" aria-describedby="tb1-label-err">
+                    <p class="field-error" id="tb1-label-err" hidden><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg>Tulis tulisan tombol, atau kosongkan tautannya juga.</p>
+                  </div>
+                  <div class="f" data-tb-gaya>
+                    <label for="tb1-gaya">Gaya</label>
+                    <select id="tb1-gaya"><option value="utama">Utama, merah</option><option value="kedua">Kedua, bergaris</option></select>
+                  </div>
+                </div>
+                <div class="f">
+                  <label for="tb1-url">Tautan</label>
+                  <input id="tb1-url" type="text" inputmode="url" autocomplete="off" spellcheck="false" aria-describedby="tb-url-hint tb1-url-err">
+                  <p class="field-error" id="tb1-url-err" hidden><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><span data-err-teks>Tautan harus diawali /, https://, atau mailto:.</span></p>
+                </div>
+              </div>
+              <div class="tb" data-tb="2">
+                <p class="tb__h">Tombol 2 <span class="opsional">opsional</span></p>
+                <div class="f-row">
+                  <div class="f">
+                    <label for="tb2-label">Tulisan tombol</label>
+                    <input id="tb2-label" type="text" maxlength="24" autocomplete="off" aria-describedby="tb2-label-err">
+                    <p class="field-error" id="tb2-label-err" hidden><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg>Tulis tulisan tombol, atau kosongkan tautannya juga.</p>
+                  </div>
+                  <div class="f">
+                    <label for="tb2-gaya">Gaya</label>
+                    <select id="tb2-gaya"><option value="utama">Utama, merah</option><option value="kedua" selected>Kedua, bergaris</option></select>
+                  </div>
+                </div>
+                <div class="f">
+                  <label for="tb2-url">Tautan</label>
+                  <input id="tb2-url" type="text" inputmode="url" autocomplete="off" spellcheck="false" aria-describedby="tb-url-hint tb2-url-err">
+                  <p class="field-error" id="tb2-url-err" hidden><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><span data-err-teks>Tautan harus diawali /, https://, atau mailto:.</span></p>
+                </div>
+              </div>
+              <p class="f-hint" id="tb-url-hint">Halaman di situs ini diawali / (misalnya /agenda). Situs lain, formulir, YouTube, dan WhatsApp diawali https://.</p>
+              <label class="cek"><input type="checkbox" data-ed-tab><span>Buka tautan di tab baru</span></label>
+            </fieldset>
+
+            <fieldset class="f-grup">
+              <legend>Jadwal dan sasaran</legend>
+              <div class="f-row">
+                <div class="f">
+                  <label for="ed-mulai">Mulai tayang</label>
+                  <input id="ed-mulai" type="date" min="2026-12-11" aria-describedby="ed-tgl-err">
+                </div>
+                <div class="f">
+                  <label for="ed-selesai">Selesai tayang</label>
+                  <input id="ed-selesai" type="date" min="2026-12-11" aria-describedby="ed-tgl-hint ed-tgl-err">
+                </div>
+              </div>
+              <p class="f-hint" id="ed-tgl-hint" data-ed-tgl-hint></p>
+              <p class="field-error" id="ed-tgl-err" hidden><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><span data-ed-tgl-teks></span></p>
+              <div class="f-row">
+                <div class="f" data-ed-urut-wadah>
+                  <label for="ed-urut">Urutan</label>
+                  <select id="ed-urut" data-ed-urut></select>
+                </div>
+                <div class="f">
+                  <label for="ed-sasaran">Tampil untuk</label>
+                  <select id="ed-sasaran">
+                    <option value="semua">Semua pengunjung</option>
+                    <option value="umum">Pengunjung yang belum masuk</option>
+                    <option value="anggota">Anggota yang sudah masuk</option>
+                  </select>
+                </div>
+              </div>
+            </fieldset>
+
+            <p class="field-error ed-slot-err" data-ed-slot-err tabindex="-1" hidden><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><span data-ed-slot-teks></span></p>
+            <div class="ed-aksi">
+              <a class="btn btn--ghost" href="#banner">Batal</a>
+              <button class="btn btn--primary" type="button" data-ed-simpan><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span data-ed-simpan-teks>Simpan dan tayangkan</span></button>
+            </div>
+          </form>
+
+          <aside class="ed-pv" aria-labelledby="pv-h">
+            <div class="ed-pv__head">
+              <h2 id="pv-h" class="rs-h2">Pratinjau</h2>
+              <p class="rs-muted">Ikut berubah saat Anda mengetik, persis seperti di Beranda.</p>
+            </div>
+            <figure class="pv">
+              <figcaption>Layar lebar <span>1920 × 640</span></figcaption>
+              <div class="pv__bingkai pv__bingkai--lebar">
+                <div class="pv__layar" data-pv-wadah="lebar"><div class="pv__stage" data-pv="lebar" aria-hidden="true"></div></div>
+              </div>
+            </figure>
+            <figure class="pv pv--hp">
+              <figcaption>HP <span>1080 × 1080</span></figcaption>
+              <div class="pv__bingkai pv__bingkai--hp">
+                <div class="pv__layar" data-pv-wadah="hp"><div class="pv__stage" data-pv="hp" aria-hidden="true"></div></div>
+              </div>
+            </figure>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ============ Pengaturan situs (PLANNING §6.7, §8.3, §19) ============ -->
+      <section class="view" data-view="pengaturan" aria-labelledby="pt-h" hidden>
+        <div class="v-head">
+          <div>
+            <h1 id="pt-h" class="v-title" tabindex="-1" data-en="Settings">Pengaturan</h1>
+            <p class="rs-muted">Disimpan di tab <code>pengaturan</code> dan <code>tarif_iuran</code>. Setiap perubahan tercatat di Log aktivitas.</p>
+          </div>
+        </div>
+
+        <section class="panel rawat" id="rawat" aria-labelledby="rw-h">
+          <div class="rawat__isi">
+            <h2 id="rw-h" class="panel__title" tabindex="-1">Mode pemeliharaan</h2>
+            <p class="rs-muted" data-rawat-teks>Mati. Situs dan dashboard terbuka seperti biasa.</p>
+          </div>
+          <button class="saklar" type="button" role="switch" aria-checked="false" aria-labelledby="rw-h" data-rawat><span class="saklar__jejak" aria-hidden="true"><span class="saklar__bulat"></span></span><span class="saklar__teks" data-rawat-label>Mati</span></button>
+        </section>
+
+        <div class="pt-grid">
+          <section class="panel" id="domain" aria-labelledby="dm-h">
+            <div class="panel__head">
+              <h2 id="dm-h" class="panel__title" tabindex="-1">Domain</h2>
+              <span data-dm-chip></span>
+            </div>
+            <dl class="dl">
+              <div><dt>Alamat</dt><dd>mgmpbigsampang.or.id</dd></div>
+              <div><dt>DNS dan email masuk</dt><dd>Cloudflare, diteruskan ke Gmail organisasi</dd></div>
+            </dl>
+            <form class="dm-form" data-dm-form novalidate>
+              <div class="f">
+                <label for="dm-tgl">Tanggal kedaluwarsa</label>
+                <div class="f-inline">
+                  <input id="dm-tgl" type="date" min="2026-12-12" aria-describedby="dm-hint dm-err">
+                  <button class="btn btn--secondary btn--s" type="submit" data-dm-simpan>Simpan</button>
+                </div>
+                <p class="f-hint" id="dm-hint">Lihat di akun registrar. Ruang Sistem mengingatkan Anda dan admin cadangan 60 dan 30 hari sebelumnya.</p>
+                <p class="field-error" id="dm-err" hidden><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><span data-dm-err-teks>Pilih tanggal setelah hari ini.</span></p>
+              </div>
+            </form>
+            <p class="dm-hasil" data-dm-hasil tabindex="-1" hidden></p>
+          </section>
+
+          <section class="panel" id="iuran" aria-labelledby="iu-h">
+            <div class="panel__head">
+              <h2 id="iu-h" class="panel__title" tabindex="-1">Tarif iuran per golongan</h2>
+            </div>
+            <div class="iu-kini" data-iu-kini></div>
+            <ol class="iu-riwayat" data-iu-riwayat aria-label="Riwayat tarif"></ol>
+            <p class="iu-hasil" data-iu-hasil tabindex="-1" hidden></p>
+            <button class="btn btn--secondary btn--s" type="button" data-iu-buka aria-expanded="false" aria-controls="iu-form"><svg class="icon" aria-hidden="true"><use href="#i-pen"/></svg><span>Ubah tarif</span></button>
+            <form class="iu-form" id="iu-form" data-iu-form novalidate hidden>
+              <div class="f-row">
+                <div class="f">
+                  <label for="iu-gol">Golongan</label>
+                  <select id="iu-gol" data-iu-gol>
+                    <option value="A">A, PNS dan PPPK</option>
+                    <option value="B">B, PPPK Paruh Waktu dan honorer bersertifikat pendidik</option>
+                    <option value="C">C, honorer belum bersertifikat pendidik</option>
+                  </select>
+                </div>
+                <div class="f">
+                  <label for="iu-nominal">Tarif baru per bulan</label>
+                  <div class="rp"><span aria-hidden="true">Rp</span><input id="iu-nominal" type="text" inputmode="numeric" autocomplete="off" aria-describedby="iu-nominal-hint iu-nominal-err"></div>
+                  <p class="f-hint" id="iu-nominal-hint">Isi 0 bila golongan ini tidak ditagih.</p>
+                  <p class="field-error" id="iu-nominal-err" hidden><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><span data-iu-err-teks>Isi tarif dalam rupiah.</span></p>
+                </div>
+                <div class="f">
+                  <label for="iu-mulai">Berlaku mulai</label>
+                  <select id="iu-mulai" aria-describedby="iu-mulai-hint" data-iu-mulai></select>
+                  <p class="f-hint" id="iu-mulai-hint">Tagihan Desember 2026 sudah dibuat 1 Desember, jadi paling cepat Januari 2027.</p>
+                </div>
+              </div>
+              <p class="iu-pratinjau" data-iu-pratinjau aria-live="polite"></p>
+              <div class="rs-foot">
+                <button class="btn btn--ghost btn--s" type="button" data-iu-batal>Batal</button>
+                <button class="btn btn--primary btn--s" type="submit">Simpan tarif</button>
+              </div>
+            </form>
+          </section>
+
+          <section class="panel" id="identitas" aria-labelledby="id-h">
+            <div class="panel__head">
+              <h2 id="id-h" class="panel__title" tabindex="-1">Identitas dan kontak</h2>
+              <button class="btn btn--ghost btn--s" type="button" data-soon><svg class="icon" aria-hidden="true"><use href="#i-pen"/></svg><span>Ubah</span></button>
+            </div>
+            <dl class="dl">
+              <div><dt>Nama situs</dt><dd>MGMP Bahasa Inggris SMP Kabupaten Sampang</dd></div>
+              <div><dt>Logo</dt><dd>Final, ejaan KONTRIBUSI sudah diperbaiki.</dd></div>
+              <div><dt>Email</dt><dd>info@mgmpbigsampang.or.id</dd></div>
+              <div><dt>Alamat sekretariat</dt><dd>Jl. Wijaya Kusuma No. 2, Sampang 69213</dd></div>
+              <div><dt>WhatsApp</dt><dd>Ketua 0813-3351-3242<br>Sekretaris 0823-3273-4002</dd></div>
+              <div><dt>Media sosial</dt><dd class="rs-kosong">Belum diisi</dd></div>
+            </dl>
+          </section>
+
+          <section class="panel" id="rekening" aria-labelledby="rk-h">
+            <div class="panel__head">
+              <h2 id="rk-h" class="panel__title" tabindex="-1">Rekening dan QRIS iuran</h2>
+              <button class="btn btn--ghost btn--s" type="button" data-soon><svg class="icon" aria-hidden="true"><use href="#i-pen"/></svg><span>Ubah</span></button>
+            </div>
+            <dl class="dl">
+              <div><dt>Bank</dt><dd>Bank Jatim</dd></div>
+              <div><dt>Nomor rekening</dt><dd>0243579091</dd></div>
+              <div><dt>Atas nama</dt><dd>Helmi (Bendahara)</dd></div>
+              <div><dt>QRIS</dt><dd class="rs-kosong">Belum ada</dd></div>
+            </dl>
+            <p class="rs-muted">Nomor rekening hanya tampil untuk anggota yang sudah masuk. Rekening masih atas nama pribadi Bendahara; bila rekening organisasi sudah dibuka, cukup ganti di sini.</p>
+          </section>
+
+          <section class="panel" id="nomor" aria-labelledby="nm-h">
+            <div class="panel__head">
+              <h2 id="nm-h" class="panel__title" tabindex="-1">Pola nomor</h2>
+              <button class="btn btn--ghost btn--s" type="button" data-soon><svg class="icon" aria-hidden="true"><use href="#i-pen"/></svg><span>Ubah</span></button>
+            </div>
+            <dl class="dl">
+              <div><dt>Surat</dt><dd><code>005/{KODE}.{URUT:3}/MGMP-BIG/{BULAN_ROMAWI}/{TAHUN}</code><br>Nomor berikutnya: 005/B.041/MGMP-BIG/XII/2026</dd></div>
+              <div><dt>Sertifikat</dt><dd><code>005/G.{URUT}.{PESERTA:3}/MGMP-BIG/{BULAN_ROMAWI}/{TAHUN}</code></dd></div>
+              <div><dt>Anggota</dt><dd><code>BIG-{TAHUN:2}-{URUT:3}</code>, misalnya BIG-26-042</dd></div>
+            </dl>
+            <p class="rs-muted">Mengikuti pedoman penomoran MGMP. Nomor surat kembali ke 001 setiap 1 Januari.</p>
+          </section>
+
+          <section class="panel" id="libur" aria-labelledby="lb-h">
+            <div class="panel__head">
+              <h2 id="lb-h" class="panel__title" tabindex="-1">Libur nasional</h2>
+            </div>
+            <ul class="lb-list">
+              <li><span class="st st--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>2026 sudah diisi</span></span></li>
+              <li><span class="st st--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>2027 sudah diisi: 18 libur nasional dan 8 cuti bersama</span></span></li>
+            </ul>
+            <p class="rs-muted">Diisi sekali setahun dari SKB 3 Menteri. Kalender kegiatan memakai daftar ini untuk memberi tanda merah dan peringatan jadwal.</p>
+            <div class="rs-foot"><button class="btn btn--secondary btn--s" type="button" data-soon><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><span>Isi daftar 2028</span></button></div>
+          </section>
+
+          <section class="panel pt-lebar" id="kategori" aria-labelledby="kt-h">
+            <div class="panel__head">
+              <h2 id="kt-h" class="panel__title" tabindex="-1">Kategori</h2>
+              <button class="btn btn--ghost btn--s" type="button" data-soon><svg class="icon" aria-hidden="true"><use href="#i-pen"/></svg><span>Kelola</span></button>
+            </div>
+            <dl class="kt-dl">
+              <div><dt>Berita</dt><dd><span class="tag">Kegiatan</span><span class="tag">Pengumuman</span><span class="tag">Materi</span><span class="tag">Panduan</span></dd></div>
+              <div><dt>Materi</dt><dd><span class="tag">Perangkat ajar</span><span class="tag">Media</span><span class="tag">Referensi</span></dd></div>
+              <div><dt>Agenda</dt><dd><span class="tag">Rapat rutin</span><span class="tag">Rapat pengurus</span><span class="tag">Workshop atau diklat</span><span class="tag">Lomba siswa</span><span class="tag">Kegiatan sosial</span></dd></div>
+            </dl>
+          </section>
+        </div>
+      </section>
+
+      <!-- ============ Kesehatan sistem (PLANNING §6.7, §18.2) ============ -->
+      <section class="view" data-view="kesehatan" aria-labelledby="ks-h" hidden>
+        <div class="v-head">
+          <div>
+            <h1 id="ks-h" class="v-title" tabindex="-1" data-en="System health">Kesehatan sistem</h1>
+            <p class="rs-muted">Diperiksa otomatis tiap 5 menit. Pemeriksaan terakhir pukul 10.25.</p>
+          </div>
+        </div>
+        <div class="ks-grid">
+          <section class="panel ks-layanan" aria-labelledby="ly-h">
+            <div class="panel__head">
+              <h2 id="ly-h" class="panel__title">Layanan</h2>
+              <span class="pill is-ok" data-ly-pill>Semua normal</span>
+            </div>
+            <ul class="ly-list" data-layanan></ul>
+          </section>
+
+          <section class="panel" aria-labelledby="wr-h">
+            <div class="panel__head">
+              <h2 id="wr-h" class="panel__title">Waktu respons, 7 hari</h2>
+            </div>
+            <p class="rs-muted">Nilai tengah waktu jawab server data per hari. Target di bawah 3 detik.</p>
+            <ul class="wr-list" data-wr></ul>
+          </section>
+
+          <section class="panel" aria-labelledby="kq-h">
+            <div class="panel__head">
+              <h2 id="kq-h" class="panel__title">Kuota Google</h2>
+            </div>
+            <ul class="kq-list" data-kuota></ul>
+            <p class="rs-muted rd-mt">Batas untuk akun Gmail gratis, perkiraan.</p>
+          </section>
+
+          <section class="panel" id="domain-ks" aria-labelledby="dk-h">
+            <div class="panel__head">
+              <h2 id="dk-h" class="panel__title">Perpanjangan domain</h2>
+            </div>
+            <div data-dk></div>
+          </section>
+
+          <section class="panel" aria-labelledby="ss-h">
+            <div class="panel__head">
+              <h2 id="ss-h" class="panel__title">Spreadsheet</h2>
+            </div>
+            <table class="ss-tabel">
+              <caption class="sr-only">Ukuran empat file spreadsheet</caption>
+              <thead><tr><th scope="col">File</th><th scope="col">Baris</th><th scope="col">Tab terbesar</th></tr></thead>
+              <tbody data-ss></tbody>
+            </table>
+            <p class="rs-muted rd-mt">Semua file jauh di bawah batas 10 juta sel per spreadsheet.</p>
+          </section>
+
+          <section class="panel" aria-labelledby="gl-h">
+            <div class="panel__head">
+              <h2 id="gl-h" class="panel__title">Galat 24 jam terakhir</h2>
+              <span class="pill">1</span>
+            </div>
+            <ul class="gl-list">
+              <li>
+                <p class="gl-atas"><code>media.unggah</code><span>10 Desember, 16.38</span></p>
+                <p>Foto 6,8 MB dari Hasan Basri, S.Pd. ditolak karena lebih dari 5 MB. Pengirim melihat pesan untuk memilih foto yang lebih kecil, lalu mengirim ulang 2 menit kemudian.</p>
+              </li>
+            </ul>
+          </section>
+        </div>
+      </section>
+
+      <!-- ============ Log aktivitas (PLANNING §13.2: hanya ditambah, tidak pernah diubah) ============ -->
+      <section class="view" data-view="log" aria-labelledby="lg-h" hidden>
+        <div class="v-head">
+          <div>
+            <h1 id="lg-h" class="v-title" tabindex="-1" data-en="Activity log">Log aktivitas</h1>
+            <p class="rs-muted">Setiap perubahan lewat dashboard tercatat di sini dan tidak bisa diubah atau dihapus, termasuk perubahan oleh Admin.</p>
+          </div>
+          <button class="btn btn--secondary" type="button" data-soon><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span>Unduh Excel</span></button>
+        </div>
+        <div class="saring" role="group" aria-label="Saring log" data-lg-saring></div>
+        <ol class="lg-list" data-log></ol>
+      </section>
+    </main>
+  </div>
+</div>
+
+<!-- Menu bawah HP (PLANNING §9.8): Pengguna | Banner | Pengaturan | Kesehatan | Menu -->
+<nav class="bottom-nav" aria-label="Menu utama">
+  <ul>
+    <li><a href="#pengguna" data-view-link="pengguna" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg><span data-en="Users">Pengguna</span></a></li>
+    <li><a href="#banner" data-view-link="banner"><svg class="icon" aria-hidden="true"><use href="#i-banner"/></svg><span>Banner</span></a></li>
+    <li><a href="#pengaturan" data-view-link="pengaturan"><span class="menu-ic"><svg class="icon" aria-hidden="true"><use href="#i-settings"/></svg><span class="nav-n" data-nav-n aria-hidden="true">2</span></span><span data-en="Settings">Pengaturan</span><span class="sr-only" data-nav-n-sr>, 2 isian perlu dilengkapi</span></a></li>
+    <li><a href="#kesehatan" data-view-link="kesehatan"><svg class="icon" aria-hidden="true"><use href="#i-pulse"/></svg><span data-en="Health">Kesehatan</span></a></li>
+    <li><button type="button" data-open-menu aria-expanded="false" aria-controls="menu-sheet"><span class="menu-ic"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></span><span>Menu</span></button></li>
+  </ul>
+</nav>
+
+<dialog id="menu-sheet" class="sheet" aria-labelledby="menu-h">
+  <div class="sheet__inner">
+    <div class="sheet__grip" aria-hidden="true"></div>
+    <div class="sheet__head">
+      <h2 id="menu-h">Menu</h2>
+      <button class="icon-btn" type="button" data-close aria-label="Tutup menu"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+    </div>
+    <div class="sheet__me">
+      <span class="avatar" aria-hidden="true">J</span>
+      <div>
+        <p class="sheet__name">Jamaluddin, M.Pd.</p>
+        <p class="sheet__sub">Sekretaris dan Admin</p>
+      </div>
+    </div>
+    <ul class="sheet__list">
+      <li><a href="#log" data-view-link="log"><svg class="icon" aria-hidden="true"><use href="#i-scroll"/></svg><span data-en="Activity log">Log aktivitas</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron-right"/></svg></a></li>
+      <li><a href="#iuran" data-ke="iuran"><svg class="icon" aria-hidden="true"><use href="#i-wallet"/></svg><span data-en="Monthly dues">Tarif iuran</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron-right"/></svg></a></li>
+      <li><a href="#libur" data-ke="libur"><svg class="icon" aria-hidden="true"><use href="#i-calendar-off"/></svg><span data-en="Public holidays">Libur nasional</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron-right"/></svg></a></li>
+      <li><a href="#kategori" data-ke="kategori"><svg class="icon" aria-hidden="true"><use href="#i-tag"/></svg><span data-en="Categories">Kategori</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron-right"/></svg></a></li>
+      <li><a href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><span data-en="Event calendar">Kalender kegiatan</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron-right"/></svg></a></li>
+      <li><a href="beranda.html"><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg><span data-en="Public site">Situs publik</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron-right"/></svg></a></li>
+    </ul>
+    <div class="sheet__foot">
+      <div class="sheet__lang">
+        <span data-en="Language">Bahasa</span>
+        <div class="lang" role="group" aria-label="Bahasa">
+          <button type="button" data-lang="id" aria-pressed="true">ID</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+      <a class="sheet__out" href="#" data-soon><svg class="icon" aria-hidden="true"><use href="#i-logout"/></svg><span data-en="Sign out">Keluar</span></a>
+    </div>
+  </div>
+</dialog>
+
+<!-- Ubah peran: jabatan pengurus (satu pemegang per jabatan) dan peran Admin (minimal 2) -->
+<dialog id="peran" class="drawer" aria-labelledby="pr-judul">
+  <div class="drawer__inner">
+    <header class="drawer__head">
+      <button class="icon-btn" type="button" data-close aria-label="Tutup"><svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg></button>
+      <h2 id="pr-judul" tabindex="-1">Ubah peran</h2>
+    </header>
+    <form class="drawer__body pr" data-pr-form novalidate>
+      <div class="pr-orang" data-pr-orang></div>
+
+      <fieldset class="f-grup">
+        <legend>Peran</legend>
+        <label class="cek is-tetap"><input type="checkbox" checked disabled data-pr-anggota><span><b>Anggota</b> <small data-pr-anggota-teks>Semua guru yang terverifikasi. Membuka Ruang Guru.</small></span></label>
+        <div class="f">
+          <label for="pr-jabatan">Jabatan pengurus</label>
+          <select id="pr-jabatan" aria-describedby="pr-jabatan-hint pr-jabatan-err" data-pr-jabatan></select>
+          <p class="f-hint" id="pr-jabatan-hint" data-pr-jabatan-hint>Sesuai SK. Membuka ruang kerja jabatan itu.</p>
+          <p class="field-error" id="pr-jabatan-err" hidden><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><span data-pr-jabatan-err></span></p>
+        </div>
+        <label class="cek"><input type="checkbox" data-pr-admin aria-describedby="pr-admin-err"><span><b>Admin</b> <small>Peran sistem, bukan jabatan SK. Membuka Ruang Sistem dan semua data, termasuk data pribadi anggota.</small></span></label>
+        <p class="field-error" id="pr-admin-err" hidden><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><span data-pr-admin-err></span></p>
+        <label class="cek is-tetap"><input type="checkbox" disabled><span><b>Tim bidang</b> <small>Kontributor bidang. Tersedia di V1.</small></span></label>
+      </fieldset>
+
+      <p class="pr-catatan" data-pr-catatan><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span>Perubahan berlaku paling lambat 10 menit, saat peran pengguna dicek ulang.</span></p>
+
+      <section class="pr-sesi" aria-labelledby="ps-h">
+        <h3 id="ps-h" class="pr-sesi__h">Sesi masuk</h3>
+        <p class="rs-muted" data-pr-sesi></p>
+        <button class="btn btn--secondary btn--s" type="button" data-pr-keluar><svg class="icon" aria-hidden="true"><use href="#i-logout"/></svg><span>Keluarkan dari semua perangkat</span></button>
+        <div class="pr-yakin" data-pr-yakin hidden>
+          <p>Pengguna ini harus masuk lagi dengan akun Google di setiap perangkat. Pakai bila HP hilang atau akun dipakai orang lain.</p>
+          <div class="rs-foot">
+            <button class="btn btn--ghost btn--s" type="button" data-pr-yakin-batal>Batal</button>
+            <button class="btn btn--primary btn--s" type="button" data-pr-yakin-ya>Keluarkan sekarang</button>
+          </div>
+        </div>
+      </section>
+    </form>
+    <footer class="drawer__foot rs-foot">
+      <button class="btn btn--ghost" type="button" data-close>Batal</button>
+      <button class="btn btn--primary" type="button" data-pr-simpan><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Simpan peran</span></button>
+    </footer>
+  </div>
+</dialog>
+
+<!-- Konfirmasi mode pemeliharaan -->
+<dialog id="rawat-yakin" class="modal" aria-labelledby="ry-h" aria-describedby="ry-isi">
+  <div class="modal__inner kf">
+    <div class="kf__body">
+      <h2 id="ry-h" tabindex="-1">Nyalakan mode pemeliharaan?</h2>
+      <div id="ry-isi">
+        <p>Pengunjung dan anggota melihat halaman "Situs sedang dirawat". Presensi QR, pembayaran iuran, dan unduh sertifikat berhenti sampai mode ini dimatikan.</p>
+        <p class="kf__awas"><svg class="icon" aria-hidden="true"><use href="#i-warn"/></svg><span>Rapat pengurus Desember sedang berlangsung dan presensinya masih dibuka.</span></p>
+      </div>
+    </div>
+    <div class="kf__foot">
+      <button class="btn btn--ghost" type="button" data-close>Batal</button>
+      <button class="btn btn--primary" type="button" data-rawat-ya><svg class="icon" aria-hidden="true"><use href="#i-power"/></svg><span>Nyalakan</span></button>
+    </div>
+  </div>
+</dialog>
+
+<div class="toast" role="status" aria-live="polite" data-toast></div>
+</body>
+</html>
