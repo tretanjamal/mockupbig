@@ -89,6 +89,71 @@
   .swatches code { margin-left: auto; padding-left: 16px; color: var(--slate); font-size: 13px; }
   :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 4px; }
 </style>
+
+<!-- BASIC WEBSITE PROTECTION -->
+<style>
+  /* Mencegah seleksi teks */
+  body {
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+  }
+
+  /* Tetap izinkan input dan textarea */
+  input, textarea, select {
+    -webkit-user-select: text;
+    user-select: text;
+  }
+</style>
+
+<script>
+(function () {
+  'use strict';
+
+  // Nonaktifkan klik kanan
+  document.addEventListener('contextmenu', function (e) {
+    e.preventDefault();
+  });
+
+  // Nonaktifkan seleksi teks
+  document.addEventListener('selectstart', function (e) {
+    e.preventDefault();
+  });
+
+  // Nonaktifkan drag
+  document.addEventListener('dragstart', function (e) {
+    e.preventDefault();
+  });
+
+  // Blokir shortcut keyboard tertentu
+  document.addEventListener('keydown', function (e) {
+    const key = e.key.toLowerCase();
+
+    if (
+      e.key === 'F12' ||
+      (e.ctrlKey && ['u', 'c', 's', 'p'].includes(key)) ||
+      (e.ctrlKey && e.shiftKey && ['i', 'j', 'c'].includes(key)) ||
+      (e.metaKey && ['u', 'c', 's', 'p'].includes(key)) ||
+      (e.metaKey && e.altKey && ['i', 'j', 'c'].includes(key))
+    ) {
+      e.preventDefault();
+      e.stopPropagation();
+      return false;
+    }
+  }, true);
+
+  // Nonaktifkan copy, cut, dan paste
+  ['copy', 'cut'].forEach(function (event) {
+    document.addEventListener(event, function (e) {
+      e.preventDefault();
+    });
+  });
+
+})();
+</script>
+<!-- END BASIC WEBSITE PROTECTION -->
+
 </head>
 <body>
 <div class="wrap">
